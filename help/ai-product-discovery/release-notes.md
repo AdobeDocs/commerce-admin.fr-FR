@@ -2,9 +2,9 @@
 title: Notes de mise à jour de la découverte de produits d’IA
 description: Consultez les notes de mise à jour de la découverte de produits AI pour les fonctionnalités d’enrichissement de catalogue et de PDP, les correctifs, les conseils de mise à niveau, les versions de Commerce prises en charge et les problèmes connus.
 feature: Release Notes
-source-git-commit: ed404fb8515374a33116ccc811c96548fb14dd35
+source-git-commit: 0d281690677982d818b19b7402da6e0857eb0a5c
 workflow-type: tm+mt
-source-wordcount: '734'
+source-wordcount: '763'
 ht-degree: 0%
 ---
 # Notes de mise à jour d’AI Product Discovery
@@ -17,11 +17,19 @@ Ces notes de mise à jour couvrent les mises à jour de l’enrichissement du ca
 
 ## Version 2.1.3 {#release-2-1-3}
 
-*30 Novembre 2026*
+*26 Novembre 2026*
 
 [!BADGE Pris en charge]{type=Informative tooltip="Pris en charge"} [!DNL Adobe Commerce] 2.4.9, 2.4.8 et 2.4.7 sur PHP 8.3 à 8.5. [!DNL Adobe Commerce as a Cloud Service]
 
 La version 2.1.3 combine l’enrichissement de la page des détails du produit avec l’enrichissement du catalogue dans un nouvel élément du menu d’administration appelé **Découverte de produit IA**. En outre, la prise en charge s’étend à [!DNL Adobe Commerce as a Cloud Service].
+
+### Nouvelles fonctionnalités {#new-features-2-1-3}
+
+![Nouveau](../assets/new.svg) **L’enrichissement de la page Détails du produit est généralement disponible**.
+
+### Correctifs et améliorations {#fixes-2-1-3}
+
+![Correction d’un problème](../assets/fix.svg) **[!DNL Adobe Brand Visibility]de dénomination** : sur la page de modification du produit, la case à cocher sous un attribut enrichi indique désormais **[!UICONTROL Override Adobe Brand Visibility provided]**.
 
 ## Version 2.1.2 {#release-2-1-2}
 
