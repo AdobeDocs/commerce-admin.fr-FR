@@ -3,6 +3,7 @@ title: Gérer la configuration de la vue Catalogue
 description: Découvrez comment passer en revue les vues de catalogue Adobe Commerce Optimizer créées pour les catalogues partagés B2B et attribuer les clés d’accès restreintes qui les protègent.
 feature: B2B, Companies, Catalog Management
 last-update: 2026-11-11
+badgePaas: label="PaaS uniquement" type="Informative" url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="S’applique uniquement aux projets Adobe Commerce on Cloud (infrastructure PaaS gérée par Adobe) et aux projets On-premise."
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
@@ -33,16 +34,16 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: eb34ebcf7dbe70738bad8105abfc4c48d9c9a143
+source-git-commit: 27ba9a011998695727d341a7a85faba8218c49b6
 workflow-type: tm+mt
-source-wordcount: '412'
+source-wordcount: '443'
 ht-degree: 0%
 ---
 # Gestion de la configuration de la vue de catalogue
 
 >[!NOTE]
 >
->Cette rubrique décrit l’implémentation des vues du catalogue pour les déploiements de Commerce à l’aide du connecteur Adobe Commerce Optimizer pour B2B. Si vous utilisez Adobe Commerce as a Cloud Service avec les services de marchandisage et le modèle de données de catalogue composable (CCDM), consultez la section Configuration de [vues de catalogue](../optimizer/setup/catalog-view.md) dans le _Guide des services de marchandisage avec le CCDM_.
+>Cette rubrique décrit l’implémentation des vues du catalogue pour les déploiements de Commerce à l’aide du connecteur Adobe Commerce Optimizer pour B2B. Si vous utilisez Adobe Commerce as a Cloud Service avec les services de marchandisage et le modèle de données de catalogue composable (CCDM), consultez [Gérer les vues de catalogue pour les catalogues partagés B2B](../optimizer/setup/catalog-view.md#b2b-catalog-views) dans le _Guide des services de marchandisage avec le CCDM_.
 
 Une fois l’extension [!DNL Adobe Commerce Optimizer Connector for B2B] installée, la page Vues du catalogue répertorie les [!DNL Adobe Commerce Optimizer] [projections de vues du catalogue](https://experienceleague-review.adobe.com/en/docs/commerce/aco-optimizer-connector/b2b-shared-catalog-projection){target="_blank"} créées pour le catalogue partagé personnalisé.  Une _projection_ est la vue de catalogue créée lorsque le connecteur synchronise les données de catalogue partagées avec [!DNL Adobe Commerce Optimizer]. Le connecteur crée une projection distincte pour chaque vue de magasin du catalogue partagé, de sorte qu’un catalogue partagé puisse avoir plusieurs vues de catalogue. Dans les expériences storefront, ces vues de catalogue sont accessibles uniquement aux sociétés affectées au catalogue partagé associé.
 
@@ -68,7 +69,7 @@ Le connecteur protège les vues de catalogue avec des clés d’accès restreint
 
 Pour configurer la durée de vie du jeton ou désactiver l&#39;émission du jeton, voir [Services > Vue Catalogue ACO](/help/configuration-reference/services/aco-catalog-view.md).
 
-Vous pouvez examiner ces vues de catalogue et gérer leurs clés affectées à partir de l’onglet _[!UICONTROL Catalog Views]_&#x200B;du catalogue partagé ou de la section&#x200B;_[!UICONTROL Catalog Views]_ de l’entreprise associée. Les deux répertorient les mêmes vues de catalogue et les mêmes affectations de clés actuelles. Consultez [Modifier les clés d’accès restreint](#edit-restricted-access-keys) pour connaître le chemin de navigation exact à partir de chaque emplacement.
+Vous pouvez examiner ces vues de catalogue et gérer leurs clés affectées à partir de l’onglet _[!UICONTROL Catalog Views]_du catalogue partagé ou de la section_[!UICONTROL Catalog Views]_ de l’entreprise associée. Les deux répertorient les mêmes vues de catalogue et les mêmes affectations de clés actuelles. Consultez [Modifier les clés d’accès restreint](#edit-restricted-access-keys) pour connaître le chemin de navigation exact à partir de chaque emplacement.
 
 Pour surveiller la synchronisation des données de catalogue partagées avec [!DNL Adobe Commerce Optimizer], consultez [Surveillance du statut de synchronisation des vues du catalogue](/help/systems/catalog-view-sync-status.md).
 
