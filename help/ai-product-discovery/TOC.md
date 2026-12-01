@@ -3,8 +3,7 @@ user-guide-title: Guide de découverte de produits d’IA
 user-guide-description: Découvrez comment l’enrichissement du catalogue et l’enrichissement PDP améliorent la découverte de produits assistée par l’IA grâce à une copie axée sur l’acheteur et des données de produit structurées.
 breadcrumb-title: Découverte de produits par l’IA
 role: Admin, User, Leader
-hide: true
-source-git-commit: cca999f7d8ca57f1c391f4abc7b332cf27418292
+source-git-commit: d7f76f5d76e234a94fa356b7d3488e29040bd12f
 workflow-type: tm+mt
 source-wordcount: '57'
 ht-degree: 5%
