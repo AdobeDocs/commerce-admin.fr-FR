@@ -1,6 +1,6 @@
 ---
 title: Vues du catalogue
-description: Découvrez les vues de catalogue et comment les créer pour organiser votre catalogue de produits par structure d’entreprise, politiques et prix.
+description: Découvrez les vues de catalogue et comment les créer pour les projets B2C et B2B afin d’organiser votre catalogue de produits par structure commerciale, politiques et prix.
 role: Admin, Developer
 recommendations: noCatalog
 badgeSaas: label="SaaS uniquement" type="Positive" url="https://experienceleague.adobe.com/fr/docs/commerce/user-guides/product-solutions" tooltip="S’applique aux instances Adobe Commerce as a Cloud Service configurées avec le CCDM uniquement (infrastructure SaaS gérée par Adobe)."
@@ -16,9 +16,9 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 8fbcfcdeb13c452a45e872d939e129703ac5abab
+source-git-commit: e0d8136c987c9896a5474ed390b54917023f21b7
 workflow-type: tm+mt
-source-wordcount: '997'
+source-wordcount: '1010'
 ht-degree: 0%
 ---
 
@@ -72,9 +72,9 @@ Utilisez ce workflow lorsque l’implémentation B2C nécessite que les vues de 
 1. Associez les tarifs appropriés à la vue catalogue en [configurant la disponibilité des tarifs](pricebooks.md).
 1. Créez la vue Catalogue.
 
-## Vues du catalogue B2B
+## Gérer les vues de catalogue pour les catalogues de partages B2B
 
-Pour les implémentations B2B, la synchronisation native génère des vues de catalogue, des politiques et des tarifs à partir de la configuration B2B dans Commerce Foundation. Gérez le catalogue B2B sous-jacent et les relations d’entreprise dans Commerce Foundation plutôt que de créer manuellement des structures en double dans CCDM.
+Pour les implémentations B2B, la synchronisation native génère des vues de catalogue, des politiques et des tarifs à partir de la configuration de catalogue partagé et de la société B2B dans Commerce Foundation. Gérez le catalogue B2B sous-jacent et les relations d’entreprise dans Commerce Foundation plutôt que de créer manuellement des structures en double dans CCDM.
 
 Pour obtenir des instructions de configuration, voir [Créer un catalogue partagé](../../b2b/catalog-shared-create.md) et [Affecter des sociétés à un catalogue partagé](../../b2b/catalog-shared-assign-companies.md).
 
