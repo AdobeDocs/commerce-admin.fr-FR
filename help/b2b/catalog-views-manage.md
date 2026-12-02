@@ -2,7 +2,7 @@
 title: Gérer la configuration de la vue Catalogue
 description: Découvrez comment passer en revue les vues de catalogue Adobe Commerce Optimizer créées pour les catalogues partagés B2B et attribuer les clés d’accès restreintes qui les protègent.
 feature: B2B, Companies, Catalog Management
-last-update: 2026-11-11
+last-update: 2026-12-01
 badgePaas: label="PaaS uniquement" type="Informative" url="https://experienceleague.adobe.com/fr/docs/commerce/user-guides/product-solutions" tooltip="S’applique uniquement aux projets Adobe Commerce on Cloud (infrastructure PaaS gérée par Adobe) et aux projets On-premise."
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
@@ -34,7 +34,7 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 27ba9a011998695727d341a7a85faba8218c49b6
+source-git-commit: 730d8ced2b31e7fee8865f93911a37a990b4a425
 workflow-type: tm+mt
 source-wordcount: '443'
 ht-degree: 0%
