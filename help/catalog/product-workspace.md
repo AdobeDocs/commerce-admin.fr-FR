@@ -41,7 +41,7 @@ ht-degree: 0%
 ---
 # Espace de travail du produit
 
-L’espace de travail du produit est globalement identique pour tous les types de produits, bien que la sélection des champs change en fonction du jeu d’attributs utilisé. Les attributs de produit se trouvent dans la partie supérieure du formulaire, suivis de sections extensibles d’informations sur les produits. Lorsqu’un nouveau produit est enregistré pour la première fois, le sélecteur _[!UICONTROL Store View]_s’affiche dans le coin supérieur gauche du formulaire.
+L’espace de travail du produit est globalement identique pour tous les types de produits, bien que la sélection des champs change en fonction du jeu d’attributs utilisé. Les attributs de produit se trouvent dans la partie supérieure du formulaire, suivis de sections extensibles d’informations sur les produits. Lorsqu’un nouveau produit est enregistré pour la première fois, le sélecteur _[!UICONTROL Store View]_&#x200B;s’affiche dans le coin supérieur gauche du formulaire.
 
 ![Espace de travail du produit](./assets/product-workspace-ee.png){width="700" zoomable="yes"}
 
@@ -68,7 +68,7 @@ Pour développer ou réduire une section, cliquez sur l’icône de développeme
 
 ## Menu [!UICONTROL Save]
 
-Le menu _[!UICONTROL Save]_comprend plusieurs options permettant d&#39;enregistrer et de continuer, d&#39;enregistrer et de créer un produit, d&#39;enregistrer et de dupliquer le produit ou d&#39;enregistrer et de fermer.
+Le menu _[!UICONTROL Save]_&#x200B;comprend plusieurs options permettant d&#39;enregistrer et de continuer, d&#39;enregistrer et de créer un produit, d&#39;enregistrer et de dupliquer le produit ou d&#39;enregistrer et de fermer.
 
 ![Enregistrer le menu](./assets/product-save-menu.png){width="600" zoomable="yes"}
 

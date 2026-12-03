@@ -43,7 +43,7 @@ ht-degree: 0%
 
 _L’optimisation pour les moteurs de recherche_ (SEO) consiste à affiner le contenu et la présentation d’un site afin d’améliorer la manière dont les pages sont indexées par les moteurs de recherche.
 
-Les paramètres _[!UICONTROL Search Engine Optimization]_d’un produit spécifient les champs [Clé URL](catalog-urls.md) et [métadonnées](../merchandising-promotions/meta-data.md) utilisés par les moteurs de recherche pour indexer le produit. Bien que certains moteurs de recherche ignorent les méta-mots-clés, d’autres continuent de les utiliser. La [bonne pratique d’optimisation du moteur de recherche](../merchandising-promotions/seo-overview.md) actuelle consiste à incorporer des mots-clés à forte valeur ajoutée dans le méta-titre et la méta-description.
+Les paramètres _[!UICONTROL Search Engine Optimization]_&#x200B;d’un produit spécifient les champs [Clé URL](catalog-urls.md) et [métadonnées](../merchandising-promotions/meta-data.md) utilisés par les moteurs de recherche pour indexer le produit. Bien que certains moteurs de recherche ignorent les méta-mots-clés, d’autres continuent de les utiliser. La [bonne pratique d’optimisation du moteur de recherche](../merchandising-promotions/seo-overview.md) actuelle consiste à incorporer des mots-clés à forte valeur ajoutée dans le méta-titre et la méta-description.
 
 La valeur par défaut de chaque champ de métadonnées peut être générée automatiquement en fonction des valeurs spécifiées dans la configuration. Chaque champ contient un espace réservé qui est remplacé par une valeur réelle. Pour plus d&#39;informations, voir [Génération automatique de champs de produit](../configuration-reference/catalog/catalog.md#uicontrol-product-fields-auto-generation).
 

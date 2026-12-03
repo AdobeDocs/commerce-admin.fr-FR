@@ -36,7 +36,7 @@ ht-degree: 0%
 ---
 # Paramètres du produit - [!UICONTROL Content]
 
-La section _[!UICONTROL Content]_permet de saisir et de modifier la description principale du produit qui apparaît sur la page du produit. La description courte peut être utilisée dans la plupart des flux RSS et peut également apparaître dans les listes de catalogue, selon le [thème](../content-design/themes.md).
+La section _[!UICONTROL Content]_&#x200B;permet de saisir et de modifier la description principale du produit qui apparaît sur la page du produit. La description courte peut être utilisée dans la plupart des flux RSS et peut également apparaître dans les listes de catalogue, selon le [thème](../content-design/themes.md).
 
 ## Ajouter la description du produit dans [!DNL Page Builder]
 
@@ -54,7 +54,7 @@ La section _[!UICONTROL Content]_permet de saisir et de modifier la description 
 
 ## Aperçu de [!DNL Page Builder]
 
-Lorsque vous développez la section _[!UICONTROL Content]_d’un produit existant avec du contenu créé avec [!DNL Page Builder], elle affiche un aperçu du contenu **[!UICONTROL Description]**tel qu’il apparaîtrait sur la page du produit. Ouvrez l’espace de travail [!DNL Page Builder] où vous pouvez effectuer les mises à jour nécessaires en cliquant sur **[!UICONTROL Edit with Page Builder]**.
+Lorsque vous développez la section _[!UICONTROL Content]_&#x200B;d’un produit existant avec du contenu créé avec [!DNL Page Builder], elle affiche un aperçu du contenu **[!UICONTROL Description]**&#x200B;tel qu’il apparaîtrait sur la page du produit. Ouvrez l’espace de travail [!DNL Page Builder] où vous pouvez effectuer les mises à jour nécessaires en cliquant sur **[!UICONTROL Edit with Page Builder]**.
 
 ![Aperçu de la description](../page-builder/assets/pb-product-category-content-preview.png){width="600" zoomable="yes"}
 
