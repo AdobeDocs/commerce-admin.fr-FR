@@ -4,9 +4,9 @@ user-guide-description: Informations complètes sur les fonctionnalités de gest
 breadcrumb-title: Gestion des catalogues
 role: Admin, Leader, User
 feature: Catalog Management
-source-git-commit: 58face244f8963cdd5eb8da355f60c34e223b591
+source-git-commit: 0e60b2175ace55a37507a68444b5afca807cb631
 workflow-type: tm+mt
-source-wordcount: '252'
+source-wordcount: '250'
 ht-degree: 1%
 ---
 
@@ -87,7 +87,6 @@ ht-degree: 1%
     + [Conception](settings-advanced-design.md)
     + [Paramètres automatiques](product-autosettings.md)
     + [Options de cadeau](product-gift-options.md)
-    + [Enrichissement du catalogue](catalog-enrichment.md)
 + Attributs de produit {#product-attributes}
   + [Présentation des attributs](product-attributes.md)
   + [Type d’entrée d’attribut](attributes-input-types.md)
@@ -97,4 +96,4 @@ ht-degree: 1%
     + [Création et suppression d’attributs](attribute-product-create.md)
     + [Mises à jour en bloc](bulk-product-attribute-update.md)
     + [Jeux d’attributs](attribute-sets.md)
-+ [Retour aux guides de l’utilisateur des administrateurs](https://experienceleague.adobe.com/fr/docs/commerce-admin/user-guides/home)
++ [Retour aux guides de l’utilisateur des administrateurs](https://experienceleague.adobe.com/en/docs/commerce-admin/user-guides/home)

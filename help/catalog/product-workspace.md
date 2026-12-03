@@ -34,29 +34,25 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: acc7571574eb9c7e96911266897350a77913488e
+source-git-commit: f93a1277fb568674c4df853bf30758896d0100c8
 workflow-type: tm+mt
-source-wordcount: '492'
+source-wordcount: '467'
 ht-degree: 0%
 ---
 # Espace de travail du produit
 
-L’espace de travail du produit est globalement identique pour tous les types de produits, bien que la sélection des champs change en fonction du jeu d’attributs utilisé. Les attributs de produit se trouvent dans la partie supérieure du formulaire, suivis de sections extensibles d’informations sur les produits. Lorsqu’un nouveau produit est enregistré pour la première fois, le sélecteur de _[!UICONTROL Store View]_&#x200B;s’affiche dans le coin supérieur gauche du formulaire.
-
->[!NOTE]
->
->Les mises à jour de l’enrichissement du catalogue appliquées apparaissent dans le nom du produit en haut du formulaire et dans la section **[!UICONTROL Content]**. Pour plus d’informations, voir [Enrichissement du catalogue](catalog-enrichment.md).
+L’espace de travail du produit est globalement identique pour tous les types de produits, bien que la sélection des champs change en fonction du jeu d’attributs utilisé. Les attributs de produit se trouvent dans la partie supérieure du formulaire, suivis de sections extensibles d’informations sur les produits. Lorsqu’un nouveau produit est enregistré pour la première fois, le sélecteur _[!UICONTROL Store View]_s’affiche dans le coin supérieur gauche du formulaire.
 
 ![Espace de travail du produit](./assets/product-workspace-ee.png){width="700" zoomable="yes"}
 
-## paramètre [!UICONTROL Enable Product]
+## Paramètre [!UICONTROL Enable Product]
 
-L’état en ligne du produit est indiqué par le commutateur en haut du formulaire. Pour modifier le statut en ligne, définissez le commutateur de **[!UICONTROL Enable Product]** sur `Yes` ou `No`.
+L’état en ligne du produit est indiqué par le commutateur en haut du formulaire. Pour modifier le statut en ligne, définissez le commutateur **[!UICONTROL Enable Product]** sur `Yes` ou `No`.
 
 | Contrôle | Description |
 |-------- | ----------- |
-| ![Activer/désactiver oui](../assets/toggle-yes.png) | Indique que le produit est en ligne. |
-| ![Basculer no](../assets/toggle-no.png) | Indique que le produit est hors ligne. |
+| ![Activer/désactiver](../assets/toggle-yes.png) | Indique que le produit est en ligne. |
+| ![Basculer le n°](../assets/toggle-no.png) | Indique que le produit est hors ligne. |
 
 {style="table-layout:auto"}
 
@@ -68,11 +64,11 @@ Le nom du [jeu d’attributs](attribute-sets.md) s’affiche dans le coin supér
 
 ## Développer/réduire
 
-Pour développer ou réduire une section, cliquez sur l’icône de développement ![Sélecteur de développement](../assets/icon-display-expand.png) ou de réduction ![Sélecteur de réduction](../assets/icon-display-collapse.png).
+Pour développer ou réduire une section, cliquez sur l’icône de développement ![du sélecteur de développement](../assets/icon-display-expand.png) ou de réduction ![du sélecteur de réduction](../assets/icon-display-collapse.png).
 
-## [!UICONTROL Save] menu
+## Menu [!UICONTROL Save]
 
-Le menu _[!UICONTROL Save]_&#x200B;comprend plusieurs options permettant d’enregistrer et de continuer, d’enregistrer et de créer un produit, d’enregistrer et de dupliquer le produit ou d’enregistrer et de fermer le produit.
+Le menu _[!UICONTROL Save]_comprend plusieurs options permettant d&#39;enregistrer et de continuer, d&#39;enregistrer et de créer un produit, d&#39;enregistrer et de dupliquer le produit ou d&#39;enregistrer et de fermer.
 
 ![Enregistrer le menu](./assets/product-save-menu.png){width="600" zoomable="yes"}
 
@@ -81,7 +77,7 @@ Le menu _[!UICONTROL Save]_&#x200B;comprend plusieurs options permettant d’enr
 | [!UICONTROL Save] | Enregistrer le produit actuel et continuer à travailler. |
 | [!UICONTROL Save & New] | Enregistrez et fermez le produit actuel, puis démarrez un nouveau produit basé sur le même type de produit et le même modèle. |
 | [!UICONTROL Save & Duplicate] | Enregistrez et fermez le produit actuel, puis ouvrez un nouveau duplicata. |
-| [!UICONTROL Save & Close] | Enregistrer le produit actif et revenir à l’espace de travail _[!UICONTROL Products]_. |
+| [!UICONTROL Save & Close] | Enregistrer le produit actuel et revenir à l’espace de travail _[!UICONTROL Products]_. |
 
 {style="table-layout:auto"}
 
@@ -98,19 +94,19 @@ Pour gagner du temps lors de la création de produits, la valeur par défaut de 
 
 {style="table-layout:auto"}
 
-Les espaces réservés qui représentent la valeur d’un autre champ sont entourés de doubles accolades. Tout code d’attribut inclus dans le produit [jeu d’attributs](attribute-sets.md) peut être utilisé comme espace réservé.
+Les espaces réservés qui représentent la valeur d’un autre champ sont entourés de doubles accolades. Tout code d’attribut inclus dans le jeu d’attributs [du produit](attribute-sets.md) peut être utilisé comme espace réservé.
 
-![Génération automatique des champs de produit](../configuration-reference/catalog/assets/catalog-product-fields-auto-generation.png){width="600" zoomable="yes"}
+![Génération Automatique Des Champs De Produit](../configuration-reference/catalog/assets/catalog-product-fields-auto-generation.png){width="600" zoomable="yes"}
 
-Pour obtenir la liste détaillée de ces paramètres, voir [Génération automatique des champs de produit](../configuration-reference/catalog/catalog.md#product-fields-auto-generation) dans le _Guide de référence de configuration_.
+Pour obtenir une liste détaillée de ces paramètres, voir [Génération automatique des champs de produit](../configuration-reference/catalog/catalog.md#product-fields-auto-generation) dans la _Référence de configuration_.
 
 ### Modifier la valeur de l’espace réservé
 
 1. Dans la barre latérale _Admin_, accédez à **[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**.
 
-1. Dans le panneau de gauche, développez **[!UICONTROL Catalog]** et choisissez **[!UICONTROL Catalog]** en dessous.
+1. Dans le panneau de gauche, développez **[!UICONTROL Catalog]** et choisissez **[!UICONTROL Catalog]** sous.
 
-1. Développez ![Sélecteur de développement](../assets/icon-display-expand.png) la section **[!UICONTROL Product Fields Auto-Generation]** et apportez les modifications nécessaires aux valeurs de l’espace réservé.
+1. Développez le sélecteur d’extension ![](../assets/icon-display-expand.png) dans la section **[!UICONTROL Product Fields Auto-Generation]** et apportez les modifications nécessaires aux valeurs de l’espace réservé.
 
    Par exemple, si vous souhaitez inclure un mot-clé spécifique pour chaque produit ou expression à inclure dans chaque méta-description, saisissez directement la valeur dans le champ approprié.
 
@@ -118,7 +114,7 @@ Pour obtenir la liste détaillée de ces paramètres, voir [Génération automat
    >
    >Si vous souhaitez conserver les valeurs d’espace réservé existantes, conservez les accolades doubles qui encadrent chaque balise.
 
-1. Cliquez ensuite sur **[!UICONTROL Save Config]**.
+1. Une fois terminé, cliquez sur **[!UICONTROL Save Config]**.
 
 ### Espaces réservés courants
 

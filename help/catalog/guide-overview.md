@@ -33,9 +33,9 @@ topic_v2:
     internal-label: Optimization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c425649d00a0a57f84ce4042d33f6d0c5eabe99c
+source-git-commit: f93a1277fb568674c4df853bf30758896d0100c8
 workflow-type: tm+mt
-source-wordcount: '498'
+source-wordcount: '473'
 ht-degree: 3%
 ---
 # Guide de gestion des catalogues Adobe Commerce
@@ -54,10 +54,9 @@ Ce guide couvre les sujets suivants :
 | [Catégories](categories.md) | Établissez la structure des catégories de base de votre catalogue de manière à optimiser l’expérience de l’acheteur sur votre storefront. |
 | [Produits](products-list.md) | Créez des produits simples à complexes avec plusieurs options, échantillons, lots personnalisables. Créez des produits téléchargeables et des produits virtuels pour des services et d’autres éléments non tangibles. |
 | [Catalogues partagés](../b2b/enable-basic-features.md) | Les catalogues partagés permettent aux commerçants de proposer à différentes sociétés des assortiments de produits sélectionnés et des prix personnalisés. Nécessite une licence B2B Adobe Commerce et une configuration, y compris les comptes de société et les fonctionnalités de catalogue partagé. |
-| [Enrichissement du catalogue](catalog-enrichment.md) | Examinez et appliquez les améliorations suggérées par l’IA aux noms et descriptions des produits afin que votre catalogue soit représenté avec précision dans LLM et la découverte assistée par l’IA. |
 | [Attributs de produit](product-attributes.md) | Créez des attributs avec des commandes d’entrée pour les options de produit et pour fournir des informations supplémentaires sur les pages de produit. |
-| [Vues du catalogue](../optimizer/setup/catalog-view.md) [!BADGE SaaS uniquement]{type=Positive url="https://experienceleague.adobe.com/fr/docs/commerce/user-guides/product-solutions" tooltip="S’applique uniquement aux projets Adobe Commerce as a Cloud Service et Adobe Commerce Optimizer (infrastructure SaaS gérée par Adobe)."} | Pour les déploiements Commerce utilisant les services de marchandisage avec le modèle de données de catalogue composable (CCDM), définissez les produits et les prix qu’un client peut récupérer en combinant des sources de catalogue, des couches de catalogue, des politiques et des livres de prix pour chaque marque, région, unité opérationnelle ou canal. Vous pouvez éventuellement restreindre une vue de catalogue pour la rendre privée. |
-| [Politiques](../optimizer/setup/policies.md) [!BADGE SaaS uniquement]{type=Positive url="https://experienceleague.adobe.com/fr/docs/commerce/user-guides/product-solutions" tooltip="S’applique uniquement aux projets Adobe Commerce as a Cloud Service et Adobe Commerce Optimizer (infrastructure SaaS gérée par Adobe)."} | Pour les déploiements Commerce à l’aide du CCDM, définissez les filtres d’accès aux données qui contrôlent les produits fournis par chaque vue de catalogue, afin que le contenu approprié soit envoyé à la destination appropriée. |
+| [Vues du catalogue](../optimizer/setup/catalog-view.md) [!BADGE SaaS uniquement]{type=Positive url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="S’applique uniquement aux projets Adobe Commerce as a Cloud Service et Adobe Commerce Optimizer (infrastructure SaaS gérée par Adobe)."} | Pour les déploiements Commerce utilisant les services de marchandisage avec le modèle de données de catalogue composable (CCDM), définissez les produits et les prix qu’un client peut récupérer en combinant des sources de catalogue, des couches de catalogue, des politiques et des livres de prix pour chaque marque, région, unité opérationnelle ou canal. Vous pouvez éventuellement restreindre une vue de catalogue pour la rendre privée. |
+| [Politiques](../optimizer/setup/policies.md) [!BADGE SaaS uniquement]{type=Positive url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="S’applique uniquement aux projets Adobe Commerce as a Cloud Service et Adobe Commerce Optimizer (infrastructure SaaS gérée par Adobe)."} | Pour les déploiements Commerce à l’aide du CCDM, définissez les filtres d’accès aux données qui contrôlent les produits fournis par chaque vue de catalogue, afin que le contenu approprié soit envoyé à la destination appropriée. |
 
 {style="table-layout:auto"}
 

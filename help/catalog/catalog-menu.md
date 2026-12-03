@@ -24,9 +24,9 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4bf2ad3e392f1a53859b647f64419736acc8d997
+source-git-commit: f93a1277fb568674c4df853bf30758896d0100c8
 workflow-type: tm+mt
-source-wordcount: '222'
+source-wordcount: '167'
 ht-degree: 0%
 ---
 # Menu [!UICONTROL Catalog]
@@ -37,13 +37,13 @@ Le menu [!UICONTROL Catalog] permet d’accéder facilement aux outils de créat
 
 >[!TAB Adobe Commerce]
 
-[!BADGE PaaS uniquement]{type=Informative url="https://experienceleague.adobe.com/fr/docs/commerce/user-guides/product-solutions" tooltip="S’applique uniquement aux projets Adobe Commerce on Cloud (infrastructure PaaS gérée par Adobe) et aux projets On-premise."}
+[!BADGE PaaS uniquement]{type=Informative url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="S’applique uniquement aux projets Adobe Commerce on Cloud (infrastructure PaaS gérée par Adobe) et aux projets On-premise."}
 
 ![Menu Catalogue](./assets/admin-menu-catalog.png){width="300" zoomable="yes"}
 
 >[!TAB Adobe Commerce as a Cloud Service]
 
-[!BADGE SaaS uniquement]{type=Positive url="https://experienceleague.adobe.com/fr/docs/commerce/user-guides/product-solutions" tooltip="S’applique uniquement aux projets Adobe Commerce as a Cloud Service et Adobe Commerce Optimizer (infrastructure SaaS gérée par Adobe)."}
+[!BADGE SaaS uniquement]{type=Positive url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="S’applique uniquement aux projets Adobe Commerce as a Cloud Service et Adobe Commerce Optimizer (infrastructure SaaS gérée par Adobe)."}
 
 ![Menu Catalogue](./assets/admin-menu-catalog-accs.png){width="300" zoomable="yes"}
 
@@ -70,9 +70,3 @@ Créez la structure [category](categories.md) qui est la base de la navigation d
 Pour les magasins où Adobe Commerce B2B est installé et activé, [les catalogues partagés](/help/b2b/catalog-shared.md) vous permettent de proposer des tarifs personnalisés à différentes sociétés.
 
 ![Produits de catalogue partagé](./assets/shared-catalog-setup.png){width="700" zoomable="yes"}
-
-## [!UICONTROL Catalog enrichment]
-
-[!BADGE PaaS uniquement]{type=Informative url="https://experienceleague.adobe.com/fr/docs/commerce/user-guides/product-solutions" tooltip="S’applique uniquement aux projets Adobe Commerce on Cloud (infrastructure PaaS gérée par Adobe) et aux projets On-premise."}
-
-Utilisez [l’enrichissement du catalogue](catalog-enrichment.md) pour examiner et appliquer les améliorations suggérées par l’IA aux noms de produit et aux descriptions longues afin que votre catalogue soit représenté avec précision dans LLM et la découverte assistée par l’IA.
