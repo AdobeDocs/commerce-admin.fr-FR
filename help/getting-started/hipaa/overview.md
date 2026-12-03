@@ -3,7 +3,7 @@ title: Préparation du HIPAA pour Adobe Commerce
 description: Découvrez comment ajouter l’extension Adobe Commerce HIPAA-Ready et obtenir des fonctionnalités supplémentaires qui vous permettent de respecter vos obligations HIPAA.
 feature: Security, Compliance
 exl-id: 4b3eb5b0-4475-47df-92a9-10d12fec1e66
-badgePaas: label="PaaS uniquement" type="Informative" url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="S’applique uniquement aux projets Adobe Commerce on Cloud (infrastructure PaaS gérée par Adobe) et aux projets On-premise."
+badgePaas: label="PaaS uniquement" type="Informative" url="https://experienceleague.adobe.com/fr/docs/commerce/user-guides/product-solutions" tooltip="S’applique uniquement aux projets Adobe Commerce on Cloud (infrastructure PaaS gérée par Adobe) et aux projets On-premise."
 TQID: https://experienceleague.adobe.com/0K0f6Rb5ukFbiCj4ySxhl-4-OzJ4Luu2nKwhTHGeYW8
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
@@ -60,7 +60,7 @@ ht-degree: 1%
 
 **Loi sur la portabilité et la responsabilité de l&#39;assurance-maladie (HIPAA)**
 
-La Health Insurance Portability and Accountability Act (HIPAA) est la principale loi fédérale sur la confidentialité des soins de santé aux États-Unis et est appliquée par le Department of Health and Human Services (HHS) des États-Unis. La loi HIPAA s’applique à _les entités couvertes_ (telles que les prestataires de soins de santé, les assureurs et les chambres de compensation) et à _les partenaires commerciaux_ (tels que les entités qui fournissent des services aux entités couvertes). Les exigences de la loi HIPAA sont définies selon trois règles distinctes : règle de confidentialité, règle de sécurité et règle de notification de violation. Adobe agit en tant qu’associé commercial pour certains produits, qu’Adobe classe comme « services conformes à la norme HIPAA ». Les données réglementées par la loi HIPAA sont appelées _informations de santé protégées_ ou ISP. Les ISP sont un sous-ensemble d&#39;informations sur la santé qui (1) est créé ou reçu par un prestataire de soins de santé, un régime de soins de santé ou un centre d&#39;échange de soins de santé, (2) se rapporte à la santé ou à l&#39;état physique ou mental passé, présent ou futur d&#39;une personne, à la prestation de soins de santé à une personne, ou au paiement passé, présent ou futur de la prestation de soins de santé à une personne, et (3) identifie la personne ou à l&#39;égard duquel il existe une base raisonnable de croire que les informations peuvent être utilisées pour identifier la personne. Les règles de confidentialité et de sécurité de la loi HIPAA exigent qu&#39;une entité couverte obtienne des assurances écrites de la part d&#39;un associé commercial sous la forme d&#39;un accord d&#39;associé commercial, ou BAA, exigeant de l&#39;associé commercial qu&#39;il protège la confidentialité et la sécurité des ISP de l&#39;entité couverte. Pour plus d’informations, voir [Produits et services HIPAA et Adobe](https://www.adobe.com/trust/compliance/hipaa-hds/hipaa-ready.html) dans le Centre de gestion de la confidentialité Adobe.
+La Health Insurance Portability and Accountability Act (HIPAA) est la principale loi fédérale sur la confidentialité des soins de santé aux États-Unis et est appliquée par le Department of Health and Human Services (HHS) des États-Unis. La loi HIPAA s’applique à _les entités couvertes_ (telles que les prestataires de soins de santé, les assureurs et les chambres de compensation) et à _les partenaires commerciaux_ (tels que les entités qui fournissent des services aux entités couvertes). Les exigences de la loi HIPAA sont définies selon trois règles distinctes : règle de confidentialité, règle de sécurité et règle de notification de violation. Adobe agit en tant qu’associé commercial pour certains produits, qu’Adobe classe comme « services conformes à la norme HIPAA ». Les données réglementées par la loi HIPAA sont appelées _informations de santé protégées_ ou ISP. Les ISP sont un sous-ensemble d&#39;informations sur la santé qui (1) est créé ou reçu par un prestataire de soins de santé, un régime de soins de santé ou un centre d&#39;échange de soins de santé, (2) se rapporte à la santé ou à l&#39;état physique ou mental passé, présent ou futur d&#39;une personne, à la prestation de soins de santé à une personne, ou au paiement passé, présent ou futur de la prestation de soins de santé à une personne, et (3) identifie la personne ou à l&#39;égard duquel il existe une base raisonnable de croire que les informations peuvent être utilisées pour identifier la personne. Les règles de confidentialité et de sécurité de la loi HIPAA exigent qu&#39;une entité couverte obtienne des assurances écrites de la part d&#39;un associé commercial sous la forme d&#39;un accord d&#39;associé commercial, ou BAA, exigeant de l&#39;associé commercial qu&#39;il protège la confidentialité et la sécurité des ISP de l&#39;entité couverte. Pour plus d’informations, voir [Produits et services HIPAA et Adobe](https://www.adobe.com/fr/trust/compliance/hipaa-hds/hipaa-ready.html) dans le Centre de gestion de la confidentialité Adobe.
 
 >[!ENDSHADEBOX]
 
@@ -82,8 +82,8 @@ Le tableau suivant montre la compatibilité entre les versions d’Adobe Commerc
 
 | Adobe Commerce | Pris en charge | Remarques |
 |----------------|-----------|-------|
-| 2.4.8-p5 | 1.3.0 | La prise en charge de la version 2.4.8-p5 nécessite un [correctif de compatibilité](https://experienceleague.adobe.com/en/docs/experience-cloud-kcs/kbarticles/ka-30555) |
-| 2.4.7-p4 et versions ultérieures -p | 1.2.0 | La prise en charge de la version 2.4.7-p4 nécessite un [correctif de compatibilité](https://experienceleague.adobe.com/en/docs/experience-cloud-kcs/kbarticles/ka-27147) |
+| 2.4.8-p5 | 1.3.0 | La prise en charge de la version 2.4.8-p5 nécessite un [correctif de compatibilité](https://experienceleague.adobe.com/fr/docs/experience-cloud-kcs/kbarticles/ka-30555) |
+| 2.4.7-p4 et versions ultérieures -p | 1.2.0 | La prise en charge de la version 2.4.7-p4 nécessite un [correctif de compatibilité](https://experienceleague.adobe.com/fr/docs/experience-cloud-kcs/kbarticles/ka-27147) |
 | 2.4.6-p9 - 2.4.6-p10 | 1.2.0 | |
 | 2.4.6-p8 | 1.1.0 | La prise en charge de [services de données](#adobe-commerce-services) a été introduite dans la version 1.1.0 |
 | 2.4.6-p3 - 2.4.6-p7 | 1.0.0 | |
@@ -102,7 +102,7 @@ Le tableau suivant montre la compatibilité entre les versions d’Adobe Commerc
 >[!BEGINSHADEBOX]
 
 - Adobe a configuré votre compte Adobe Commerce pour accéder à l’extension conforme à la loi HIPAA.
-- Accès à [repo.magento.com](https://repo.magento.com) pour installer l&#39;extension. Pour générer des clés et obtenir les droits nécessaires, voir [Obtenir vos clés d&#39;authentification](https://experienceleague.adobe.com/en/docs/commerce-operations/installation-guide/prerequisites/authentication-keys).
+- Accès à [repo.magento.com](https://repo.magento.com) pour installer l&#39;extension. Pour générer des clés et obtenir les droits nécessaires, voir [Obtenir vos clés d&#39;authentification](https://experienceleague.adobe.com/fr/docs/commerce-operations/installation-guide/prerequisites/authentication-keys).
 
 >[!ENDSHADEBOX]
 
@@ -110,13 +110,13 @@ Installez la dernière version de l’extension Adobe HIPAA-Ready Services (`mag
 
 >[!NOTE]
 >
->Pour vous assurer que les données d’événement de back-office envoyées à Experience Platform sont conformes à la loi HIPAA, consultez le [guide d’extension de connexion aux données](https://experienceleague.adobe.com/en/docs/commerce/data-connection/fundamentals/install#install-the-data-services-hipaa-extension).
+>Pour vous assurer que les données d’événement de back-office envoyées à Experience Platform sont conformes à la loi HIPAA, consultez le [guide d’extension de connexion aux données](https://experienceleague.adobe.com/fr/docs/commerce/data-connection/fundamentals/install#install-the-data-services-hipaa-extension).
 
 1. Sur votre station de travail locale, accédez au répertoire du projet d’infrastructure cloud d’Adobe Commerce.
 
    >[!NOTE]
    >
-   >Pour plus d’informations sur la gestion locale des environnements de projet Commerce, consultez [Gestion des branches avec l’interface en ligne de commande](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/cli-branches) dans le _Guide d’utilisation d’Adobe Commerce sur les infrastructures cloud_.
+   >Pour plus d’informations sur la gestion locale des environnements de projet Commerce, consultez [Gestion des branches avec l’interface en ligne de commande](https://experienceleague.adobe.com/fr/docs/commerce-on-cloud/user-guide/develop/cli-branches) dans le _Guide d’utilisation d’Adobe Commerce sur les infrastructures cloud_.
 
 1. Extrayez la branche d’environnement pour effectuer la mise à jour à l’aide de l’interface de ligne de commande Adobe Commerce Cloud.
 
@@ -144,7 +144,7 @@ Installez la dernière version de l’extension Adobe HIPAA-Ready Services (`mag
    git push origin <branch-name>
    ```
 
-   L’envoi des mises à jour lance le [processus de déploiement cloud de Commerce](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/deploy/process) pour appliquer les modifications. Vérifiez le statut du déploiement dans le [journal de déploiement](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/test/log-locations).
+   L’envoi des mises à jour lance le [processus de déploiement cloud de Commerce](https://experienceleague.adobe.com/fr/docs/commerce-on-cloud/user-guide/develop/deploy/process) pour appliquer les modifications. Vérifiez le statut du déploiement dans le [journal de déploiement](https://experienceleague.adobe.com/fr/docs/commerce-on-cloud/user-guide/develop/test/log-locations).
 
 ### Vérification de l’installation
 
@@ -318,12 +318,12 @@ Le tableau suivant répertorie les services Adobe Commerce disponibles pour l’
 |-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------|------------|
 | [Adobe Developer App Builder](https://developer.adobe.com/app-builder/docs/intro_and_overview/) | Oui | Oui |
 | [Maillage API pour Adobe Developer App Builder](https://developer.adobe.com/graphql-mesh-gateway/) | Oui | Oui |
-| [Exportation de données SaaS](https://experienceleague.adobe.com/en/docs/commerce/saas-data-export/overview) | Oui | Oui |
-| [Recherche en direct](https://experienceleague.adobe.com/en/docs/commerce/live-search/overview) | Non | Non |
-| [Recommandations De Produits](https://experienceleague.adobe.com/en/docs/commerce/product-recommendations/overview) | Non | Non |
-| [Services De Paiement](https://experienceleague.adobe.com/en/docs/commerce/payment-services/guide-overview) | Non | Non |
-| [Événements Back-Office De Connexion Aux Données](https://experienceleague.adobe.com/en/docs/commerce/data-connection/event-forwarding/events-backoffice) | Oui | Oui |
-| [Événements De Storefront De Connexion De Données](https://experienceleague.adobe.com/en/docs/commerce/data-connection/event-forwarding/events#storefront-events) | Non | Non |
+| [Exportation de données SaaS](https://experienceleague.adobe.com/fr/docs/commerce/saas-data-export/overview) | Oui | Oui |
+| [Recherche en direct](https://experienceleague.adobe.com/fr/docs/commerce/live-search/overview) | Non | Non |
+| [Recommandations De Produits](https://experienceleague.adobe.com/fr/docs/commerce/product-recommendations/overview) | Non | Non |
+| [Services De Paiement](https://experienceleague.adobe.com/fr/docs/commerce/payment-services/guide-overview) | Non | Non |
+| [Événements Back-Office De Connexion Aux Données](https://experienceleague.adobe.com/fr/docs/commerce/data-connection/event-forwarding/events-backoffice) | Oui | Oui |
+| [Événements De Storefront De Connexion De Données](https://experienceleague.adobe.com/fr/docs/commerce/data-connection/event-forwarding/events#storefront-events) | Non | Non |
 | [Audience Activation](/help/customers/audience-activation.md) | Non | Non |
 
 ### Outils
@@ -336,7 +336,7 @@ L’[outil d’analyse de sécurité](../../systems/security-scan.md) pour Adobe
 - Toutes les extensions installées correspondent à une liste autorisée prédéfinie
 - Aucun service Adobe non pris en charge n’est installé.
 
-Vous pouvez [configurer l&#39;outil](../../systems/security-scan.md#run-a-security-scan) pour vous envoyer des notifications par e-mail avec les détails des analyses planifiées ou [afficher manuellement les rapports](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/launch/overview).
+Vous pouvez [configurer l&#39;outil](../../systems/security-scan.md#run-a-security-scan) pour vous envoyer des notifications par e-mail avec les détails des analyses planifiées ou [afficher manuellement les rapports](https://experienceleague.adobe.com/fr/docs/commerce-on-cloud/user-guide/launch/overview).
 
 ## Disabled features
 
@@ -344,7 +344,7 @@ Pour se conformer aux exigences de la loi HIPAA, certaines fonctionnalités pris
 
 Les fonctionnalités suivantes sont désactivées par défaut dans le module de préparation à la loi HIPAA. Les commerçants peuvent activer l&#39;une de ces fonctionnalités à leurs propres risques.
 
-- **[E-mail transactionnel](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/project/sendgrid)**—SendGrid est désactivé par défaut, car le service n&#39;est pas conforme à la loi HIPAA. Adobe Commerce propose une option d’intégration que vous pouvez utiliser avec votre propre compte [AWS Simple Email Service](https://docs.aws.amazon.com/ses/). Pour plus d’informations sur la configuration, contactez votre gestionnaire de compte technique client ou l’assistance Adobe Commerce.
+- **[E-mail transactionnel](https://experienceleague.adobe.com/fr/docs/commerce-on-cloud/user-guide/project/sendgrid)**—SendGrid est désactivé par défaut, car le service n&#39;est pas conforme à la loi HIPAA. Adobe Commerce propose une option d’intégration que vous pouvez utiliser avec votre propre compte [AWS Simple Email Service](https://docs.aws.amazon.com/ses/). Pour plus d’informations sur la configuration, contactez votre gestionnaire de compte technique client ou l’assistance Adobe Commerce.
 
 - **[Passage en caisse des invités](../../stores-purchase/checkout-guest.md)** : cette fonctionnalité présente un risque potentiel pour divers aspects de la loi HIPAA, notamment la journalisation, le contrôle d’accès, l’hygiène et la traçabilité des ISP, et potentiellement plus encore.
 
