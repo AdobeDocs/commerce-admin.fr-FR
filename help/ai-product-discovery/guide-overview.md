@@ -21,7 +21,7 @@ La découverte de produits est la manière dont les acheteurs trouvent et évalu
 
 Regardez la vidéo suivante pour découvrir pourquoi la découverte de produits est importante et comment vous pouvez utiliser Adobe Commerce pour améliorer la façon dont les agents d’IA accèdent aux produits, les comprennent et les font correspondre aux intentions d’achat.
 
->[!VIDEO](https://video.tv.adobe.com/v/3492287)
+>[!VIDEO](https://video.tv.adobe.com/v/3492325?captions=fre_fr)
 
 Les acheteurs décrivent souvent un besoin, une utilisation ou une préférence plutôt que de rechercher un nom de produit ou un attribut technique exact. Pour faire correspondre ces requêtes aux produits pertinents, les agents d’IA ont besoin d’informations sur les produits qui sont à la fois structurées et significatives pour les acheteurs.
 
