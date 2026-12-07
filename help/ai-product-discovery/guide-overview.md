@@ -2,9 +2,9 @@
 title: Découverte de produits par l’IA
 description: Découvrez comment l’enrichissement du catalogue [!DNL Adobe Commerce] et l’enrichissement PDP permettent de combler les lacunes dans les données structurées du produit et dans la copie ciblée sur l’acheteur pour la découverte de produits par IA.
 role: Admin, User, Leader
-source-git-commit: f2cf82dad7ec3c86a3b9a0a5635556ac2e77dd05
+source-git-commit: 1289923f2ce126f0b4dd018715258b3afbf9cb1c
 workflow-type: tm+mt
-source-wordcount: '863'
+source-wordcount: '893'
 ht-degree: 0%
 ---
 # Découverte de produits par l’IA
@@ -18,6 +18,10 @@ La découverte de produits est la manière dont les acheteurs trouvent et évalu
 - Administrateurs [!DNL Adobe Commerce] responsables des données de catalogue, des services et de l’accès administrateur.
 
 ## Importance de la découverte de produits
+
+Regardez la vidéo suivante pour découvrir pourquoi la découverte de produits est importante et comment vous pouvez utiliser Adobe Commerce pour améliorer la façon dont les agents d’IA accèdent aux produits, les comprennent et les font correspondre aux intentions d’achat.
+
+>[!VIDEO](https://video.tv.adobe.com/v/3492287)
 
 Les acheteurs décrivent souvent un besoin, une utilisation ou une préférence plutôt que de rechercher un nom de produit ou un attribut technique exact. Pour faire correspondre ces requêtes aux produits pertinents, les agents d’IA ont besoin d’informations sur les produits qui sont à la fois structurées et significatives pour les acheteurs.
 
