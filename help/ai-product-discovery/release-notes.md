@@ -25,7 +25,7 @@ La version 2.1.4 corrige le problème de connexion avec Adobe ID lorsque l’adm
 
 ### Correctifs et améliorations {#fixes-2-1-4}
 
-![Correction d’un problème ](../assets/fix.svg)**Connexion à Adobe ID sur une URL d’administration personnalisée**—Vous pouvez désormais vous connecter avec votre Adobe ID lorsque l’URL d’administration utilise un hôte ou un port différent de celui de l’URL de base du magasin. Auparavant, la connexion échouait avec l’erreur `This page must be opened by the catalog-enrichment component.` Aucune modification de configuration n’est requise.
+![Correction d’un problème &#x200B;](../assets/fix.svg)**Connexion à Adobe ID sur une URL d’administration personnalisée**—Vous pouvez désormais vous connecter avec votre Adobe ID lorsque l’URL d’administration utilise un hôte ou un port différent de celui de l’URL de base du magasin. Auparavant, la connexion échouait avec l’erreur `This page must be opened by the catalog-enrichment component.` Aucune modification de configuration n’est requise.
 
 >[!IMPORTANT]
 >
