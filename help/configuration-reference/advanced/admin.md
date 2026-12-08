@@ -1,6 +1,6 @@
 ---
 title: '[!UICONTROL Advanced] > [!UICONTROL Admin]'
-description: Vérifiez les paramètres de configuration sur la page [!UICONTROL Admin] de [!UICONTROL Advanced] &gt ; de l’administrateur Commerce.
+description: Vérifiez les paramètres de configuration sur la page [!UICONTROL Advanced] > [!UICONTROL Admin] de l’administrateur Commerce.
 exl-id: 546b8d01-9611-4415-ab2b-29be560316f5
 role: Admin
 feature: Configuration, Admin Workspace
@@ -63,23 +63,23 @@ ht-degree: 0%
 
 ## [!UICONTROL Admin User Emails]
 
-![Admin User Emails](./assets/admin-admin-user-emails.png)<!-- zoom -->
+![E-Mails Des Utilisateurs Administrateurs](./assets/admin-admin-user-emails.png)<!-- zoom -->
 
-Pour plus d’informations sur la modification de ces paramètres, voir [Mot de passe oublié et e-mail de réinitialisation](../../systems/permissions-users-all.md#forgotten-password-and-reset-emails).
+Pour plus d&#39;informations sur la modification de ces paramètres, voir [Mot de passe oublié et e-mail de réinitialisation](../../systems/permissions-users-all.md#forgotten-password-and-reset-emails).
 
 | Champ | [Portée](../../getting-started/websites-stores-views.md#scope-settings) | Description |
 |---------------------------------------------|------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | [!UICONTROL Forgot Password Email Template] | Global | Identifie le modèle d’e-mail utilisé pour le message envoyé lorsqu’un utilisateur administrateur oublie son mot de passe. Modèle par défaut : `Forgot Admin Password` |
-| [!UICONTROL Forgot and Reset Email Sender] | Global | Identifie le contact du magasin qui apparaît comme l’expéditeur de l’e-mail _Mot de passe oublié_. Expéditeur par défaut : `General Contact`<br/>Autres options d’expéditeur : `Sales Representative`, `Customer Support`, `Custom Email` |
+| [!UICONTROL Forgot and Reset Email Sender] | Global | Identifie le contact du magasin qui apparaît comme l&#39;expéditeur de l&#39;e-mail _Mot de passe oublié_. Expéditeur par défaut : `General Contact`<br/>Autres options d&#39;expéditeur : `Sales Representative`, `Customer Support`, `Custom Email` |
 | [!UICONTROL User Notification Template] | Global | Détermine le modèle d’e-mail utilisé par défaut pour les notifications de l’administrateur. Modèle par défaut : `User Notification` |
 
 {style="table-layout:auto"}
 
 ## [!UICONTROL Startup Page]
 
-![Page de démarrage](./assets/admin-startup-page.png)<!-- zoom -->
+![Page De Démarrage](./assets/admin-startup-page.png)<!-- zoom -->
 
-Pour plus d’informations sur la modification de ces paramètres, voir [Modifier la page de démarrage](../../getting-started/admin-dashboard.md#change-the-startup-page) dans le _Guide de prise en main_.
+Pour plus d&#39;informations sur la modification de ces paramètres, voir [Modifier la page de démarrage](../../getting-started/admin-dashboard.md#change-the-startup-page) dans le _Guide de prise en main_.
 
 | Champ | [Portée](../../getting-started/websites-stores-views.md#scope-settings) | Description |
 |---------------------------|------------------------------------------------------------------------|------------------------------------------------------------------|
@@ -87,7 +87,7 @@ Pour plus d’informations sur la modification de ces paramètres, voir [Modifie
 
 {style="table-layout:auto"}
 
-### [!UICONTROL Startup Page] des options
+### [!UICONTROL Startup Page] options
 
 | Zone |                                                                                                                                                                                                                                                                                                                                                                           | Option |
 |---------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -102,7 +102,7 @@ Pour plus d’informations sur la modification de ces paramètres, voir [Modifie
 |                                                         | [`User Content`](../../catalog/settings-advanced-product-reviews.md) | [`All Reviews`](../../catalog/settings-advanced-product-reviews.md) <br/>[`Pending Reviews`](../../merchandising-promotions/product-reviews-moderate.md) <br/> |
 | `Content` | `Elements` | [`Pages`](../../content-design/pages.md)<br/>[`Hierarchy`](../../content-design/page-hierarchy.md) ![Adobe Commerce](../../assets/adobe-logo.svg)<br/>[`Blocks`](../../content-design/blocks.md)<br/>[`Dynamic Blocks`](../../content-design/dynamic-blocks.md) ![Adobe Commerce](../../assets/adobe-logo.svg)<br/>[`Widgets`](../../content-design/widgets.md)<br/>[`Media Gallery`](../../content-design/media-storage.md) |
 |                                                         | `Design` | [`Configuration`](../../content-design/configuration.md)<br/>[`Themes`](../../content-design/themes.md)<br/>[`Schedule`](../../content-design/schedule.md) |
-|                                                         | `Content Staging` ![Adobe Commerce](../../assets/adobe-logo.svg)<br /> | [Tableau de bord](../../content-design/content-staging.md) |
+|                                                         | `Content Staging` ![Adobe Commerce](../../assets/adobe-logo.svg)<br /> | [Tableau De Bord](../../content-design/content-staging.md) |
 | `Reports` | [`Marketing`](../../getting-started/marketing-reports.md) | `Products in Cart`<br />`Search Terms`<br />`Abandoned Carts`<br />`Newsletter Problem Reports` |
 |                                                         | [`Reviews`](../../getting-started/review-reports.md) | `By Customer`<br/> `By Products`<br/> |
 |                                                         | [`Sales`](../../getting-started/sales-reports.md) | `Orders`<br/>`Tax`<br/>`Invoiced`<br/>`Shipping`<br/>`Refunds`<br/>`Coupons`<br/>`PayPal Settlement`<br/>`Braintree Settlement` |
@@ -151,13 +151,13 @@ The [!UICONTROL Unified Experience] option is available in Adobe Commerce deploy
 
 ![URL de base d’administration](./assets/admin-admin-base-url.png)<!-- zoom -->
 
-Pour plus d’informations sur la définition de ces options, voir [Configurer l’URL de base](../../stores-purchase/store-urls.md#configure-the-base-url) dans le _Guide d’expérience des magasins et des achats_.
+Pour plus d’informations sur la définition de ces options, consultez [Configurer l’URL de base](../../stores-purchase/store-urls.md#configure-the-base-url) dans le _Guide des magasins et de l’expérience d’achat_.
 
 | Champ | [Portée](../../getting-started/websites-stores-views.md#scope-settings) | Description |
 |------------------------------------|------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | [!UICONTROL Use Custom Admin URL] | Global | Détermine si une URL personnalisée est utilisée pour accéder à l’administrateur. Options : `Yes` / `No` |
-| [!UICONTROL Custom Admin URL] | Global | Indique une URL personnalisée pour accéder à l’administrateur. Par défaut, l’URL d’administration est identique à l’URL de base.<br/>**Important :** l’URL d’administration doit se trouver dans la même installation Commerce et avoir la même racine de document que le storefront. |
-| [!UICONTROL Use Custom Admin Path] | Global | Détermine si un chemin personnalisé est utilisé pour accéder à l’administrateur. Le chemin d’accès par défaut est `admin`. Options : `Yes` / `No` |
+| [!UICONTROL Custom Admin URL] | Global | Indique une URL personnalisée pour accéder à l’administrateur. Par défaut, l’URL d’administration est identique à l’URL de base.<br/>**Important :** L’URL d’administration doit se trouver dans la même installation Commerce et avoir la même racine de document que le storefront. |
+| [!UICONTROL Use Custom Admin Path] | Global | Détermine si un chemin personnalisé est utilisé pour accéder à l’administrateur. Le chemin par défaut est `admin`. Options : `Yes` / `No` |
 | [!UICONTROL Custom Admin Path] | Global | Remplace le nom du chemin d’accès d’administration par défaut par quelque chose de difficile à deviner. Saisissez le nom du chemin d’accès personnalisé en minuscules. Par exemple : `aardvark` |
 
 {style="table-layout:auto"}
@@ -166,12 +166,12 @@ Pour plus d’informations sur la définition de ces options, voir [Configurer l
 
 ![Sécurité](./assets/admin-security.png)<!-- zoom -->
 
-Pour plus d’informations sur la définition de ces options, consultez [Configurer la sécurité d’administration](../../systems/security-admin.md) dans le _Guide des systèmes d’administration_.
+Pour plus d&#39;informations sur la définition de ces options, consultez la section [Configurer la sécurité de l&#39;administrateur](../../systems/security-admin.md) dans le _Guide des systèmes d&#39;administration_.
 
 | Champ | [Portée](../../getting-started/websites-stores-views.md#scope-settings) | Description |
 |--------------------------------------------------------|------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | [!UICONTROL Admin Account Sharing] | Affichage de la boutique | Détermine si un utilisateur administrateur peut être connecté au même compte simultanément à partir de différents appareils. Options : <br/>**`Yes`**- Autorise plusieurs sessions actives à partir du même compte administrateur.<br/>**`No`** - Autorise une seule session active par compte d’administrateur. |
-| [!UICONTROL Password Reset Protection Type] | Affichage de la boutique | Détermine la méthode utilisée pour gérer les demandes de réinitialisation de mot de passe. Options : <br/>**`By IP and Email`**- Le mot de passe peut être réinitialisé en ligne une fois qu’une réponse est reçue de la notification envoyée à l’adresse e-mail associée au compte administrateur.<br/>**`By IP`** - Le mot de passe peut être réinitialisé en ligne sans confirmation supplémentaire. <br/>**`By Email`**- Le mot de passe ne peut être réinitialisé qu’en répondant par e-mail à la notification envoyée à l’adresse e-mail associée au compte administrateur.<br/>**`None`** - Seul l’administrateur du magasin peut réinitialiser le mot de passe. |
+| [!UICONTROL Password Reset Protection Type] | Affichage de la boutique | Détermine la méthode utilisée pour gérer les demandes de réinitialisation de mot de passe. Options : <br/>**`By IP and Email`**- Le mot de passe peut être réinitialisé en ligne après réception d&#39;une réponse de la notification à l&#39;adresse e-mail associée au compte administrateur.<br/>**`By IP`** - Le mot de passe peut être réinitialisé en ligne sans confirmation supplémentaire. <br/>**`By Email`**- Le mot de passe ne peut être réinitialisé qu&#39;en répondant par e-mail à la notification envoyée à l&#39;adresse e-mail associée au compte Administrateur.<br/>**`None`** - Seul l&#39;administrateur du magasin peut réinitialiser le mot de passe. |
 | [!UICONTROL Recovery Link Expiration Period (hours)] | Global | Détermine le nombre d&#39;heures pendant lesquelles un lien de récupération de mot de passe reste valide. |
 | [!UICONTROL Max Number of Password Reset Requests] | Affichage de la boutique | Détermine le nombre maximal de demandes de mot de passe qui peuvent être envoyées par heure. |
 | [!UICONTROL Min Time Between Password Reset Requests] | Affichage de la boutique | Détermine le nombre minimum de minutes entre les demandes de réinitialisation de mot de passe. |
@@ -188,9 +188,9 @@ Pour plus d’informations sur la définition de ces options, consultez [Configu
 
 ## [!UICONTROL Dashboard]
 
-![Tableau de bord](./assets/admin-dashboard.png)<!-- zoom -->
+![Tableau De Bord](./assets/admin-dashboard.png)<!-- zoom -->
 
-Pour plus d’informations sur la définition de ces options, voir [Tableau de bord d’administration](../../getting-started/admin-dashboard.md) dans le _Guide de prise en main_.
+Pour plus d’informations sur la définition de ces options, consultez [Tableau de bord d’administration](../../getting-started/admin-dashboard.md) dans le _Guide de prise en main_.
 
 | Champ | [Portée](../../getting-started/websites-stores-views.md#scope-settings) | Description |
 |----------------------------|------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------|
@@ -200,7 +200,7 @@ Pour plus d’informations sur la définition de ces options, voir [Tableau de b
 
 ## [!UICONTROL Admin Grids]
 
-![Grilles d’administration](./assets/admin-admin-grids.png)<!-- zoom -->
+![Grilles D’Administration](./assets/admin-admin-grids.png)<!-- zoom -->
 
 Pour plus d’informations sur la définition de ces options, voir [Limiter l’affichage du produit](../../catalog/products-list.md#limit-product-display) dans le _Guide de gestion des catalogues_.
 
@@ -215,19 +215,19 @@ Pour plus d’informations sur la définition de ces options, voir [Limiter l’
 
 ## [!UICONTROL CAPTCHA]
 
-![&#x200B; CAPTCHA &#x200B;](./assets/admin-captcha.png)<!-- zoom -->
+![CAPTCHA](./assets/admin-captcha.png)<!-- zoom -->
 
 Pour plus d’informations sur la définition de ces options, consultez [CAPTCHA](../../systems/security-captcha.md) dans le _Guide des systèmes d’administration_.
 
 | Champ | [Portée](../../getting-started/websites-stores-views.md#scope-settings) | Description |
 |-------------------------------------------------------|------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | [!UICONTROL Enable CAPTCHA in Admin] | Global | Active le CAPTCHA pour l’identifiant d’administrateur. Options : `Yes` / `No` |
-| [!UICONTROL Font] | Global | Détermine la police utilisée pour afficher le CAPTCHA. Pour ajouter votre propre police, placez le fichier de police dans le même répertoire que votre instance Commerce, puis ajoutez la déclaration au fichier config.xml à `app/code/Magento/Captcha/etc` police par défaut :` LinLibertine` |
+| [!UICONTROL Font] | Global | Détermine la police utilisée pour afficher le CAPTCHA. Pour ajouter votre propre police, placez le fichier de police dans le même répertoire que votre instance Commerce, puis ajoutez la déclaration au fichier config.xml à l’emplacement `app/code/Magento/Captcha/etc` Police par défaut :` LinLibertine` |
 | [!UICONTROL Forms] | Global | Détermine les formulaires dans lesquels CAPTCHA est utilisé. Options : `Admin Login` / `Admin Forgot Password` |
-| [!UICONTROL Displaying Mode] | Global | Détermine le moment où le CAPTCHA s’affiche. Options : <br/>**`Always`**- CAPTCHA est toujours nécessaire pour se connecter.<br/>**`After number of attempts to login`** : affiche le champ [!UICONTROL Number of Unsuccessful Attempts to Login]. Saisissez le nombre de tentatives de connexion autorisées. Une valeur de 0 (zéro) est similaire à la définition du mode d’affichage sur Toujours. Cette option ne couvre pas les formulaires Mot de passe oublié et Créer un utilisateur . Si le CAPTCHA est activé et défini pour apparaître, il est toujours inclus dans le formulaire.<br />**Remarque** : pour suivre le nombre de tentatives de connexion infructueuses, chaque tentative de connexion sous une adresse e-mail et à partir d’une adresse IP est comptabilisée. Le nombre maximal de tentatives de connexion autorisées à partir de la même adresse IP est de 1 000. Cette limitation s’applique uniquement lorsque le CAPTCHA est activé. |
+| [!UICONTROL Displaying Mode] | Global | Détermine le moment où le CAPTCHA s’affiche. Options : <br/>**`Always`**- CAPTCHA est toujours nécessaire pour se connecter.<br/>**`After number of attempts to login`** - Affiche le champ [!UICONTROL Number of Unsuccessful Attempts to Login]. Saisissez le nombre de tentatives de connexion autorisées. Une valeur de 0 (zéro) est similaire à la définition du mode d’affichage sur Toujours. Cette option ne couvre pas les formulaires Mot de passe oublié et Créer un utilisateur . Si le CAPTCHA est activé et défini pour apparaître, il est toujours inclus dans le formulaire.<br />**Remarque** : pour suivre le nombre de tentatives de connexion infructueuses, chaque tentative de connexion sous une adresse e-mail et à partir d’une adresse IP est comptabilisée. Le nombre maximal de tentatives de connexion autorisées à partir de la même adresse IP est de 1 000. Cette limitation s’applique uniquement lorsque le CAPTCHA est activé. |
 | [!UICONTROL Number of Unsuccessful Attempts to Login] | Global | Détermine le nombre de fois qu’une personne peut essayer de se connecter avant que le compte ne soit verrouillé. Pour suivre le nombre de tentatives de connexion infructueuses, le système effectue le suivi des tentatives à partir d’une adresse e-mail à partir d’une seule adresse IP. Le nombre maximal de tentatives autorisées à partir de la même adresse IP est de 1 000. Cette limitation s’applique uniquement si CAPTCHA est activé. |
 | [!UICONTROL CAPTCHA Timeout (minutes)] | Global | Détermine la durée de vie du CAPTCHA actuel. Lorsque le CAPTCHA expire, l’utilisateur ou l’utilisatrice doit recharger la page. |
-| [!UICONTROL Number of Symbols] | Global | Détermine le nombre de symboles utilisés dans le CAPTCHA. La valeur maximale autorisée est de `8`. Vous pouvez également définir une plage, par exemple `5-8`. |
+| [!UICONTROL Number of Symbols] | Global | Détermine le nombre de symboles utilisés dans le CAPTCHA. La valeur maximale autorisée est `8`. Vous pouvez également définir une plage, par exemple : `5-8`. |
 | [!UICONTROL Symbols Used in CAPTCHA] | Global | Détermine quels symboles sont utilisés dans le CAPTCHA. Seules les lettres (a-z et A-Z) et les chiffres (0-9) sont autorisés. L’ensemble par défaut de symboles suggéré dans le champ exclut les symboles similaires tels que i, l ou 1. L’affichage de ces symboles dans CAPTCHA réduit les chances qu’un utilisateur reconnaisse correctement le CAPTCHA. |
 | [!UICONTROL Case Sensitive] | Global | Détermine si les caractères utilisés dans le CAPTCHA sont sensibles à la casse. Options : `Yes` / `No` |
 
@@ -237,9 +237,9 @@ Pour plus d’informations sur la définition de ces options, consultez [CAPTCHA
 
 {{ee-feature}}
 
-![Journalisation des actions d’administration](./assets/admin-actions-logging.png)<!-- zoom -->
+![Journalisation Des Actions D’Administration](./assets/admin-actions-logging.png)<!-- zoom -->
 
-Pour plus d’informations sur la définition de ces options, consultez la section [Archivage des journaux d’actions](../../systems/action-log-archive.md) du _Guide des systèmes d’administration_.
+Pour plus d’informations sur la définition de ces options, consultez [Archive des journaux d’actions](../../systems/action-log-archive.md) dans le _Guide des systèmes d’administration_.
 
 | Champ | [Portée](../../getting-started/websites-stores-views.md#scope-settings) | Description |
 |-----------------------------|------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -249,12 +249,12 @@ Pour plus d’informations sur la définition de ces options, consultez la secti
 
 ## [!UICONTROL Admin Usage]
 
-![Utilisation admin](./assets/admin-usage.png)<!-- zoom -->
+![Utilisation par l’administrateur](./assets/admin-usage.png)<!-- zoom -->
 
-Pour plus d’informations sur la définition de ces options, voir [Collecte de données d’utilisation](../../getting-started/admin.md#usage-data-collection) dans le _Guide de prise en main_.
+Pour plus d&#39;informations sur la définition de ces options, consultez [Collecte de données d&#39;utilisation](../../getting-started/admin.md#usage-data-collection) dans le _Guide de prise en main_.
 
 | Champ | Portée | Description |
 |------------------------------------------|--------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| [!UICONTROL Enable Admin Usage Tracking] | Global | Accorde l’autorisation à Adobe de collecter des données d’utilisation auprès des administrateurs afin d’améliorer l’expérience d’utilisation de l’_administrateur_ et des produits et services associés. L’autorisation de la collecte de données active également le _conseil intégré au produit_ qui est conçu pour apporter du contenu interactif tel que de l’aide, des info-bulles, des guides pratiques, des informations d’intégration, des annonces de fonctionnalités, etc. au _administrateur_. Les administrateurs individuels ne sont pas identifiés dans les données d’utilisation. Options :<br />**`Yes`**- Permet la collecte de données et active le _guidage intégré au produit_.<br />**`No`**. - Ne permet pas la collecte de données et n’active pas les _conseils intégrés au produit_. |
+| [!UICONTROL Enable Admin Usage Tracking] | Global | Accorde l’autorisation à Adobe de collecter des données d’utilisation d’administration pour améliorer l’expérience d’utilisation de _Admin_, ainsi que des produits et services associés. L’autorisation de la collecte de données active également les _conseils intégrés au produit_ qui sont conçus pour apporter du contenu interactif tel que de l’aide, des info-bulles, des guides pratiques, des informations d’intégration, des annonces de fonctionnalités, etc. à _l’administrateur_. Les administrateurs individuels ne sont pas identifiés dans les données d’utilisation. Options :<br />**`Yes`**- Permet la collecte de données et active _les conseils sur le produit_.<br />**`No`** - Ne permet pas la collecte de données et n&#39;active pas les _conseils intégrés au produit_. |
 
 {style="table-layout:auto"}

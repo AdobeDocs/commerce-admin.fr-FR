@@ -1,6 +1,6 @@
 ---
 title: '[!UICONTROL Customers]  > [!UICONTROL Customer Configuration]'
-description: Vérifiez les paramètres de configuration sur la page [!UICONTROL Customer Configuration] de [!UICONTROL Customers] &gt ; de l’administrateur Commerce.
+description: Vérifiez les paramètres de configuration sur la page [!UICONTROL Customers] > [!UICONTROL Customer Configuration] de l’administrateur Commerce.
 exl-id: 596359d7-3891-4e0c-9604-3647032188fd
 feature: Configuration, Customers
 TQID: 'https://experienceleague.adobe.com/eZF-dmYG4p8BwVNA5SWtj-3y2flfLP1H9CRcPsd1tFI'
@@ -51,13 +51,13 @@ ht-degree: 0%
 
 ## [!UICONTROL Account Sharing Options]
 
-![Options de partage de compte](./assets/customer-configuration-account-sharing-options.png)<!-- zoom -->
+![Options De Partage De Compte](./assets/customer-configuration-account-sharing-options.png)<!-- zoom -->
 
 <!-- [Account Sharing Options](https://experienceleague.adobe.com/fr/docs/commerce-admin/customers/customer-accounts/customer-account-scope) -->
 
 | Champ | [Portée](../../getting-started/websites-stores-views.md#scope-settings) | Description |
 |--- |--- |--- |
-| [!UICONTROL Share Customer Accounts] | Global | Détermine l’étendue des comptes client dans la hiérarchie du magasin. Options : <br/>**`Global`**- Les informations de compte client sont partagées avec chaque site web et magasin de l’installation de Commerce.<br/>**`Per Website`** - Les informations du compte client se limitent au site web sur lequel le compte a été créé. |
+| [!UICONTROL Share Customer Accounts] | Global | Détermine l’étendue des comptes client dans la hiérarchie du magasin. Options : <br/>**`Global`**- les informations de compte client sont partagées avec chaque site web et magasin de l’installation Commerce.<br/>**`Per Website`** - Les informations de compte client sont limitées au site web sur lequel le compte a été créé. |
 
 {style="table-layout:auto"}
 
@@ -76,7 +76,7 @@ ht-degree: 0%
 
 ## [!UICONTROL Create New Account Options]
 
-![Options de création de compte](./assets/customer-configuration-create-new-account-options.png)<!-- zoom -->
+![Options De Création De Compte](./assets/customer-configuration-create-new-account-options.png)<!-- zoom -->
 
 ![Créer de nouvelles options de compte (champs TVA)](./assets/customer-configuration-create-new-account-options-vat.png)<!-- zoom -->
 
@@ -84,12 +84,12 @@ ht-degree: 0%
 
 | Champ | [Portée](../../getting-started/websites-stores-views.md#scope-settings) | Description |
 |--- |--- |--- |
-| [!UICONTROL Enable Automatic Assignment to Customer Group] | Affichage de la boutique | Détermine si les clients sont automatiquement affectés au groupe de clients par défaut. Pour afficher le numéro de TVA dans le magasin, définissez Afficher le numéro de TVA dans le storefront, puis sélectionnez `Yes`. Options : <br/>**`Yes`**- Le système ne valide pas automatiquement les ID TVA client et ne modifie pas les groupes de clients.<br/>**`No`** - Le comportement du système est normal et le groupe de clients par défaut peut être défini dans le champ Groupe par défaut . |
+| [!UICONTROL Enable Automatic Assignment to Customer Group] | Affichage de la boutique | Détermine si les clients sont automatiquement affectés au groupe de clients par défaut. Pour afficher le numéro de TVA dans le magasin, définissez Afficher le numéro de TVA dans le storefront, sélectionnez `Yes`. Options : <br/>**`Yes`**- Le système ne valide pas automatiquement les ID TVA client et ne modifie pas les groupes de clients.<br/>**`No`** - Le comportement du système est normal et le groupe de clients par défaut peut être défini dans le champ Groupe par défaut. |
 | [!UICONTROL Default Group] | Affichage de la boutique | Identifie le groupe de clients initial affecté lors de la création d’un compte. |
-| [!UICONTROL Default Value for Disable Automatic Group Changes Based on VAT ID] | Global | (Disponible uniquement si l’étendue de la configuration actuelle est définie sur `Default Group`.) Choisissez si le changement automatique de groupe de clients basé sur l&#39;ID TVA est activé ou désactivé par défaut. Le paramètre peut être remplacé au niveau du produit. Le paramètre influence le comportement du système dans les situations suivantes : <br/> - Identifiant TVA de l&#39;adresse par défaut du client ou de l&#39;adresse par défaut complète change. <br/> - La modification du groupe de clients a été émulée pendant le passage en caisse pour un client enregistré qui n’avait pas d’adresse enregistrée précédemment ou pour un client enregistré pendant le passage en caisse. <br/>Si la modification automatique de groupe est activée, alors dans le premier cas, le groupe de clients change automatiquement, et dans le second cas, le groupe de clients émulé temporairement est affecté au client. Si la modification automatique de groupe est désactivée, le groupe de clients affecté ne change jamais, sauf si un administrateur le modifie manuellement. |
-| [!UICONTROL Show VAT Number on Storefront] | Site internet | Détermine si le numéro de TVA est visible pour les clients du magasin. Options : `Yes` / `No` <br/> Affecte uniquement les comptes clients standard non B2B. Les comptes société possèdent leur propre champ de numéro de TVA distinct. |
+| [!UICONTROL Default Value for Disable Automatic Group Changes Based on VAT ID] | Global | (Disponible uniquement si l&#39;étendue de la configuration actuelle est définie sur `Default Group`.) Choisissez si le changement automatique de groupe de clients basé sur l&#39;ID TVA est activé ou désactivé par défaut. Le paramètre peut être remplacé au niveau du produit. Le paramètre influence le comportement du système dans les situations suivantes : <br/> - L&#39;identifiant de TVA de l&#39;adresse par défaut du client ou l&#39;adresse par défaut complète change. <br/> - La modification du groupe de clients a été émulée pendant le passage en caisse pour un client enregistré qui n&#39;avait pas d&#39;adresse enregistrée précédemment ou pour un client enregistré pendant le passage en caisse. <br/>Si la modification automatique de groupe est activée, alors dans le premier cas le groupe de clients change automatiquement, et dans le second cas le groupe de clients émulé temporairement est affecté au client. Si la modification automatique de groupe est désactivée, le groupe de clients affecté ne change jamais, sauf si un administrateur le modifie manuellement. |
+| [!UICONTROL Show VAT Number on Storefront] | Site internet | Détermine si le numéro de TVA est visible pour les clients du magasin. Options : `Yes` / `No` <br/> Affecte uniquement les comptes clients standard non-B2B. Les comptes société possèdent leur propre champ de numéro de TVA distinct. |
 | [!UICONTROL Default Email Domain] | Affichage de la boutique | Identifie le domaine d’e-mail par défaut du magasin. Par exemple : `mystore.com` |
-| [!UICONTROL Default Welcome Email] | Affichage de la boutique | Identifie le modèle d’e-mail utilisé pour l’e-mail par défaut _Bienvenue_. |
+| [!UICONTROL Default Welcome Email] | Affichage de la boutique | Identifie le modèle d’e-mail utilisé pour l’e-mail de _bienvenue_ par défaut. |
 | [!UICONTROL Default Welcome Email Without Password] | Affichage de la boutique | Un autre modèle d’e-mail de bienvenue utilisé pour les nouveaux comptes client créés par l’administrateur qui n’ont pas encore de mot de passe attribué. |
 | [!UICONTROL Email Sender] | Affichage de la boutique | Identifie le contact du magasin qui apparaît comme l’expéditeur de l’e-mail de bienvenue. |
 | [!UICONTROL Require Emails Confirmation] | Site internet | Détermine si une demande de création de compte nécessite une confirmation de la part du client. Options : `Yes` / `No`. <br/><br/> _&#x200B;**Remarque :**&#x200B;_ à partir de la version 2.4.7, les clients doivent saisir à nouveau leur adresse e-mail et leur mot de passe pour se connecter à leur compte après la confirmation par e-mail, quel que soit le navigateur. |
@@ -107,7 +107,7 @@ ht-degree: 0%
 
 | Champ | [Portée](../../getting-started/websites-stores-views.md#scope-settings) | Description |
 |--- |--- |--- |
-| [!UICONTROL Password Reset Protection Type] | Affichage de la boutique | Détermine la méthode utilisée pour réinitialiser un mot de passe de compte client. Options : <br/>**`By IP and Email`**- Le mot de passe peut être réinitialisé en ligne après réception d’une réponse d’une notification de réinitialisation envoyée à l’adresse e-mail associée au compte administrateur.<br/>**`By IP`** - Le mot de passe peut être réinitialisé en ligne. <br/>**`By Email`**- Le mot de passe peut être réinitialisé en répondant à une notification envoyée par e-mail à l’adresse e-mail associée au compte administrateur.<br/>**`None`** - Seul l’administrateur du magasin peut réinitialiser le mot de passe. |
+| [!UICONTROL Password Reset Protection Type] | Affichage de la boutique | Détermine la méthode utilisée pour réinitialiser un mot de passe de compte client. Options : <br/>**`By IP and Email`**- Le mot de passe peut être réinitialisé en ligne après réception d’une réponse d’une notification de réinitialisation envoyée à l’adresse e-mail associée au compte administrateur.<br/>**`By IP`** - Le mot de passe peut être réinitialisé en ligne. <br/>**`By Email`**- Le mot de passe peut être réinitialisé en répondant à une notification envoyée par e-mail à l’adresse e-mail associée au compte Administrateur.<br/>**`None`** - Seul l&#39;administrateur du magasin peut réinitialiser le mot de passe. |
 | [!UICONTROL Max Number of Password Reset Requests] | Affichage de la boutique | Limite le nombre de demandes de réinitialisation de mot de passe par heure. Pour un nombre illimité de demandes, saisissez zéro (0). |
 | [!UICONTROL Min Time Between Password Reset Requests] | Affichage de la boutique | Détermine le nombre de minutes entre les demandes de réinitialisation de mot de passe. Pour aucun délai entre les demandes, saisissez zéro (0). |
 | [!UICONTROL Forgot Email Template] | Affichage de la boutique | Identifie le modèle d’e-mail utilisé lorsque les clients oublient leurs mots de passe. Modèle par défaut : `Forgot Password` |
@@ -140,19 +140,19 @@ ht-degree: 0%
 
 {{ce-feature}}
 
-![Options de nom et d’adresse - Ouvrez Source](./assets/customer-configuration-name-address-options-ce.png)<!-- zoom -->
+![Options de nom et d&#39;adresse - Ouvrez Source](./assets/customer-configuration-name-address-options-ce.png)<!-- zoom -->
 
 <!-- [Name and Address Options - Open Source](https://experienceleague.adobe.com/fr/docs/commerce-admin/customers/customer-accounts/configure/name-address-options) -->
 
 | Champ | [Portée](../../getting-started/websites-stores-views.md#scope-settings) | Description |
 |--- |--- |--- |
-| [!UICONTROL Number of Lines in a Street Address] | Site internet | Détermine le nombre de lignes de l&#39;adresse postale. L&#39;adresse postale se compose de lignes de `1` à `4`. Si le champ est vide, l’adresse postale par défaut de trois (`3`) lignes est utilisée. |
-| [!UICONTROL Show Prefix] | Site internet | Détermine si le nom du client comprend un préfixe au début, tel que « M. » et « Mme » Options : `No` / `Optional` / `Required` |
+| [!UICONTROL Number of Lines in a Street Address] | Site internet | Détermine le nombre de lignes de l&#39;adresse postale. L&#39;adresse postale se compose de `1` à `4` lignes. Si le champ est vide, l&#39;adresse postale par défaut de trois (`3`) lignes est utilisée. |
+| [!UICONTROL Show Prefix] | Site internet | Détermine si le nom du client comprend un préfixe au début, tel que les options M. et Mme : `No` / `Optional` / `Required` |
 | [!UICONTROL Prefix Dropdown Options] | Site internet | Définit la liste des options de préfixe. Séparez les valeurs par un point-virgule. Placez un point-virgule avant la première valeur pour afficher une valeur vide en haut de la liste. |
 | [!UICONTROL Show Middle Name (initial)] | Site internet | Détermine si l’initiale du deuxième prénom est incluse dans le nom du client. S’il est utilisé, l’initial du deuxième préfixe est un champ facultatif. Options : `Yes` / `No` |
 | [!UICONTROL Show Suffix] | Site internet | Détermine si le nom du client comprend un suffixe à la fin, tel que Jr., Sr. et III. Options : `No` / `Optional` / `Required` |
 | [!UICONTROL Suffix Dropdown Options] | Site internet | Définit la liste des options de suffixe. Séparez les valeurs par un point-virgule. Placez un point-virgule avant la première valeur pour afficher une valeur vide en haut de la liste. |
-| [!UICONTROL Show Date of Birth] | Site internet | Détermine si la date de naissance du client est incluse dans le formulaire de nom et d’adresse. Options : `No` / `Optional` / `Required` <br><br>**_Important:_** Conformément aux bonnes pratiques actuelles en matière de sécurité et de confidentialité, soyez conscient de tous les risques juridiques et de sécurité potentiels liés au stockage de la date de naissance complète du client (mois, jour, année) avec d&#39;autres identifiants personnels. Il est recommandé de limiter le stockage des dates de naissance complètes des clientes et clients et de suggérer d’utiliser leur année de naissance comme alternative. |
+| [!UICONTROL Show Date of Birth] | Site internet | Détermine si la date de naissance du client est incluse dans le formulaire de nom et d’adresse. Options : `No` / `Optional` / `Required` <br><br>**_Important:_** Conformément aux bonnes pratiques actuelles en matière de sécurité et de confidentialité, soyez conscient de tous les risques juridiques et de sécurité potentiels liés au stockage de la date de naissance complète (mois, jour, année) des clients avec d’autres identifiants personnels. Il est recommandé de limiter le stockage des dates de naissance complètes des clientes et clients et de suggérer d’utiliser leur année de naissance comme alternative. |
 | [!UICONTROL Show Tax/VAT Number] | Site internet | Détermine si la taxe ou le [numéro de TVA](../../stores-purchase/vat.md) est inclus dans le formulaire de nom et d&#39;adresse. Options : `No` / `Optional` / `Required` |
 | [!UICONTROL Show Gender] | Site internet | Détermine si le genre est inclus dans le formulaire de nom et d’adresse. Options : `No` / `Optional` / `Required` |
 | [!UICONTROL Show Telephone] | Site internet | Détermine si le numéro de téléphone du client est inclus dans le formulaire de nom et d&#39;adresse. Options : `No` / `Optional` / `Required` |
@@ -165,7 +165,7 @@ ht-degree: 0%
 
 {{ee-feature}}
 
-![Options de nom et d’adresse - Commerce](./assets/customer-configuration-name-address-options-ee.png)<!-- zoom -->
+![Options de nom et d&#39;adresse - Commerce](./assets/customer-configuration-name-address-options-ee.png)<!-- zoom -->
 
 <!-- [Name and Address Options - Commerce](https://experienceleague.adobe.com/fr/docs/commerce-admin/customers/customer-accounts/configure/name-address-options) -->
 
@@ -199,19 +199,19 @@ ht-degree: 0%
 
 ## [!UICONTROL Login Options]
 
-![Options de connexion](./assets/customer-configuration-login-options.png)<!-- zoom -->
+![Options De Connexion](./assets/customer-configuration-login-options.png)<!-- zoom -->
 
 <!-- [Login Options](https://experienceleague.adobe.com/fr/docs/commerce-admin/customers/customer-accounts/configure/login-landing-page) -->
 
 | Champ | [Portée](../../getting-started/websites-stores-views.md#scope-settings) | Description |
 |--- |--- |--- |
-| [!UICONTROL Redirect Customer to Account Dashboard after Logging in] | Site internet | Détermine ce qui se passe une fois que les clients se connectent à leurs comptes. Pour rediriger les clients vers le tableau de bord de leur compte, sélectionnez `Yes`. Options : <br/>**`Yes`**- Le tableau de bord du compte s’affiche lorsque les clients se connectent à leur compte.<br/>**`No`** - Les clients peuvent continuer à faire des achats après s’être connectés à leur compte. |
+| [!UICONTROL Redirect Customer to Account Dashboard after Logging in] | Site internet | Détermine ce qui se passe une fois que les clients se connectent à leurs comptes. Pour rediriger les clients vers le tableau de bord de leur compte, sélectionnez `Yes`. Options : <br/>**`Yes`**- Le tableau de bord du compte s’affiche lorsque les clients se connectent à leur compte.<br/>**`No`** - Les clients peuvent continuer à acheter après s’être connectés à leur compte. |
 
 {style="table-layout:auto"}
 
 ## [!UICONTROL Address Templates]
 
-![Modèles d’adresse](./assets/customer-configuration-address-templates.png)<!-- zoom -->
+![Modèles D&#39;Adresses](./assets/customer-configuration-address-templates.png)<!-- zoom -->
 
 <!-- [Address Templates](https://experienceleague.adobe.com/fr/docs/commerce-admin/customers/customer-accounts/attributes/address-templates) -->
 
@@ -219,7 +219,7 @@ ht-degree: 0%
 |--- |--- |--- |
 | [!UICONTROL Text] | Affichage de la boutique | Le modèle est utilisé pour toutes les adresses imprimées. |
 | [!UICONTROL Text One Line] | Affichage de la boutique | Ce modèle définit l’ordre des entités d’adresse dans la liste des carnets d’adresses du panier du client. Progression pendant le passage en caisse. |
-| [!UICONTROL HTML] | Affichage de la boutique | Ce modèle définit l’ordre des champs d’adresse situés sous la zone _Adresses du client_ dans le panneau d’administration ([!UICONTROL Customers] > [!UICONTROL Manage Customers]). Cela affecte également les utilisateurs de la page _Ajouter une nouvelle adresse_ lorsqu’un client crée une adresse de facturation ou d’expédition sur la page de son compte. |
+| [!UICONTROL HTML] | Affichage de la boutique | Ce modèle définit l’ordre des champs d’adresse situés sous la zone _Adresses des clients_ dans le panneau d’administration ([!UICONTROL Customers] > [!UICONTROL Manage Customers]). Cela affecte également les utilisateurs de la page _Ajouter une nouvelle adresse_ lorsqu’un client crée une adresse de facturation ou d’expédition sur la page de son compte. |
 | [!UICONTROL PDF] | Affichage de la boutique | Le modèle définit l&#39;affichage des adresses de facturation et d&#39;expédition dans les factures imprimées, les livraisons et les avoirs. |
 
 {style="table-layout:auto"}
@@ -228,7 +228,7 @@ ht-degree: 0%
 
 {{ee-feature}}
 
-![Segments clients](./assets/customer-configuration-customer-segments.png)<!-- zoom -->
+![Segments De Clients](./assets/customer-configuration-customer-segments.png)<!-- zoom -->
 
 <!-- [Customer Segments](https://experienceleague.adobe.com/fr/docs/commerce-admin/customers/segments/customer-segments) -->
 
@@ -241,16 +241,16 @@ ht-degree: 0%
 
 ## [!UICONTROL CAPTCHA]
 
-![&#x200B; CAPTCHA &#x200B;](./assets/customer-configuration-captcha.png)<!-- zoom -->
+![CAPTCHA](./assets/customer-configuration-captcha.png)<!-- zoom -->
 
 <!-- [CAPTCHA](https://experienceleague.adobe.com/fr/docs/commerce-admin/systems/security/captcha/security-captcha) -->
 
 | Champ | [Portée](../../getting-started/websites-stores-views.md#scope-settings) | Description |
 |--- |--- |--- |
 | [!UICONTROL Enable CAPTCHA on Storefront] | Site internet | Active CAPTCHA dans les magasins associés au site Web Commerce. Options : `Yes` / `No` |
-| [!UICONTROL Font] | Site internet | Détermine la police utilisée pour afficher le CAPTCHA. Pour ajouter votre propre police, placez le fichier de police dans le même répertoire que l’installation de Commerce et ajoutez la déclaration au fichier `config.xml` à l’emplacement `app/code/Magento/Captcha/etc`. |
-| [!UICONTROL Forms] | Site internet | Détermine les formulaires dans lesquels CAPTCHA est utilisé. Options : <br />`Applying Coupon Code` <br />`Checkout/Placing Order`<br />`Create user` <br />`Login` <br />`Forgot password` <br />`Contact Us` <br />`Change password` <br />`Share Wishlist Form` <br />`Send to Friend Form` <br />`Payflow Pro` (voir [correctif de sécurité](https://experienceleague.adobe.com/docs/commerce-knowledge-base/kb/troubleshooting/payments/paypal-payflow-pro-active-carding-activity.html)) <br />`Add Gift Card Code` ![Adobe Commerce](../../assets/adobe-logo.svg) ![Adobe Commerce<br />`Create company`Remarque :](../../assets/adobe-logo.svg) <br /><br />_&#x200B;**&#x200B;**&#x200B;_ Les formulaires Créer un utilisateur, Mot de passe oublié et Workflow Pro sont toujours activés lorsqu’ils sont sélectionnés. |
-| [!UICONTROL Displaying Mode] | Site internet | Détermine le moment où le CAPTCHA s’affiche. Options : <br/>**`Always`**- CAPTCHA est toujours nécessaire pour se connecter.<br/>**`After number of attempts to login`** - Cette option s’applique uniquement au formulaire de connexion administrateur. Lorsque cette option est sélectionnée, le champ _[!UICONTROL Number of Unsuccessful Attempts to Login]_&#x200B;s’affiche. Saisissez le nombre de tentatives de connexion que vous souhaitez autoriser. Une valeur de `0` (zéro) est similaire à la définition de [!UICONTROL Displaying Mode] sur `Always`.<br/>_&#x200B;**Remarque :**&#x200B;_pour suivre le nombre de tentatives de connexion infructueuses, chaque tentative de connexion sous une adresse e-mail et à partir d’une adresse IP est comptabilisée. Le nombre maximal de tentatives de connexion autorisées à partir de la même adresse IP est de 1 000. Cette limitation s’applique uniquement lorsque le CAPTCHA est activé. |
+| [!UICONTROL Font] | Site internet | Détermine la police utilisée pour afficher le CAPTCHA. Pour ajouter votre propre police, placez le fichier de police dans le même répertoire que votre installation Commerce et ajoutez la déclaration au fichier `config.xml` à l’emplacement `app/code/Magento/Captcha/etc`. |
+| [!UICONTROL Forms] | Site internet | Détermine les formulaires dans lesquels CAPTCHA est utilisé. Options : <br />`Applying Coupon Code` <br />`Checkout/Placing Order`<br />`Create user` <br />`Login` <br />`Forgot password` <br />`Contact Us` <br />`Change password` <br />`Share Wishlist Form` <br />`Send to Friend Form` <br />`Payflow Pro` (voir [correctif de sécurité](https://experienceleague.adobe.com/docs/commerce-knowledge-base/kb/troubleshooting/payments/paypal-payflow-pro-active-carding-activity.html)) <br />`Add Gift Card Code` ![Adobe Commerce](../../assets/adobe-logo.svg) <br />`Create company` ![Adobe Commerce](../../assets/adobe-logo.svg) <br /><br />_&#x200B;**Remarque :**&#x200B;_ Les formulaires Créer un utilisateur, Mot de passe oublié et Payflow Pro sont toujours activés lorsqu’ils sont sélectionnés. |
+| [!UICONTROL Displaying Mode] | Site internet | Détermine le moment où le CAPTCHA s’affiche. Options : <br/>**`Always`**- CAPTCHA est toujours nécessaire pour se connecter.<br/>**`After number of attempts to login`** - Cette option s’applique uniquement au formulaire de connexion administrateur. Lorsque cette option est sélectionnée, le champ _[!UICONTROL Number of Unsuccessful Attempts to Login]_&#x200B;s’affiche. Saisissez le nombre de tentatives de connexion que vous souhaitez autoriser. Une valeur de `0` (zéro) est similaire au paramètre [!UICONTROL Displaying Mode] sur `Always`.<br/>_&#x200B;**Remarque :**&#x200B;_Pour suivre le nombre de tentatives de connexion infructueuses, chaque tentative de connexion sous une adresse e-mail et à partir d’une adresse IP est comptabilisée. Le nombre maximal de tentatives de connexion autorisées à partir de la même adresse IP est de 1 000. Cette limitation s’applique uniquement lorsque le CAPTCHA est activé. |
 | [!UICONTROL Number of Unsuccessful Attempts to Login] | Site internet | Spécifie le nombre de fois où un client peut essayer de se connecter avant que le compte ne soit verrouillé. |
 | [!UICONTROL CAPTCHA Timeout (minutes)] | Site internet | Détermine la durée de vie du CAPTCHA actuel. Lorsque le CAPTCHA expire, l’utilisateur ou l’utilisatrice doit recharger la page. |
 | [!UICONTROL Number of Symbols] | Site internet | Détermine le nombre de symboles qui apparaissent dans le CAPTCHA, avec un maximum de 8. Vous pouvez également définir une plage, par exemple, 5-8. |
