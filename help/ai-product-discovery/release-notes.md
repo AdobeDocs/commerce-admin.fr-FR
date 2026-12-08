@@ -2,9 +2,9 @@
 title: Notes de mise à jour de la découverte de produits d’IA
 description: Consultez les notes de mise à jour de la découverte de produits AI pour les fonctionnalités d’enrichissement de catalogue et de PDP, les correctifs, les conseils de mise à niveau, les versions de Commerce prises en charge et les problèmes connus.
 feature: Release Notes
-source-git-commit: 0d281690677982d818b19b7402da6e0857eb0a5c
+source-git-commit: 35b6eb0dd9e986bb61c5399873d7e0582f177b67
 workflow-type: tm+mt
-source-wordcount: '763'
+source-wordcount: '890'
 ht-degree: 0%
 ---
 # Notes de mise à jour d’AI Product Discovery
@@ -14,6 +14,22 @@ Ces notes de mise à jour couvrent les mises à jour de l’enrichissement du ca
 ![Nouvelles](../assets/new.svg) Nouvelles fonctionnalités
 ![Correctif](../assets/fix.svg) et améliorations
 ![Problème connu](../assets/bug.svg) Problèmes connus
+
+## Version 2.1.4 {#release-2-1-4}
+
+*8 Décembre 2026*
+
+[!BADGE Pris en charge]{type=Informative tooltip="Pris en charge"} [!DNL Adobe Commerce] 2.4.9, 2.4.8 et 2.4.7 sur PHP 8.3 à 8.5.
+
+La version 2.1.4 corrige le problème de connexion avec Adobe ID lorsque l’administrateur est servi à partir d’un hôte ou d’un port différent de celui de l’URL de base du magasin.
+
+### Correctifs et améliorations {#fixes-2-1-4}
+
+![Correction d’un problème ](../assets/fix.svg)**Connexion à Adobe ID sur une URL d’administration personnalisée**—Vous pouvez désormais vous connecter avec votre Adobe ID lorsque l’URL d’administration utilise un hôte ou un port différent de celui de l’URL de base du magasin. Auparavant, la connexion échouait avec l’erreur `This page must be opened by the catalog-enrichment component.` Aucune modification de configuration n’est requise.
+
+>[!IMPORTANT]
+>
+>Si votre thème remplace le modèle `app.phtml` de l’extension d’enrichissement du catalogue, mettez à jour votre thème pour transmettre la requête à `CommerceServicesConfig::getCommerceBaseUrl()`, comme le fait le modèle d’extension. Sans cette modification, le chargement de la page d’enrichissement du catalogue échoue après la mise à niveau.
 
 ## Version 2.1.3 {#release-2-1-3}
 
