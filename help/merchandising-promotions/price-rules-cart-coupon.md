@@ -221,7 +221,7 @@ Pour supprimer des codes coupon, sélectionnez un ou plusieurs codes dans la lis
 
 Après avoir créé une [règle de prix de panier](price-rules-cart.md), vous pouvez ajouter manuellement des codes de coupon personnalisés à la règle.
 
-1. Dans la barre latérale _Admin_, accédez à **[!UICONTROL Marketing]** > _[!UICONTROL Promotions]_>**[!UICONTROL Cart Price Rules]**et sélectionnez la règle à laquelle vous souhaitez ajouter des codes de coupon personnalisés.
+1. Dans la barre latérale _Admin_, accédez à **[!UICONTROL Marketing]** > _[!UICONTROL Promotions]_>**[!UICONTROL Cart Price Rules]**&#x200B;et sélectionnez la règle à laquelle vous souhaitez ajouter des codes de coupon personnalisés.
 
 1. Développez la section **[!UICONTROL Manage Coupon Codes]**, puis cliquez sur **[!UICONTROL Add Custom Coupon]**.
 
@@ -270,7 +270,7 @@ Lorsque l’option est désactivée, les dates d’expiration des coupons sont s
 
 Si vous disposez d’une liste de codes de coupon prédéfinis, vous pouvez les joindre à la règle de prix du panier à partir d’un fichier CSV au lieu d’ajouter chaque code individuellement. Le fichier CSV peut se composer d’une seule colonne avec les codes de coupon ou inclure une date d’expiration facultative pour chaque code.
 
-1. Dans la barre latérale _Admin_, accédez à **[!UICONTROL Marketing]** > _[!UICONTROL Promotions]_>**[!UICONTROL Cart Price Rules]**et sélectionnez la règle dans laquelle vous souhaitez importer des codes de coupon personnalisés.
+1. Dans la barre latérale _Admin_, accédez à **[!UICONTROL Marketing]** > _[!UICONTROL Promotions]_>**[!UICONTROL Cart Price Rules]**&#x200B;et sélectionnez la règle dans laquelle vous souhaitez importer des codes de coupon personnalisés.
 
 1. Développez la section **[!UICONTROL Manage Coupon Codes]**, puis cliquez sur **[!UICONTROL Import]**.
 
@@ -323,11 +323,11 @@ Si vous disposez d’une liste de codes de coupon prédéfinis, vous pouvez les 
 
    ![Importer le résultat des coupons](./assets/import-coupons-result.png){width="600" zoomable="yes"}
 
-Pour surveiller la progression et les résultats détaillés de l’importation, cliquez sur **[!UICONTROL View progress in Bulk Actions Log]** ou accédez à **[!UICONTROL System]** > _[!UICONTROL Action Log]_>**[!UICONTROL Bulk Actions]**. Chaque importation apparaît comme une seule entrée dans **[!UICONTROL Bulk Actions]**et sélectionnez une entrée.
+Pour surveiller la progression et les résultats détaillés de l’importation, cliquez sur **[!UICONTROL View progress in Bulk Actions Log]** ou accédez à **[!UICONTROL System]** > _[!UICONTROL Action Log]_>**[!UICONTROL Bulk Actions]**. Chaque importation apparaît comme une seule entrée dans **[!UICONTROL Bulk Actions]**&#x200B;et sélectionnez une entrée.
 
 ## Rapport Coupons
 
-Le rapport _Coupons_ agrège les données de chaque coupon utilisé au cours d’une période spécifique. Comme les coupons sont appliqués à partir du panier, le rapport inclut des données de tous les coupons échangés, quel que soit le statut de la commande [1}. ](../stores-purchase/order-status.md)Par conséquent, le rapport peut inclure à la fois les totaux prévus et les totaux réels. Le rapport peut être filtré pour une vue de magasin, une période, un statut de commande et une règle de prix de panier spécifiques.
+Le rapport _Coupons_ agrège les données de chaque coupon utilisé au cours d’une période spécifique. Comme les coupons sont appliqués à partir du panier, le rapport inclut des données de tous les coupons échangés, quel que soit le statut de la commande [1&rbrace;. &#x200B;](../stores-purchase/order-status.md)Par conséquent, le rapport peut inclure à la fois les totaux prévus et les totaux réels. Le rapport peut être filtré pour une vue de magasin, une période, un statut de commande et une règle de prix de panier spécifiques.
 
 Dans l’exemple suivant, le code de coupon « H20 » a été utilisé par deux clients. Une des commandes est facturée, mais l&#39;autre est toujours _en attente_. Les colonnes Sous-total ventes prévisionnel, Remise vente et Total vente affichent les montants agrégés des deux commandes, mais seule la commande facturée réelle apparaît dans les colonnes Sous-total, Remise et Total. Chaque ligne du rapport représente une promotion de coupon unique.
 

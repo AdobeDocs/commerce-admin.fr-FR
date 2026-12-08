@@ -53,7 +53,7 @@ Pour ajouter une règle, décrire les conditions et définir les actions, procé
 
 1. Cliquez sur **[!UICONTROL Add New Rule]** et procédez comme suit :
 
-   - Sous _[!UICONTROL Rule Information]_, effectuez les étapes **[!UICONTROL Rule Name]**et **[!UICONTROL Description]**.
+   - Sous _[!UICONTROL Rule Information]_, effectuez les étapes **[!UICONTROL Rule Name]**&#x200B;et **[!UICONTROL Description]**.
 
    - Si vous ne souhaitez pas que la règle entre en vigueur immédiatement, définissez **[!UICONTROL Active]** sur `No`.
 
@@ -114,7 +114,7 @@ Pour ajouter une règle, décrire les conditions et définir les actions, procé
 
 Au cours de cette étape, les conditions qui doivent être remplies pour qu’une commande soit admissible à la promotion sont décrites. Les conditions affectent les règles de prix de panier de la manière suivante :
 
-- La règle de prix du panier est appliquée à **_chaque_** produit du panier chaque fois que l’ensemble des conditions de l’onglet _[!UICONTROL Conditions]_est rempli. Pour limiter le nombre de produits affectés par la règle de prix de panier, ajoutez des conditions dans l’onglet_[!UICONTROL Actions]_ pour limiter le nombre de produits affectés par la règle de prix de panier.
+- La règle de prix du panier est appliquée à **_chaque_** produit du panier chaque fois que l’ensemble des conditions de l’onglet _[!UICONTROL Conditions]_&#x200B;est rempli. Pour limiter le nombre de produits affectés par la règle de prix de panier, ajoutez des conditions dans l’onglet&#x200B;_[!UICONTROL Actions]_ pour limiter le nombre de produits affectés par la règle de prix de panier.
 
 - Si au moins un attribut de produit conditionnel possède une valeur vide, la règle de prix de panier n’est pas appliquée au produit.
 
@@ -199,7 +199,7 @@ Au cours de cette étape, les conditions qui doivent être remplies pour qu’un
 
 ### Ajout d’un attribut de produit aux règles de prix de panier
 
-1. Accédez à **[!UICONTROL Stores]** > _[!UICONTROL Attributes]_>**[!UICONTROL Product]**et ouvrez l’attribut de produit.
+1. Accédez à **[!UICONTROL Stores]** > _[!UICONTROL Attributes]_>**[!UICONTROL Product]**&#x200B;et ouvrez l’attribut de produit.
 
 1. Dans le panneau de gauche, sélectionnez **[!UICONTROL Storefront Properties]**.
 
@@ -258,7 +258,7 @@ Les actions de règle de prix de panier décrivent la manière dont les prix son
 
 1. Faites défiler jusqu’à **[!UICONTROL Actions]** et développez ![Sélecteur d’extension](../assets/icon-display-expand.png) dans la section.
 
-   ![Règle de prix du panier - actions ](./assets/price-rule-cart-actions.png){width="600" zoomable="yes"}
+   ![Règle de prix du panier - actions &#x200B;](./assets/price-rule-cart-actions.png){width="600" zoomable="yes"}
 
 1. Définissez **[!UICONTROL Apply]** sur l&#39;une des options de remise suivantes :
 
@@ -377,7 +377,7 @@ Regardez cette vidéo pour en savoir plus sur la création de règles de prix de
 | [!UICONTROL Active] | (Obligatoire) Détermine si la règle est active dans le magasin. Options : `Yes` / `No` |
 | [!UICONTROL Websites] | (Obligatoire) Identifie les sites Web où la règle peut être utilisée. |
 | [!UICONTROL Customer Groups] | (Obligatoire) Identifie les groupes de clients auxquels la règle s’applique. |
-| [!UICONTROL Coupon] | (Obligatoire) Indique si un coupon est associé à la règle. Options : <br/>**[!UICONTROL No Coupon]**- Aucun coupon n&#39;est associé à la règle.<br/>**[!UICONTROL Specific Coupon]** - Un coupon spécifique est associé à la règle. <br/>**[!UICONTROL Coupon Code]**- Lorsque vous y êtes invité, saisissez le code de coupon que le client doit entrer pour bénéficier de la promotion.<br/>**[!UICONTROL Use Auto Generation]** - Cochez la case pour générer automatiquement plusieurs codes de coupon qui peuvent être utilisés avec la promotion. <br/>**[!UICONTROL Auto]**- Affiche la section _[!UICONTROL Manage Coupon Codes]_pour définir le format des codes coupon à générer. |
+| [!UICONTROL Coupon] | (Obligatoire) Indique si un coupon est associé à la règle. Options : <br/>**[!UICONTROL No Coupon]**- Aucun coupon n&#39;est associé à la règle.<br/>**[!UICONTROL Specific Coupon]** - Un coupon spécifique est associé à la règle. <br/>**[!UICONTROL Coupon Code]**- Lorsque vous y êtes invité, saisissez le code de coupon que le client doit entrer pour bénéficier de la promotion.<br/>**[!UICONTROL Use Auto Generation]** - Cochez la case pour générer automatiquement plusieurs codes de coupon qui peuvent être utilisés avec la promotion. <br/>**[!UICONTROL Auto]**- Affiche la section _[!UICONTROL Manage Coupon Codes]_&#x200B;pour définir le format des codes coupon à générer. |
 | [!UICONTROL Uses per Coupon] | Détermine le nombre de fois où le code coupon peut être utilisé. S’il n’y a pas de limite, laissez le champ vide. |
 | [!UICONTROL Uses per Customer] | Détermine le nombre de fois où la règle de prix du panier peut être utilisée par le même client enregistré qui appartient à un groupe de clients sélectionné. Ne s’applique pas aux acheteurs invités qui sont membres du groupe de clients NON CONNECTÉS ni aux clients qui achètent sans se connecter à leurs comptes. Pour aucune limite, laissez vide. |
 | [!UICONTROL Use individual coupon expiration dates] | (Adobe Commerce as a Cloud Service uniquement) Disponible lorsque **[!UICONTROL Coupon]** est défini sur `Specific Coupon` et que **[!UICONTROL Use Auto Generation]** est désactivé. Lorsqu&#39;il est défini sur `Yes`, chaque code de coupon personnalisé cesse de fonctionner à sa propre date d&#39;expiration ou à la date **[!UICONTROL To]** de la règle, selon la première de ces dates. Lorsque la valeur est définie sur `No` (par défaut), les dates d’expiration des coupons sont stockées, mais pas appliquées. Voir [Codes coupon personnalisés](price-rules-cart-coupon.md#method-3-custom-coupon-codes). |
@@ -421,7 +421,7 @@ Spécifie les conditions qui doivent être remplies avant que la règle de prix 
 
 | Champ | Description |
 |--- |--- |
-| [!UICONTROL Apply] | Détermine le type de calcul appliqué à l&#39;achat. Options : <br/>**[!UICONTROL Percent of product price discount]**- remise sur un article en soustrayant un pourcentage du prix d&#39;origine. Par exemple : saisissez `10` dans _[!UICONTROL Discount Amount]_pour un prix mis à jour qui est 10 % inférieur au prix d’origine.<br/>**[!UICONTROL Fixed amount discount]**- Article bénéficiant d&#39;une remise en soustrayant un montant fixe du prix d&#39;origine de chaque article éligible du panier. Par exemple : saisissez `10` dans_[!UICONTROL Discount Amount]_ pour un prix mis à jour inférieur de 10 $ au prix d’origine. <br/>**[!UICONTROL Fixed amount discount for whole cart]**- Réduit l’ensemble du panier en soustrayant un montant fixe du sous-total du panier. Par exemple : saisissez `10` dans _[!UICONTROL Discount Amount]_pour soustraire 10 $ du sous-total du panier. Par défaut, la remise s’applique uniquement au sous-total du panier. Pour appliquer la remise au sous-total et à l&#39;expédition séparément, voir_Appliquer au montant de l&#39;expédition _.<br/>**[!UICONTROL Buy X Get Y Free (discount amount is Y)]**- Définit une quantité que le client doit acheter pour recevoir une quantité gratuitement. (Le_[!UICONTROL Discount Amount]_ est Y.) <br/>**[!UICONTROL Free Gift]**- Ajoute un produit cadeau gratuit au panier lorsque les conditions de la règle sont remplies. Select le produit gratuit et la quantité à ajouter au panier. ![Adobe Commerce](../assets/adobe-logo.svg) (Adobe Commerce uniquement). Cette fonctionnalité n’est pas prise en charge sur les storefronts Luma. Il est accessible via [GraphQl](https://developer.adobe.com/commerce/webapi/graphql/schema/cart/mutations/select-free-gift/) et disponible sur les storefronts Edge Delivery Services (EDS). |
+| [!UICONTROL Apply] | Détermine le type de calcul appliqué à l&#39;achat. Options : <br/>**[!UICONTROL Percent of product price discount]**- remise sur un article en soustrayant un pourcentage du prix d&#39;origine. Par exemple : saisissez `10` dans _[!UICONTROL Discount Amount]_&#x200B;pour un prix mis à jour qui est 10 % inférieur au prix d’origine.<br/>**[!UICONTROL Fixed amount discount]**- Article bénéficiant d&#39;une remise en soustrayant un montant fixe du prix d&#39;origine de chaque article éligible du panier. Par exemple : saisissez `10` dans&#x200B;_[!UICONTROL Discount Amount]_ pour un prix mis à jour inférieur de 10 $ au prix d’origine. <br/>**[!UICONTROL Fixed amount discount for whole cart]**- Réduit l’ensemble du panier en soustrayant un montant fixe du sous-total du panier. Par exemple : saisissez `10` dans _[!UICONTROL Discount Amount]_&#x200B;pour soustraire 10 $ du sous-total du panier. Par défaut, la remise s’applique uniquement au sous-total du panier. Pour appliquer la remise au sous-total et à l&#39;expédition séparément, voir_Appliquer au montant de l&#39;expédition _.<br/>**[!UICONTROL Buy X Get Y Free (discount amount is Y)]**- Définit une quantité que le client doit acheter pour recevoir une quantité gratuitement. (Le&#x200B;_[!UICONTROL Discount Amount]_ est Y.) <br/>**[!UICONTROL Free Gift]**- Ajoute un produit cadeau gratuit au panier lorsque les conditions de la règle sont remplies. Select le produit gratuit et la quantité à ajouter au panier. ![Adobe Commerce](../assets/adobe-logo.svg) (Adobe Commerce uniquement). Cette fonctionnalité n’est pas prise en charge sur les storefronts Luma. Il est accessible via [GraphQl](https://developer.adobe.com/commerce/webapi/graphql/schema/cart/mutations/select-free-gift/) et disponible sur les storefronts Edge Delivery Services (EDS). |
 | [!UICONTROL Discount Amount] | (Obligatoire) Montant de la remise proposée. |
 | [!UICONTROL Maximum Qty Discount is Applied To] | Définit le nombre maximal de produits auxquels la remise peut être appliquée au cours du même achat. |
 | [!UICONTROL Discount Qty Step (Buy X)] | Définit le nombre de produits représentés par `X` dans une promotion `Buy X Get Y Free`. Définit également le nombre de produits qui doivent être ajoutés au panier ensemble par lots pour appliquer les promotions `Fixed amount discount` et `Percent of product price discount`. |
