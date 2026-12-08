@@ -39,14 +39,14 @@ topic_v2:
     internal-label: Customer engagement
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: acc7571574eb9c7e96911266897350a77913488e
+source-git-commit: fe1b5eaa3b540d86c6657616eaa7d16accb9116e
 workflow-type: tm+mt
-source-wordcount: '2339'
+source-wordcount: '2736'
 ht-degree: 0%
 ---
 # Codes de coupon
 
-Les codes promotionnels sont utilisés avec les [règles de prix de panier](price-rules-cart.md) pour appliquer une remise lorsqu’un ensemble de conditions est rempli. Par exemple, un code coupon peut être créé pour un groupe de clients spécifique ou pour toute personne qui effectue un achat dépassant un certain montant. Pour appliquer le coupon à un achat, le client peut saisir le code du coupon dans le panier ou éventuellement à la caisse de votre magasin _physique_. Voici quelques façons d’utiliser les coupons dans votre boutique :
+Les codes coupons sont utilisés avec [règles de prix de panier](price-rules-cart.md) pour appliquer une remise lorsqu’un ensemble de conditions est rempli. Par exemple, un code coupon peut être créé pour un groupe de clients spécifique ou pour toute personne qui effectue un achat dépassant un certain montant. Pour appliquer le coupon à un achat, le client peut saisir le code de coupon dans le panier, ou éventuellement à la caisse de votre _boutique physique_. Voici quelques façons d’utiliser les coupons dans votre boutique :
 
 - Envoyer les coupons par e-mail aux clients
 - Produire des coupons imprimés
@@ -67,9 +67,9 @@ Depuis Commerce 2.4.7, les acheteurs peuvent appliquer plusieurs coupons à un p
 Par défaut, Commerce prend en charge deux méthodes de création de codes de coupon :
 
 1. Création d’un code de coupon spécifique unique
-1. Génération de plusieurs codes de coupon _aléatoires_
+1. Génération de plusieurs _codes de coupon aléatoires_
 
-Si vous avez déjà une liste de codes coupon que vous souhaitez importer et associer à une règle de prix de panier, vous devez envisager d’utiliser une extension du [&#128279;](https://marketplace.magento.com/).
+Si vous disposez déjà d’une liste de codes de coupon que vous souhaitez importer et associer à une règle de prix de panier, vous devez envisager d’utiliser une extension du [Commerce Marketplace](https://marketplace.magento.com/).
 
 >[!ENDSHADEBOX]
 
@@ -81,43 +81,43 @@ La longueur et le format des codes coupon générés automatiquement sont contr�
 
    ![Configuration des clients - codes de coupon spécifiques générés automatiquement](../configuration-reference/customers/assets/promotions-auto-generated-specific-coupon-codes.png){width="600" zoomable="yes"}
 
-1. Développez la section **[!UICONTROL Auto Generated Specific Coupon Codes]** .
+1. Développez la section **[!UICONTROL Auto Generated Specific Coupon Codes]**.
 
    ![Configuration des clients - codes de coupon spécifiques générés automatiquement](../configuration-reference/customers/assets/promotions-auto-generated-specific-coupon-codes.png){width="600" zoomable="yes"}
 
-1. Saisissez le **[!UICONTROL Code Length]**, y compris le préfixe, le suffixe et les séparateurs.
+1. Entrez **[!UICONTROL Code Length]**, y compris le préfixe, le suffixe et les séparateurs.
 
-1. Définissez la **[!UICONTROL Code Format]** sur l’une des options suivantes :
+1. Définissez **[!UICONTROL Code Format]** sur l’une des valeurs suivantes :
 
    - `Alphanumeric`
    - `Alphabetical`
    - `Numeric`
 
-1. Par **[!UICONTROL Code Prefix]**, saisissez la valeur qui doit apparaître au début de tous les codes coupon.
+1. Pour **[!UICONTROL Code Prefix]**, saisissez la valeur que vous souhaitez afficher au début de tous les codes coupon.
 
-1. Par **[!UICONTROL Code Suffix]**, saisissez la valeur qui doit apparaître à la fin de tous les codes coupon.
+1. Pour **[!UICONTROL Code Suffix]**, saisissez la valeur que vous souhaitez afficher à la fin de tous les codes coupon.
 
-1. Par **[!UICONTROL Dash Every X Characters]**, saisissez le nombre de caractères compris entre chaque tiret.
+1. Pour **[!UICONTROL Dash Every X Characters]**, saisissez le nombre de caractères entre chaque tiret.
 
    Les codes coupon avec des tirets différents sont considérés comme des codes différents, même si les nombres sont identiques.
 
-1. Cliquez ensuite sur **[!UICONTROL Save Config]**.
+1. Une fois terminé, cliquez sur **[!UICONTROL Save Config]**.
 
 ## Créer des coupons
 
 >[!NOTE]
 >
->[!BADGE PaaS uniquement]{type=Informative url="https://experienceleague.adobe.com/fr/docs/commerce/user-guides/product-solutions" tooltip="S’applique uniquement aux projets Adobe Commerce on Cloud (infrastructure PaaS gérée par Adobe) et aux projets On-premise."} Avant de créer des coupons, utilisez la commande `bin/magento cron:run` pour vérifier que cron est en cours d’exécution. Voir [Exécuter cron à partir de la ligne de commande](https://experienceleague.adobe.com/fr/docs/commerce-operations/configuration-guide/cli/configure-cron-jobs#run-cron-from-the-command-line) dans le _Guide de configuration_ pour plus d’informations.
+>[!BADGE PaaS uniquement]{type=Informative url="https://experienceleague.adobe.com/fr/docs/commerce/user-guides/product-solutions" tooltip="S’applique uniquement aux projets Adobe Commerce on Cloud (infrastructure PaaS gérée par Adobe) et aux projets On-premise."} Avant de créer des coupons, utilisez la commande `bin/magento cron:run` pour vérifier que cron est en cours d’exécution. Voir [Exécuter cron à partir de la ligne de commande](https://experienceleague.adobe.com/fr/docs/commerce-operations/configuration-guide/cli/configure-cron-jobs#run-cron-from-the-command-line) dans le _Guide de configuration_ pour plus d&#39;informations.
 
 ### Méthode 1 : créer un coupon spécifique
 
-1. Suivez les instructions pour créer une [&#x200B; règle de prix de panier &#x200B;](price-rules-cart.md).
+1. Suivez les instructions pour créer une [règle de prix de panier](price-rules-cart.md).
 
 1. Dans la section **[!UICONTROL Rule Information]**, définissez **[!UICONTROL Coupon]** sur `Specific Coupon`.
 
 1. Saisissez un **[!UICONTROL Coupon Code]** à utiliser avec la promotion.
 
-   Le format du code (numérique, alphanumérique ou alphabétique) est déterminé par la [&#x200B; configuration &#x200B;](#configure-coupon-codes).
+   Le format du code (numérique, alphanumérique ou alphabétique) est déterminé par la [configuration](#configure-coupon-codes).
 
 1. Pour limiter le nombre de fois où le coupon peut être utilisé, procédez comme suit :
 
@@ -126,7 +126,7 @@ La longueur et le format des codes coupon générés automatiquement sont contr�
 
    Pour une utilisation illimitée, laissez ces champs vides.
 
-   ![Règle de prix du panier - Informations sur le coupon](./assets/coupon-info.png){width="600" zoomable="yes"}
+   ![Règle de prix du panier - informations sur le coupon](./assets/coupon-info.png){width="600" zoomable="yes"}
 
    >[!NOTE]
    >
@@ -134,71 +134,71 @@ La longueur et le format des codes coupon générés automatiquement sont contr�
 
 1. Pour rendre le coupon valide pour une période donnée, procédez comme suit :
 
-   - ![](../assets/open-source.svg) (Magento Open Source uniquement) Complétez les dates **De** et **À**. Pour sélectionner la date, cliquez sur l’icône **Calendrier** (![icône Calendrier](../assets/icon-calendar.png)) en regard de chaque champ. Si vous laissez la période vide, la règle n’expire pas.
+   - ![Magento Open Source](../assets/open-source.svg) (Magento Open Source uniquement) a terminé les dates **De** et **À**. Pour sélectionner la date, cliquez sur l’icône **Calendrier** (![Icône de calendrier](../assets/icon-calendar.png)) en regard de chaque champ. Si vous laissez la période vide, la règle n’expire pas.
 
-   - ![](../assets/adobe-logo.svg) (Adobe Commerce uniquement) Effectuez l’une des opérations suivantes :
+   - ![Adobe Commerce](../assets/adobe-logo.svg) (Adobe Commerce uniquement) Effectuez l’une des opérations suivantes :
 
      **Option 1 :** Planifier une nouvelle mise à jour
 
      - Cliquez sur **[!UICONTROL Schedule New Update]** dans le coin supérieur droit de la page.
 
-       ![Planifier la mise à jour](./assets/coupon-schedule-new-update.png){width="600" zoomable="yes"}
+       ![Planifier La Mise À Jour](./assets/coupon-schedule-new-update.png){width="600" zoomable="yes"}
 
-     - Saisissez les **[!UICONTROL Update Name]** et les **[!UICONTROL Description]**.
+     - Saisissez **[!UICONTROL Update Name]** et **[!UICONTROL Description]**.
 
-     - Sélectionnez la **Date de début** et **[!UICONTROL End Date]** dans le Calendrier ( ![icône Calendrier](../assets/icon-calendar.png) ). Si vous laissez la période vide, la règle n’expire pas.
+     - Choisissez la **date de début** et la **[!UICONTROL End Date]** dans le calendrier ( ![icône de calendrier](../assets/icon-calendar.png) ). Si vous laissez la période vide, la règle n’expire pas.
 
-     - Cliquez ensuite sur **[!UICONTROL Save]**.
+     - Une fois terminé, cliquez sur **[!UICONTROL Save]**.
 
        ![Règle de prix du panier - modification planifiée](./assets/coupon-scheduled-change.png){width="600" zoomable="yes"}
 
-     **Option 2 :** Affecter à une mise à jour existante :
+     **Option 2:** Affecter à une mise à jour existante :
 
-     - Sélectionnez **[!UICONTROL Assign to Another Update]**.
+     - Select **[!UICONTROL Assign to Another Update]**.
 
      - Recherchez la mise à jour dans la liste, puis cliquez sur **[!UICONTROL Select]**.
 
-1. Renseignez la [règle de prix de panier](price-rules-cart.md) si nécessaire.
+1. Renseignez la règle de prix de [panier](price-rules-cart.md) selon vos besoins.
 
 ### Méthode 2 : générer un lot de coupons
 
 La génération des coupons de remise est une opération asynchrone, qui s’exécute en arrière-plan afin que vous puissiez continuer à travailler dans l’administration sans attendre que l’opération se termine. Le système affiche un message lorsque la tâche est terminée.
 
-1. Suivez les instructions pour créer une [&#x200B; règle de prix de panier &#x200B;](price-rules-cart.md).
+1. Suivez les instructions pour créer une [règle de prix de panier](price-rules-cart.md).
 
-1. Sous **[!UICONTROL Coupon Code]**, cochez la case **[!UICONTROL Use Auto Generation]** .
+1. Sous **[!UICONTROL Coupon Code]**, cochez la case **[!UICONTROL Use Auto Generation]**.
 
 1. Pour limiter le nombre de fois où chaque client peut utiliser le coupon, saisissez le nombre de **[!UICONTROL Uses per Customer]**.
 
-   ![Règle de prix du panier - générer des coupons numérotés automatiquement](./assets/coupon-auto.png){width="600" zoomable="yes"}
+   ![Règle de prix du panier - Générer des coupons numérotés automatiquement](./assets/coupon-auto.png){width="600" zoomable="yes"}
 
    >[!NOTE]
    >
    >Si plusieurs clients utilisent simultanément le même coupon en même temps, il est possible que la limite d’utilisation définie soit dépassée en raison du retard du traitement des coupons.
 
-1. Faites défiler vers le bas et développez ![Sélecteur d’extension](../assets/icon-display-expand.png) la section **[!UICONTROL Manage Coupon Codes]**, puis procédez comme suit :
+1. Faites défiler vers le bas et développez le ![sélecteur d’extension](../assets/icon-display-expand.png) dans la section **[!UICONTROL Manage Coupon Codes]** et procédez comme suit :
 
    ![Règle de prix du panier - Gérer les codes coupon](./assets/manage-coupon-codes.png){width="600" zoomable="yes"}
 
-   - Par **[!UICONTROL Coupons Qty]**, saisissez le nombre de coupons que vous souhaitez générer.
+   - Pour **[!UICONTROL Coupons Qty]**, saisissez le nombre de coupons que vous souhaitez générer.
 
-   - Saisissez le **[!UICONTROL Code Length]**, sans inclure le préfixe, le suffixe ou les séparateurs.
+   - Entrez **[!UICONTROL Code Length]**, sans inclure le préfixe, le suffixe ou les séparateurs.
 
-   - Définissez la **[!UICONTROL Code Format]** sur l’une des options suivantes :
+   - Définissez **[!UICONTROL Code Format]** sur l’une des valeurs suivantes :
 
      - `Alphanumeric`
      - `Alphabetical`
      - `Numeric`
 
-   - (Facultatif) Saisissez un **[!UICONTROL Code Prefix]** à ajouter au début du code.
+   - (Facultatif) Saisissez un élément **[!UICONTROL Code Prefix]** à ajouter au début du code.
 
    - (Facultatif) Saisissez un **[!UICONTROL Code Suffix]** à ajouter à la fin du code.
 
-   - (Facultatif) Par **[!UICONTROL Dash Every X Characters]**, saisissez le nombre de caractères entre chaque tiret. Par exemple, si le code comporte 12 caractères et qu’il y a un tiret tous les quatre caractères, il ressemble à `xxxx-xxxx-xxxx`. Les tirets facilitent la lecture et la saisie des codes.
+   - (Facultatif) Pour **[!UICONTROL Dash Every X Characters]**, saisissez le nombre de caractères entre chaque tiret. Par exemple, si le code comporte 12 caractères et qu’il y a un tiret tous les quatre caractères, il ressemble à `xxxx-xxxx-xxxx`. Les tirets facilitent la lecture et la saisie des codes.
 
-1. Cliquez ensuite sur **[!UICONTROL Generate]**.
+1. Une fois terminé, cliquez sur **[!UICONTROL Generate]**.
 
-   Le système affiche des `Message is added to queue, wait to get your coupons soon`.
+   Le système affiche `Message is added to queue, wait to get your coupons soon`.
 
    Une fois la tâche cron terminée, la liste des codes générés s’affiche.
 
@@ -213,29 +213,35 @@ La génération des coupons de remise est une opération asynchrone, qui s’ex�
 
 Vous pouvez exporter des codes de coupon dans un fichier CSV ou XML Excel en sélectionnant le format de fichier et en cliquant sur **[!UICONTROL Export]**.
 
-Pour supprimer des codes coupon, sélectionnez un ou plusieurs codes dans la liste. Sélectionnez `Delete` dans le sélecteur de **[!UICONTROL Actions]**, puis cliquez sur **[!UICONTROL Submit]**.
+Pour supprimer des codes coupon, sélectionnez un ou plusieurs codes dans la liste. Select `Delete` à partir du sélecteur **[!UICONTROL Actions]**, puis cliquez sur **[!UICONTROL Submit]**.
 
 ### Méthode 3 : codes coupon personnalisés
 
 [!BADGE SaaS uniquement]{type=Positive url="https://experienceleague.adobe.com/fr/docs/commerce/user-guides/product-solutions" tooltip="S’applique uniquement aux projets Adobe Commerce as a Cloud Service et Adobe Commerce Optimizer (infrastructure SaaS gérée par Adobe)."}
 
-Après avoir créé une [règle de prix de panier](price-rules-cart.md), vous pouvez ajouter manuellement des codes coupon personnalisés à la règle.
+Après avoir créé une [règle de prix de panier](price-rules-cart.md), vous pouvez ajouter manuellement des codes de coupon personnalisés à la règle.
 
-1. Dans la barre latérale _Admin_, accédez à **[!UICONTROL Marketing]** > _[!UICONTROL Promotions]_>**[!UICONTROL Cart Price Rules]**&#x200B;et sélectionnez la règle à laquelle vous souhaitez ajouter des codes coupon personnalisés.
+1. Dans la barre latérale _Admin_, accédez à **[!UICONTROL Marketing]** > _[!UICONTROL Promotions]_>**[!UICONTROL Cart Price Rules]**&#x200B;et sélectionnez la règle à laquelle vous souhaitez ajouter des codes de coupon personnalisés.
 
-1. Développez la section **[!UICONTROL Manage Coupon Codes]**, puis cliquez sur **[!UICONTROL Add Coupon Code]**.
+1. Développez la section **[!UICONTROL Manage Coupon Codes]**, puis cliquez sur **[!UICONTROL Add Custom Coupon]**.
+
+   La grille comprend une colonne **[!UICONTROL Expiration]** qui indique la date d’expiration de chaque coupon dans le fuseau horaire du magasin. Vous pouvez filtrer et trier la grille en fonction de cette colonne.
 
    ![codes coupon personnalisés](./assets/custom-coupon-codes.png){width="600" zoomable="yes"}
 
-1. Dans la boîte de dialogue **[!UICONTROL Add Custom Coupon]**, saisissez le code de coupon que vous souhaitez utiliser pour la règle de prix de panier et cliquez sur **[!UICONTROL Save]**.
+1. Dans la boîte de dialogue **[!UICONTROL Add Custom Coupon]**, saisissez le code de coupon que vous souhaitez utiliser pour la règle de prix de panier.
+
+1. (Facultatif) Si **[!UICONTROL Use individual coupon expiration dates]** est activé pour la règle, utilisez le _Calendrier_ (![icône de calendrier](../assets/icon-calendar.png)) pour choisir un **[!UICONTROL Expiration Date]** pour le coupon. La date et l’heure se trouvent dans le fuseau horaire du magasin. Laissez le champ vide pour un coupon sans sa propre date d’expiration.
+
+1. Cliquez sur **[!UICONTROL Save]**.
 
    ![ajouter des codes coupon](./assets/add-custom-coupon.png){width="600" zoomable="yes"}
 
 1. Cliquez sur **[!UICONTROL Save]** pour mettre à jour la règle de prix de panier.
 
-Pour supprimer des codes coupon personnalisés, sélectionnez les codes à supprimer dans la grille, puis sélectionnez **[!UICONTROL Delete]** dans le sélecteur de **[!UICONTROL Actions]**.
+Pour supprimer des codes de coupon personnalisés, sélectionnez les codes à supprimer dans la grille, puis sélectionnez **[!UICONTROL Delete]** dans le sélecteur **[!UICONTROL Actions]**.
 
-Pour modifier des codes coupon personnalisés ou consulter les détails d’utilisation, cliquez sur **[!UICONTROL Edit]** dans la colonne **[!UICONTROL Actions]** .
+Pour modifier des codes de coupon personnalisés, modifier leurs dates d’expiration ou consulter les détails d’utilisation, cliquez sur **[!UICONTROL Edit]** dans la colonne **[!UICONTROL Actions]**.
 
 <InlineAlert variant="info" slots="text"/>
 
@@ -243,9 +249,26 @@ Le code de coupon principal qui appartient à la règle de prix du panier ne peu
 
 ![modifier les codes coupon](./assets/edit-coupon-code.png){width="600" zoomable="yes"}
 
+Lorsque vous exportez des codes de coupon, le fichier inclut une colonne `Expiration (UTC)` avec la date d’expiration de chaque coupon en UTC.
+
+#### Dates d’expiration des coupons
+
+Par défaut, tous les codes coupon d’une règle de prix de panier expirent à la date **[!UICONTROL To]** de la règle. Pour envoyer des codes de coupon personnalisés individuels à différents moments (par exemple, un code pour une campagne par e-mail qui se termine avant un code pour les médias sociaux), activez **[!UICONTROL Use individual coupon expiration dates]** dans les [paramètres de règle](price-rules-cart-create.md#step-1-add-a-rule). Cette option est disponible pour les règles dont la valeur **[!UICONTROL Coupon]** est définie sur `Specific Coupon` et la valeur **[!UICONTROL Use Auto Generation]** est désactivée.
+
+![Utiliser les dates d&#39;expiration des coupons individuels](./assets/price-rule-cart-coupon-settings-ee.png){width="600" zoomable="yes"}
+
+Lorsque l’option est activée :
+
+- Chaque code de coupon personnalisé cesse de fonctionner à sa propre date d’expiration ou à la date **[!UICONTROL To]** de la règle, selon la première échéance. Une date d’expiration postérieure à la date **[!UICONTROL To]** de la règle n’a aucun effet.
+- Un code de coupon sans date d’expiration suit les dates **[!UICONTROL From]** et **[!UICONTROL To]** de la règle.
+- Les dates d’expiration dans le passé ne peuvent pas être enregistrées.
+- Le code coupon principal de la règle n’a pas sa propre date d’expiration.
+
+Lorsque l’option est désactivée, les dates d’expiration des coupons sont stockées, mais pas appliquées, et tous les codes coupon suivent les dates de la règle.
+
 #### Importer en bloc des codes de coupon personnalisés
 
-Si vous disposez d’une liste de codes de coupon prédéfinis, vous pouvez les joindre à la règle de prix du panier à partir d’un fichier CSV au lieu d’ajouter chaque code individuellement. Le fichier CSV doit comporter une seule colonne avec les codes de coupon.
+Si vous disposez d’une liste de codes de coupon prédéfinis, vous pouvez les joindre à la règle de prix du panier à partir d’un fichier CSV au lieu d’ajouter chaque code individuellement. Le fichier CSV peut se composer d’une seule colonne avec les codes de coupon ou inclure une date d’expiration facultative pour chaque code.
 
 1. Dans la barre latérale _Admin_, accédez à **[!UICONTROL Marketing]** > _[!UICONTROL Promotions]_>**[!UICONTROL Cart Price Rules]**&#x200B;et sélectionnez la règle dans laquelle vous souhaitez importer des codes de coupon personnalisés.
 
@@ -268,19 +291,43 @@ Si vous disposez d’une liste de codes de coupon prédéfinis, vous pouvez les 
 
    {style="table-layout:auto"}
 
-   Une fois le fichier sélectionné, la boîte de dialogue affiche un **[!UICONTROL Preview]** indiquant le nombre de codes prêts à être importés et un échantillon des premiers codes du fichier.
+   Pour définir des dates d’expiration, ajoutez une ligne d’en-tête avec une colonne `code` et une colonne `expiration_date`. Un fichier comportant plusieurs colonnes doit inclure une ligne d’en-tête. Les autres colonnes sont ignorées.
 
-   ![&#x200B; Boîte de dialogue Importer des coupons &#x200B;](./assets/import-custom-coupons.png){width="600" zoomable="yes"}
+   | Colonne | Description |
+   |--------|-------------|
+   | `code` | Obligatoire. Code de coupon. |
+   | `expiration_date` | Facultatif. Date d’expiration au format UTC, au format `YYYY-MM-DD` ou `YYYY-MM-DD HH:MM:SS`. Une date sans heure expire à la fin de ce jour (`23:59:59` UTC). Laissez la valeur vide pour un coupon sans sa propre date d’expiration. |
+
+   {style="table-layout:auto"}
+
+   Exemple :
+
+   ```csv
+   code,expiration_date
+   NEWSLETTER10,2027-04-15
+   INFLUENCER10,2027-04-30 18:00:00
+   VIP10,
+   ```
+
+   >[!NOTE]
+   >
+   >Les dates d&#39;expiration ne sont appliquées que lorsque **[!UICONTROL Use individual coupon expiration dates]** est activé pour la règle. Lorsque l’option est désactivée, les dates sont importées, mais pas appliquées, et le résultat de l’importation affiche un avis.
+   >
+   >Les lignes comportant une date dans le passé ne sont pas importées et sont signalées comme non valides. Les lignes dont le format de date n’est pas valide ne sont pas importées non plus. Les codes existants sont ignorés et leurs dates d’expiration ne sont pas mises à jour.
+
+   Une fois le fichier sélectionné, la boîte de dialogue affiche un **[!UICONTROL Preview]** qui indique le nombre de codes prêts à importer et un exemple des premiers codes du fichier.
+
+   Boîte de dialogue ![Importer des coupons](./assets/import-custom-coupons.png){width="600" zoomable="yes"}
 
 1. Cliquez sur **[!UICONTROL Import]**. La boîte de dialogue affiche un résumé avec le nombre de codes mis en file d’attente pour l’importation et une liste de tous les codes existants qui ont été ignorés.
 
    ![Importer le résultat des coupons](./assets/import-coupons-result.png){width="600" zoomable="yes"}
 
-Pour surveiller la progression et les résultats détaillés de l’importation, cliquez sur **[!UICONTROL View progress in Bulk Actions Log]** ou accédez à **[!UICONTROL System]** > _[!UICONTROL Action Log]_>**[!UICONTROL Bulk Actions]**. Chaque importation s’affiche sous la forme d’une seule entrée dans le **[!UICONTROL Bulk Actions]**&#x200B;et sélectionnez une entrée.
+Pour surveiller la progression et les résultats détaillés de l’importation, cliquez sur **[!UICONTROL View progress in Bulk Actions Log]** ou accédez à **[!UICONTROL System]** > _[!UICONTROL Action Log]_>**[!UICONTROL Bulk Actions]**. Chaque importation apparaît comme une seule entrée dans **[!UICONTROL Bulk Actions]**&#x200B;et sélectionnez une entrée.
 
 ## Rapport Coupons
 
-Le rapport _Coupons_ agrège les données de chaque coupon utilisé au cours d’une période spécifique. Comme les coupons sont appliqués à partir du panier, le rapport inclut les données de tous les coupons échangés, quel que soit le [statut de la commande](../stores-purchase/order-status.md). Par conséquent, le rapport peut inclure à la fois les totaux prévus et les totaux réels. Le rapport peut être filtré pour une vue de magasin, une période, un statut de commande et une règle de prix de panier spécifiques.
+Le rapport _Coupons_ agrège les données de chaque coupon utilisé au cours d’une période spécifique. Comme les coupons sont appliqués à partir du panier, le rapport inclut des données de tous les coupons échangés, quel que soit le statut de la commande [1&rbrace;. &#x200B;](../stores-purchase/order-status.md)Par conséquent, le rapport peut inclure à la fois les totaux prévus et les totaux réels. Le rapport peut être filtré pour une vue de magasin, une période, un statut de commande et une règle de prix de panier spécifiques.
 
 Dans l’exemple suivant, le code de coupon « H20 » a été utilisé par deux clients. Une des commandes est facturée, mais l&#39;autre est toujours _en attente_. Les colonnes Sous-total ventes prévisionnel, Remise vente et Total vente affichent les montants agrégés des deux commandes, mais seule la commande facturée réelle apparaît dans les colonnes Sous-total, Remise et Total. Chaque ligne du rapport représente une promotion de coupon unique.
 
@@ -292,34 +339,34 @@ Dans l’exemple suivant, le code de coupon « H20 » a été utilisé par deux 
 
 1. Si vous disposez de plusieurs vues de magasin, définissez **[!DNL Store View]** dans le coin supérieur gauche pour établir la portée du rapport.
 
-1. Pour actualiser les ventes [statistiques](../getting-started/sales-reports.md#refresh-statistics) pour la journée, cliquez sur le message _Dernière mise à jour_ en haut de l’espace de travail.
+1. Pour actualiser les [statistiques](../getting-started/sales-reports.md#refresh-statistics) des ventes pour la journée, cliquez sur le message _Dernière mise à jour_ en haut de l’espace de travail.
 
    Cliquez ensuite pour sélectionner la case à cocher **[!UICONTROL Coupons]** et cliquez sur **[!UICONTROL Refresh]**.
 
-   ![Rapport Coupons - Statistiques de renouvellement](./assets/reports-coupons-refresh-statistics.png){width="600" zoomable="yes"}
+   ![Rapport Coupons - Actualisation des statistiques](./assets/reports-coupons-refresh-statistics.png){width="600" zoomable="yes"}
 
 1. Pour filtrer les données, procédez comme suit :
 
-   ![Rapport Coupon - Filtres](./assets/reports-coupons-filters.png){width="600" zoomable="yes"}
+   ![Rapport Coupon - filtres](./assets/reports-coupons-filters.png){width="600" zoomable="yes"}
 
-   - Définissez **[!UICONTROL Date Used]** sur l’une des options suivantes :
+   - Définissez **[!UICONTROL Date Used]** sur l&#39;un des éléments suivants :
 
      - `Order Created`
      - `Order Updated`
 
      Le rapport _Commande mise à jour_ est créé en temps réel et ne nécessite pas d&#39;actualisation.
 
-   - Pour définir la période couverte par le rapport, définissez **[!UICONTROL Period]** sur l’une des valeurs suivantes :
+   - Pour définir la période couverte par le rapport, définissez **[!UICONTROL Period]** sur l&#39;une des valeurs suivantes :
 
      - `Day`
      - `Month`
      - `Year`
 
-   - Pour définir la période de l&#39;état, entrez les dates **De** et **À** au format M/J/AA.
+   - Pour définir la période du rapport, saisissez les dates **De** et **À** au format M/J/AA.
 
-   - Pour imprimer un état pour un [statut de commande](../stores-purchase/order-status.md) spécifique, définissez **[!UICONTROL Order Status]** sur `Specified` et choisissez le statut de la commande dans la liste.
+   - Pour imprimer un rapport pour un [statut de commande](../stores-purchase/order-status.md) spécifique, définissez **[!UICONTROL Order Status]** sur `Specified` et choisissez le statut de la commande dans la liste.
 
-   - Pour omettre des lignes sans données dans le rapport, définissez **[!UICONTROL Empty Rows]** sur `No`.
+   - Pour omettre les lignes sans données du rapport, définissez **[!UICONTROL Empty Rows]** sur `No`.
 
    - Pour définir l’activité de coupon incluse dans le rapport, effectuez l’une des opérations suivantes :
 
@@ -334,13 +381,13 @@ Dans l’exemple suivant, le code de coupon « H20 » a été utilisé par deux 
 
 | Champ | Description |
 |--- |--- |
-| [!UICONTROL Date Used] | Identifie le champ de date utilisé comme base du rapport. Options : <br/>**[!UICONTROL Order Created]**&#x200B;génère l&#39;état en fonction de la date à laquelle la commande a été passée par le client. Pour vous assurer que les données les plus récentes sont incluses, cliquez sur le lien dans le message pour actualiser les statistiques.<br/>**[!UICONTROL Order Updated]** : génère l&#39;état en fonction de la date de la dernière mise à jour des commandes. Ce rapport utilise des données en temps réel et ne nécessite pas d’actualisation des statistiques. |
+| [!UICONTROL Date Used] | Identifie le champ de date utilisé comme base du rapport. Options : <br/>**[!UICONTROL Order Created]**: génère le rapport en fonction de la date à laquelle la commande a été passée par le client. Pour vous assurer que les données les plus récentes sont incluses, cliquez sur le lien dans le message pour actualiser les statistiques.<br/>**[!UICONTROL Order Updated]** : génère le rapport en fonction de la date de la dernière mise à jour des commandes. Ce rapport utilise des données en temps réel et ne nécessite pas d’actualisation des statistiques. |
 | [!UICONTROL Period] | Détermine le type de période utilisé pour le rapport. Options : `Day` / `Month` / `Year` |
 | [!UICONTROL From] | Indique la première date de la plage de données de commande incluse dans l&#39;état. |
 | [!UICONTROL To] | Indique la dernière date de la plage de données de commande incluse dans l&#39;état. |
 | [!UICONTROL Order Status] | Filtre le rapport par statut de commande. L&#39;état peut être généré pour toutes les commandes ou peut être limité à un statut de commande spécifique. Options : <br/>**[!UICONTROL Any]**: inclut toutes les commandes, quel que soit leur statut.<br/>**[!UICONTROL Specified]** : inclut uniquement les commandes avec le statut spécifié. Les commandes annulées ne sont pas incluses dans l&#39;état. |
 | [!UICONTROL Empty Rows] | Détermine si le rapport inclut des lignes de données vides qui pourraient être récupérées. Options : `Yes` / `No` |
-| [!UICONTROL Cart Price Rules] | Détermine les promotions de coupon incluses dans le rapport. Options : <br/>**[!UICONTROL Any]**: inclut des informations de commande pour toute promotion de coupon utilisée pendant la période spécifiée.<br/>**[!UICONTROL Specified]** : inclut uniquement des informations de commande pour la promotion de coupon sélectionnée pendant la période spécifiée. |
+| [!UICONTROL Cart Price Rules] | Détermine les promotions de coupon incluses dans le rapport. Options :<br/>**[!UICONTROL Any]**: inclut des informations de commande pour toute promotion de coupon utilisée pendant la période spécifiée.<br/>**[!UICONTROL Specified]** : inclut uniquement des informations de commande pour la promotion de coupon sélectionnée pendant la période spécifiée. |
 
 {style="table-layout:auto"}
 
@@ -348,11 +395,11 @@ Dans l’exemple suivant, le code de coupon « H20 » a été utilisé par deux 
 
 | Colonne | Description |
 |--- |--- |
-| [!UICONTROL Interval] | Indique la période d’utilisation des coupons à inclure dans le rapport. L’intervalle peut être un jour, un mois, une année spécifique ou une plage de dates spécifique. La date de l’intervalle est formatée comme dans les exemples suivants, en fonction de la valeur définie dans **[!UICONTROL Period]** paramètre :<br/>`Day`: 6/21/19<br/>`Month`: 6/2019<br/>`Year`: 2019 |
+| [!UICONTROL Interval] | Indique la période d’utilisation des coupons à inclure dans le rapport. L’intervalle peut être un jour, un mois, une année spécifique ou une plage de dates spécifique. La date de l’intervalle est formatée comme dans les exemples suivants, en fonction de la valeur définie dans le paramètre **[!UICONTROL Period]** : <br/>`Day` : 6/21/19<br/>`Month`: 6/2019<br/>`Year`: 2019 |
 | [!UICONTROL Coupon Code] | Code remise saisi par les clients dans le panier pour recevoir la remise. |
 | [!UICONTROL Price Rule] | Nom de la règle de prix associée au coupon. |
 | [!UICONTROL Uses] | Nombre de fois où le coupon a été utilisé pendant la période spécifiée pour le rapport. |
-| [!UICONTROL Sales Subtotal] | Sous-total prévisionnel de toutes les commandes passées avec le coupon. <br/>Le sous-total ventes représente le sous-total agrégé de toutes les commandes admissibles et inclut `Pending` commandes client qui ne sont pas encore facturées. |
+| [!UICONTROL Sales Subtotal] | Sous-total prévisionnel de toutes les commandes passées avec le coupon. <br/>Le sous-total des ventes représente le sous-total agrégé de toutes les commandes admissibles et inclut `Pending` commandes client qui ne sont pas encore facturées. |
 | [!UICONTROL Sales Discount] | Montant de remise prévu pour toutes les commandes passées avec le coupon. <br/>La remise représente le montant de remise agrégé de toutes les commandes admissibles et inclut `Pending` commandes client qui ne sont pas encore facturées. |
 | [!UICONTROL Sales Total] | Total général prévisionnel de toutes les commandes passées avec le coupon. Le total des ventes inclut tous les frais d’expédition et de manutention, moins le montant de la remise. <br/>Le total des ventes représente le montant total global agrégé de toutes les commandes admissibles et inclut `Pending` commandes client qui ne sont pas encore facturées. La valeur inclut le sous-total plus les frais d&#39;expédition et de manutention, moins la remise, plus les taxes. <br/> Calculé par : `((Subtotal + Shipping & Handling) - Discount) + Tax` |
 | [!UICONTROL Subtotal] | Sous-total agrégé de toutes les commandes facturées qui ont utilisé le coupon. |
