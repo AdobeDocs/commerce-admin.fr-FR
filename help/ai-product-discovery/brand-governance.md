@@ -9,7 +9,7 @@ ht-degree: 1%
 ---
 # Créer des règles de marque d’enrichissement de catalogue
 
-Les règles de gouvernance de marque ne sont disponibles que pour l’enrichissement du catalogue. Elles ne s&#39;appliquent pas à l&#39;enrichissement PDP. Ces règles définissent les exigences pour les noms et descriptions de produits générés par [!DNL Commerce Catalog Agent]. Modifiez ou configurez une règle par défaut pour vos standards de marque par défaut, puis créez des règles personnalisées pour des campagnes, des catégories de produits ou des sous-marques spécifiques. Sélectionnez une règle lorsque vous créez une tâche d’[enrichissement du catalogue](catalog-enrichment.md).
+Les règles de gouvernance de marque ne sont disponibles que pour l’enrichissement du catalogue. Elles ne s&#39;appliquent pas à l&#39;enrichissement PDP. Ces règles définissent les exigences pour les noms et descriptions de produits générés par [!DNL Commerce Catalog Agent]. Modifiez ou configurez une règle par défaut pour vos standards de marque par défaut, puis créez des règles personnalisées pour des campagnes, des catégories de produits ou des sous-marques spécifiques. Select une règle lorsque vous créez une tâche d’[enrichissement du catalogue](catalog-enrichment.md).
 
 ## Gouvernance de marque ouverte
 
@@ -34,7 +34,7 @@ Chaque instance [!DNL Adobe Commerce] comporte exactement une règle par défaut
 
 ### Règles personnalisées
 
-Vous pouvez créer un nombre illimité de règles personnalisées pour une campagne, une catégorie de produits ou une sous-marque. Une règle personnalisée n’est pas appliquée automatiquement. Sélectionnez-la lors de la création d’une tâche d’enrichissement du catalogue.
+Vous pouvez créer un nombre illimité de règles personnalisées pour une campagne, une catégorie de produits ou une sous-marque. Une règle personnalisée n’est pas appliquée automatiquement. Select lors de la création d’une tâche d’enrichissement du catalogue.
 
 Une règle personnalisée n’hérite pas des valeurs de la règle par défaut. Lorsque vous créez une règle personnalisée, vous pouvez copier les valeurs actuelles de la règle par défaut comme point de départ unique. Les modifications ultérieures apportées à la règle par défaut ne mettent pas à jour la règle personnalisée.
 

@@ -43,7 +43,7 @@ ht-degree: 0%
 
 >[!IMPORTANT]
 >
->**Conditions requises pour PSD2 :** <br/>
+>**Configuration Requise Pour PSD2 :** <br/>
 >À compter du 14 septembre 2019, les banques européennes pourraient refuser les paiements qui ne répondent pas aux exigences de [PSD2](../getting-started/compliance-payment-services-directive.md). Pour se conformer à PSD2, PayPal Payments Pro doit être intégré à un plug-in tiers.
 
 >[!NOTE]
@@ -57,7 +57,7 @@ ht-degree: 0%
 ## Workflow de passage en caisse
 
 1. **Le client passe en caisse** - Le client ajoute des produits au panier et clique/appuie sur _Passer en caisse_.|
-1. **Le client choisit le mode de paiement** - Lors du passage en caisse, le client choisit l’option _Paiement direct PayPal_ et saisit les informations de carte de crédit.
+1. **Le client choisit le mode de paiement** - Lors du passage en caisse, le client choisit l&#39;option _Paiement direct PayPal_ et saisit les informations de carte de crédit.
    - Si vous payez avec PayPal Payments Pro, le client reste sur votre site pendant le processus de paiement.
    - Si vous payez avec PayPal Express Checkout, le client est redirigé vers le site PayPal pour effectuer la transaction.
 
@@ -71,7 +71,7 @@ ht-degree: 0%
 
    - **Autoriser** - Commerce crée une commande client avec le statut _Traitement_. Dans ce cas, le montant à autoriser est en attente d&#39;approbation.
    - **Vente** - Commerce crée une commande client et une facture.
-   - **Capture** - PayPal transfère le montant de la commande du solde client, du compte bancaire ou de la carte de crédit vers le compte marchand.
+   - **Capturer** - PayPal transfère le montant de la commande du solde client, du compte bancaire ou de la carte de crédit vers le compte marchand.
 
 1. **Facturation** - Une facture est créée dans Commerce après l&#39;envoi par PayPal d&#39;un message de notification de paiement instantané à Commerce.
 
@@ -85,7 +85,7 @@ ht-degree: 0%
 
    Une commande peut être annulée en ligne à tout moment jusqu’à ce que le montant de la commande soit entièrement facturé.
 
-1. **Retours** - Si le client retourne les produits achetés et demande un remboursement, comme pour la saisie du montant de la commande et la création de la facture, vous pouvez créer un remboursement en ligne à partir de l&#39;administrateur ou de votre compte commercial PayPal.
+1. **Renvoie** - Si le client renvoie les produits achetés et demande un remboursement, comme pour la saisie du montant de la commande et la création de facture, vous pouvez créer un remboursement en ligne à partir de l&#39;administrateur ou de votre compte commercial PayPal.
 
 ## Configuration de votre compte PayPal
 
@@ -101,7 +101,7 @@ Avant de configurer PayPal Payments Pro dans Commerce, vous devez configurer vot
 
 1. Sous **[!UICONTROL Display options on payment page]**, définissez **[!UICONTROL Cancel URL Method]** sur `POST`.
 
-1. Sous **[!UICONTROL Billing Information]**, cochez les cases du **[!UICONTROL CSC]** Code de sécurité de la carte pour les champs obligatoires et modifiables.
+1. Sous **[!UICONTROL Billing Information]**, cochez les cases du code de sécurité de carte **[!UICONTROL CSC]** pour les champs obligatoires et modifiables.
 
 1. Sous **[!UICONTROL Payment Confirmation]**, définissez **[!UICONTROL Return URL Method]** sur `POST`.
 
@@ -123,7 +123,7 @@ Avant de configurer PayPal Payments Pro dans Commerce, vous devez configurer vot
 
 1. Dans le menu Gestionnaire PayPal, choisissez **[!UICONTROL Account Administration]**. Sous **[!UICONTROL Manage Security]**, cliquez sur **[!UICONTROL Transaction Settings]**.
 
-1. Définissez **[!UICONTROL Allow reference transactions]** sur `Yes`.
+1. Définir **[!UICONTROL Allow reference transactions]** sur `Yes`.
 
 1. Cliquez sur **[!UICONTROL Confirm]**.
 
@@ -137,7 +137,7 @@ Avant de configurer PayPal Payments Pro dans Commerce, vous devez configurer vot
 
    - Pour ajouter un autre utilisateur au compte, cliquez sur **[!UICONTROL Add User]**. Le lien se trouve juste au-dessus du titre Gérer les utilisateurs .
 
-   - Renseignez les champs obligatoires dans les sections suivantes du formulaire _[!UICONTROL Add User]_:
+   - Renseignez les champs obligatoires des sections suivantes du formulaire _[!UICONTROL Add User]_:
 
      - [!UICONTROL Admin Confirmation]
      - [!UICONTROL User Information]
@@ -164,7 +164,7 @@ Avant de configurer PayPal Payments Pro dans Commerce, vous devez configurer vot
 
 1. Dans le panneau de gauche, développez **[!UICONTROL Sales]** et choisissez **[!UICONTROL Payment Methods]**.
 
-1. Si votre installation Commerce comporte plusieurs sites web, boutiques ou vues, définissez **[!UICONTROL Store View]** sur la vue de la boutique dans laquelle vous souhaitez appliquer cette configuration.
+1. Si votre installation Commerce comporte plusieurs sites web, boutiques ou affichages, définissez **[!UICONTROL Store View]** sur la vue de la boutique dans laquelle vous souhaitez appliquer cette configuration.
 
 1. Dans la section _[!UICONTROL Merchant Location]_, sélectionnez le **[!UICONTROL Merchant Country]**&#x200B;où se trouve votre entreprise.
 
@@ -178,9 +178,9 @@ Avant de configurer PayPal Payments Pro dans Commerce, vous devez configurer vot
 
 ### Étape 2 : remplir les paramètres PayPal requis
 
-1. Développez ![Sélecteur d’extension](../assets/icon-display-expand.png) la section **[!UICONTROL Payments Pro and Express Checkout]** .
+1. Développez le sélecteur d’extension ![](../assets/icon-display-expand.png) dans la section **[!UICONTROL Payments Pro and Express Checkout]**.
 
-   ![Paramètres requis pour PayPal Payments Pro](../configuration-reference/sales/assets/payment-methods-paypal-payments-pro-required.png){width="600" zoomable="yes"}
+   ![Paramètres requis de PayPal Payments Pro](../configuration-reference/sales/assets/payment-methods-paypal-payments-pro-required.png){width="600" zoomable="yes"}
 
 1. (Facultatif) Saisissez le **[!UICONTROL Email Associated with your PayPal Merchant Account]**.
 
@@ -188,7 +188,7 @@ Avant de configurer PayPal Payments Pro dans Commerce, vous devez configurer vot
    >
    >Les adresses e-mail respectent la casse. Pour recevoir le paiement, l&#39;adresse e-mail doit correspondre à l&#39;adresse e-mail indiquée dans votre compte marchand PayPal.
 
-   Si vous n&#39;avez pas de compte PayPal, cliquez sur **[!UICONTROL Start accepting payments via PayPal]**.
+   Si vous ne disposez pas d&#39;un compte PayPal, cliquez sur **[!UICONTROL Start accepting payments via PayPal]**.
 
 1. Saisissez l&#39;une des informations d&#39;identification suivantes que vous utilisez pour vous connecter à votre compte marchand PayPal :
 
@@ -200,53 +200,53 @@ Avant de configurer PayPal Payments Pro dans Commerce, vous devez configurer vot
 
 1. Pour exécuter des transactions de test, définissez **[!UICONTROL Test Mode]** sur `Yes`.
 
-   Lors du test de la configuration dans un sandbox, utilisez uniquement les [numéros de carte de crédit](https://www.paypalobjects.com/en_AU/vhelp/paypalmanager_help/credit_card_numbers.htm) recommandés par PayPal. Lorsque vous êtes prêt à passer en production, revenez à la configuration et définissez le Mode Test sur `No`.
+   Lors du test de la configuration dans un sandbox, utilisez uniquement [les numéros de carte de crédit](https://www.paypalobjects.com/en_AU/vhelp/paypalmanager_help/credit_card_numbers.htm) recommandés par PayPal. Lorsque vous êtes prêt à passer en production, revenez à la configuration et définissez le Mode Test sur `No`.
 
 1. Si votre système utilise un serveur proxy pour établir la connexion au système PayPal, définissez **[!UICONTROL Use Proxy]** sur `Yes` et procédez comme suit :
 
-   - Saisissez l’adresse IP du **[!UICONTROL Proxy Host]**.
+   - Saisissez l&#39;adresse IP de **[!UICONTROL Proxy Host]**.
 
-   - Saisissez le numéro de port du **[!UICONTROL Proxy Port]**.
+   - Saisissez le numéro de port de **[!UICONTROL Proxy Port]**.
 
    Un proxy est utilisé lorsque le pare-feu du serveur empêche l’accès direct au serveur PayPal. Dans ce cas, un serveur tiers est utilisé pour relayer le trafic.
 
-1. Définissez **[!UICONTROL Enable this Solution]** sur `Yes`.
+1. Définir **[!UICONTROL Enable this Solution]** sur `Yes`.
 
-1. Si vous souhaitez proposer le [crédit PayPal](paypal.md#paypal-credit-and-pay-later) à vos clients, définissez **[!UICONTROL Enable PayPal Credit]** sur `Yes`.
+1. Si vous souhaitez offrir [du crédit PayPal](paypal.md#paypal-credit-and-pay-later) à vos clients, définissez **[!UICONTROL Enable PayPal Credit]** sur `Yes`.
 
-1. Si vous souhaitez stocker en toute sécurité les informations de paiement/carte de crédit du client, afin que les clients n’aient pas à saisir à nouveau les informations de paiement à chaque fois, définissez **[!UICONTROL Vault Enabled]** sur `Yes`.
+1. Si vous souhaitez stocker en toute sécurité les informations de paiement/carte de crédit du client, afin que les clients n&#39;aient pas à saisir à nouveau les informations de paiement à chaque fois, définissez **[!UICONTROL Vault Enabled]** sur `Yes`.
 
 ### Étape 3 : Configurer le crédit PayPal publicitaire / Annoncer PayPal PayLater (facultatif)
 
 À partir de la version 2.4.3, PayPal PayLater est pris en charge dans les déploiements qui incluent PayPal. Cette fonctionnalité permet aux acheteurs de payer une commande par versements bimensuels au lieu de payer le montant total au moment de l’achat. L&#39;expérience de crédit PayPal est obsolète.
 
-Définissez **[!UICONTROL Enable PayPal PayLater Experience]** sur l’une des options suivantes :
+Définissez **[!UICONTROL Enable PayPal PayLater Experience]** sur l&#39;un des éléments suivants :
 
 - `Yes` - Pour configurer Advertiser PayPal PayLater
-- `No` - Pour configurer le crédit PayPal Advertising
+- `No` - Pour configurer le crédit PayPal publicitaire
 
 #### Annoncer le crédit PayPal
 
-1. Développez ![Sélecteur d’extension](../assets/icon-display-expand.png) la section **[!UICONTROL Advertise PayPal Credit]** .
+1. Développez le sélecteur d’extension ![](../assets/icon-display-expand.png) dans la section **[!UICONTROL Advertise PayPal Credit]**.
 
    ![Annoncer un crédit PayPal](../configuration-reference/sales/assets/payment-methods-paypal-payments-advanced-advertise-paypal-credit.png){width="600" zoomable="yes"}
 
-1. Pour obtenir les informations relatives à votre compte, cliquez sur **[!UICONTROL Get Publisher ID from PayPal]** et suivez les instructions.
+1. Pour obtenir les informations de votre compte, cliquez sur **[!UICONTROL Get Publisher ID from PayPal]** et suivez les instructions.
 
 1. Saisissez votre **[!UICONTROL Publisher ID]**.
 
-1. Développez ![Sélecteur d’extension](../assets/icon-display-expand.png) la section **[!UICONTROL Home Page]** .
+1. Développez le sélecteur d’extension ![](../assets/icon-display-expand.png) dans la section **[!UICONTROL Home Page]**.
 
    ![Annoncer les paramètres de la page d&#39;accueil du crédit PayPal](../configuration-reference/sales/assets/payment-methods-paypal-payments-advanced-advertise-paypal-credit-home-page.png){width="600" zoomable="yes"}
 
 1. Pour placer une bannière sur la page, définissez **[!UICONTROL Display]** sur `Yes`.
 
-1. Définissez **[!UICONTROL Position]** sur l’une des options suivantes :
+1. Définissez **[!UICONTROL Position]** sur l&#39;un des éléments suivants :
 
    - `Header (center)`
    - `Sidebar (right)`
 
-1. Définissez **[!UICONTROL Size]** sur l’une des options suivantes :
+1. Définissez **[!UICONTROL Size]** sur l&#39;un des éléments suivants :
 
    - `190 x 100`
    - `234 x 60`
@@ -255,7 +255,7 @@ Définissez **[!UICONTROL Enable PayPal PayLater Experience]** sur l’une des o
    - `728 x 90`
    - `800 x 66`
 
-1. Développez ![Sélecteur de développement](../assets/icon-display-expand.png) les sections restantes et répétez les étapes précédentes :
+1. Développez le ![sélecteur d’extension](../assets/icon-display-expand.png) dans les sections restantes et répétez les étapes précédentes :
 
    - **[!UICONTROL Catalog Category Page]**
    - **[!UICONTROL Catalog Product Page]**
@@ -263,47 +263,47 @@ Définissez **[!UICONTROL Enable PayPal PayLater Experience]** sur l’une des o
 
 #### Annoncer PayPal PayLater
 
-1. Développez ![Sélecteur d’extension](../assets/icon-display-expand.png) la section **[!UICONTROL Advertise PayPal PayLater]** .
+1. Développez le sélecteur d’extension ![](../assets/icon-display-expand.png) dans la section **[!UICONTROL Advertise PayPal PayLater]**.
 
-1. Définissez **[!UICONTROL Enable PayPal PayLater]** sur `Yes`.
+1. Définir **[!UICONTROL Enable PayPal PayLater]** sur `Yes`.
 
-1. Développez ![Sélecteur d’extension](../assets/icon-display-expand.png) la section **[!UICONTROL Home Page]** .
+1. Développez le sélecteur d’extension ![](../assets/icon-display-expand.png) dans la section **[!UICONTROL Home Page]**.
 
    ![Annoncer les paramètres de la page d&#39;accueil du crédit PayPal](../configuration-reference/sales/assets/payment-methods-paypal-payments-advanced-advertise-paypal-paylater-home-page.png){width="600" zoomable="yes"}
 
 1. Pour placer une bannière sur la page, définissez **[!UICONTROL Display]** sur `Yes`.
 
-1. Définissez **[!UICONTROL Position]** sur l’une des options suivantes :
+1. Définissez **[!UICONTROL Position]** sur l&#39;un des éléments suivants :
 
    - `Header (center)`
    - `Sidebar`
 
-1. Définissez **[!UICONTROL Style Layout]** sur l’une des options suivantes :
+1. Définissez **[!UICONTROL Style Layout]** sur l&#39;un des éléments suivants :
 
    - `Text`
    - `Flex`
 
-1. Pour [!UICONTROL Style Layout] **[!UICONTROL Text]** uniquement, définissez **[!UICONTROL Logo Type]** sur l’une des options suivantes :
+1. Pour [!UICONTROL Style Layout] **[!UICONTROL Text]** uniquement, définissez **[!UICONTROL Logo Type]** sur l’une des valeurs suivantes :
 
    - `Primary`
    - `Alternative`
    - `Inline`
    - `None`
 
-1. Pour [!UICONTROL Style Layout] **[!UICONTROL Text]** uniquement, définissez **[!UICONTROL Logo Position]** sur l’une des options suivantes :
+1. Pour [!UICONTROL Style Layout] **[!UICONTROL Text]** uniquement, définissez **[!UICONTROL Logo Position]** sur l’une des valeurs suivantes :
 
    - `Left`
    - `Right`
    - `Top`
 
-1. Pour [!UICONTROL Style Layout] **[!UICONTROL Text]** uniquement, définissez **[!UICONTROL Text Color]** sur l’une des options suivantes :
+1. Pour [!UICONTROL Style Layout] **[!UICONTROL Text]** uniquement, définissez **[!UICONTROL Text Color]** sur l’une des valeurs suivantes :
 
    - `Black`
    - `White`
    - `Monochrome`
    - `Grayscale`
 
-1. Pour [!UICONTROL Style Layout] **[!UICONTROL Text]** uniquement, définissez **[!UICONTROL Text Size]** sur l’une des options suivantes :
+1. Pour [!UICONTROL Style Layout] **[!UICONTROL Text]** uniquement, définissez **[!UICONTROL Text Size]** sur l’une des valeurs suivantes :
 
    - `10px`
    - `11px`
@@ -313,14 +313,14 @@ Définissez **[!UICONTROL Enable PayPal PayLater Experience]** sur l’une des o
    - `15px`
    - `16px`
 
-1. Pour [!UICONTROL Style Layout] **[!UICONTROL Flex]** uniquement, définissez **[!UICONTROL Ratio]** sur l’une des options suivantes :
+1. Pour [!UICONTROL Style Layout] **[!UICONTROL Flex]** uniquement, définissez **[!UICONTROL Ratio]** sur l’une des valeurs suivantes :
 
    - `1x1`
    - `1x4`
    - `8x1`
    - `20x1`
 
-1. Pour [!UICONTROL Style Layout] **[!UICONTROL Flex]** uniquement, définissez **[!UICONTROL Color]** sur l’une des options suivantes :
+1. Pour [!UICONTROL Style Layout] **[!UICONTROL Flex]** uniquement, définissez **[!UICONTROL Color]** sur l’une des valeurs suivantes :
 
    - `Blue`
    - `Black`
@@ -330,7 +330,7 @@ Définissez **[!UICONTROL Enable PayPal PayLater Experience]** sur l’une des o
    - `Monochrome`
    - `Grayscale`
 
-1. Développez ![Sélecteur de développement](../assets/icon-display-expand.png) les sections restantes et répétez les étapes précédentes :
+1. Développez le ![sélecteur d’extension](../assets/icon-display-expand.png) dans les sections restantes et répétez les étapes précédentes :
 
    - **[!UICONTROL Catalog Product Page]**
    - **[!UICONTROL Checkout Cart Page]**
@@ -339,24 +339,24 @@ Définissez **[!UICONTROL Enable PayPal PayLater Experience]** sur l’une des o
 
 ### Étape 4 : définition des paramètres de base
 
-1. Développez ![Sélecteur d’extension](../assets/icon-display-expand.png) la section **[!UICONTROL Basic Settings - PayPal Payments Pro]** .
+1. Développez le sélecteur d’extension ![](../assets/icon-display-expand.png) dans la section **[!UICONTROL Basic Settings - PayPal Payments Pro]**.
 
    ![Paramètres de base de PayPal Payment Pro](../configuration-reference/sales/assets/payment-methods-paypal-payments-pro-basic-settings.png){width="600" zoomable="yes"}
 
-1. Par **[!UICONTROL Title]**, saisissez un titre qui identifie PayPal Payments Pro lors du passage en caisse.
+1. Pour **[!UICONTROL Title]**, saisissez un titre qui identifie PayPal Payments Pro lors du passage en caisse.
 
-   Il est recommandé d’utiliser le titre _Carte de débit ou de crédit_.
+   Il est recommandé d&#39;utiliser le titre _Carte de débit ou de crédit_.
 
 1. Si vous proposez plusieurs modes de paiement, saisissez un nombre pour **[!UICONTROL Sort Order]** afin de déterminer l&#39;ordre dans lequel PayPal Payments Pro apparaît lorsqu&#39;il est répertorié avec d&#39;autres modes de paiement lors de la commande.
 
-   Ce nombre est relatif aux autres modes de paiement. (`0` = premier, `1` = deuxième, `2` = troisième, etc.)
+   Ce nombre est relatif aux autres modes de paiement. (`0` = premier, `1` = seconde, `2` = troisième, etc.)
 
-1. Définissez **[!UICONTROL Payment Action]** sur l’une des options suivantes :
+1. Définissez **[!UICONTROL Payment Action]** sur l&#39;un des éléments suivants :
 
-   - `Authorization` - Approuve l’achat, mais suspend les fonds. Le montant n&#39;est pas retiré tant qu&#39;il n&#39;est pas _saisi_ par le commerçant.
+   - `Authorization` - Approuve l&#39;achat, mais bloque les fonds. Le montant n&#39;est pas retiré tant qu&#39;il n&#39;est pas _capturé_ par le commerçant.
    - `Sale` - Le montant de l&#39;achat est autorisé et immédiatement retiré du compte client.
 
-1. Par **[!UICONTROL Credit Card Settings]**, sélectionnez les cartes de crédit que vous acceptez pour le paiement dans votre magasin.
+1. Pour **[!UICONTROL Credit Card Settings]**, sélectionnez les cartes de crédit que vous acceptez pour paiement dans votre boutique.
 
    Pour sélectionner plusieurs cartes, maintenez la touche Ctrl (PC) ou Commande (Mac) enfoncée et cliquez sur chacune d’elles.
 
@@ -366,14 +366,14 @@ Définissez **[!UICONTROL Enable PayPal PayLater Experience]** sur l’une des o
 
 ### Étape 5 : définition des paramètres avancés
 
-1. Développez ![Sélecteur d’extension](../assets/icon-display-expand.png) la section **[!UICONTROL Advanced Settings]** .
+1. Développez le sélecteur d’extension ![](../assets/icon-display-expand.png) dans la section **[!UICONTROL Advanced Settings]**.
 
    ![Paramètres avancés de PayPal Payments Pro](./assets/paypal-payments-pro-advanced-settings.png){width="600" zoomable="yes"}
 
-1. Définissez **[!UICONTROL Payment Applicable From]** sur l’une des options suivantes :
+1. Définissez **[!UICONTROL Payment Applicable From]** sur l&#39;un des éléments suivants :
 
-   - `All Allowed Countries` - Les clients de tous les [pays](../getting-started/store-details.md#country-options) spécifiés dans la configuration de votre boutique peuvent utiliser ce mode de paiement.
-   - `Specific Countries` - Après avoir choisi cette option, la liste des _[!UICONTROL Payment from Specific Countries]_&#x200B;s’affiche. Maintenez la touche Ctrl (PC) ou Commande (Mac) enfoncée et sélectionnez chaque pays dans la liste où les clients peuvent effectuer des achats dans votre boutique.
+   - `All Allowed Countries` - Les clients de l’ensemble des [pays](../getting-started/store-details.md#country-options) spécifiés dans la configuration de votre boutique peuvent utiliser ce mode de paiement.
+   - `Specific Countries` - Après avoir choisi cette option, la liste _[!UICONTROL Payment from Specific Countries]_&#x200B;s’affiche. Maintenez la touche Ctrl (PC) ou Commande (Mac) enfoncée et sélectionnez chaque pays dans la liste où les clients peuvent effectuer des achats dans votre boutique.
 
 1. Pour écrire des communications avec le système de paiement dans le fichier journal, définissez **[!UICONTROL Debug Mode]** sur `Yes`.
 
@@ -381,21 +381,21 @@ Définissez **[!UICONTROL Enable PayPal PayLater Experience]** sur l’une des o
    >
    >Conformément aux normes PCI Data Security, les informations de carte de crédit ne sont pas enregistrées dans le fichier journal.
 
-1. Pour activer la vérification de l’authenticité de l’hôte, définissez **[!UICONTROL Enable SSL Verification]** sur `Yes`.
+1. Pour activer la vérification de l&#39;authenticité de l&#39;hôte, définissez **[!UICONTROL Enable SSL Verification]** sur `Yes`.
 
-1. Pour obliger les clients à saisir un code CVV, définissez **[!UICONTROL Require CVV Entry]** sur `Yes`.
+1. Pour demander aux clients de saisir un code CVV, définissez **[!UICONTROL Require CVV Entry]** sur `Yes`.
 
-1. Développez ![Sélecteur d’extension](../assets/icon-display-expand.png) la section **[!UICONTROL CVV and AVS Settings]** .
+1. Développez le sélecteur d’extension ![](../assets/icon-display-expand.png) dans la section **[!UICONTROL CVV and AVS Settings]**.
 
 1. Pour déterminer quand une transaction doit être rejetée lorsque le système de vérification des adresses identifie une discordance, spécifiez comment gérer chacun des scénarios suivants :
 
-   - Pour rejeter une transaction en raison d’une non-correspondance de rue, définissez **[!UICONTROL AVS Street Does Not Match]** sur `Yes`.
+   - Pour rejeter une transaction en fonction d&#39;une incohérence de rue, définissez **[!UICONTROL AVS Street Does Not Match]** sur `Yes`.
 
    - Pour rejeter une transaction basée sur un code postal incompatible, définissez **[!UICONTROL AVS Zip Does Not Match]** sur `Yes`.
 
-   - Pour rejeter une transaction en fonction d’un identifiant de pays non correspondant, définissez **[!UICONTROL International AVS Indicator Does Not Match]** sur `Yes`.
+   - Pour rejeter une transaction en fonction d&#39;un identifiant de pays incompatible, définissez **[!UICONTROL International AVS Indicator Does Not Match]** sur `Yes`.
 
-   - Pour rejeter une transaction en fonction d’un code CVV non correspondant, définissez **[!UICONTROL International Card Security Code Does Not Match]** sur `Yes`.
+   - Pour rejeter une transaction basée sur un code CVV incompatible, définissez **[!UICONTROL International Card Security Code Does Not Match]** sur `Yes`.
 
    ![Paramètres requis de PayPal Payments Pro - CVV et AVS](./assets/paypal-payments-pro-cvv-avs-settings.png){width="600" zoomable="yes"}
 
@@ -406,11 +406,11 @@ Définissez **[!UICONTROL Enable PayPal PayLater Experience]** sur l’une des o
 
 #### Paramètres du rapport de règlement
 
-1. Développez ![Sélecteur d’extension](../assets/icon-display-expand.png) la section **[!UICONTROL Settlement Report Settings]** .
+1. Développez le sélecteur d’extension ![](../assets/icon-display-expand.png) dans la section **[!UICONTROL Settlement Report Settings]**.
 
    ![Paramètres du rapport de règlement PayPal](../configuration-reference/sales/assets/payment-methods-paypal-payments-advanced-settlement-report-settings.png){width="600" zoomable="yes"}
 
-1. Par **[!UICONTROL SFTP Credentials]**, procédez comme suit :
+1. Pour **[!UICONTROL SFTP Credentials]**, procédez comme suit :
 
    - Si vous vous êtes inscrit au serveur FTP sécurisé de PayPal, saisissez les informations d&#39;identification SFTP suivantes :
 
@@ -419,19 +419,19 @@ Définissez **[!UICONTROL Enable PayPal PayLater Experience]** sur l’une des o
 
    - Pour exécuter des rapports de test avant la mise en ligne avec Payments Pro sur votre site, définissez **[!UICONTROL Sandbox Mode]** sur `Yes`.
 
-   - Saisissez le **[!UICONTROL Custom Endpoint Hostname or IP Address]**.
+   - Saisissez **[!UICONTROL Custom Endpoint Hostname or IP Address]**.
 
      Par défaut, la valeur est `reports.paypal.com`.
 
-   - Saisissez le **[!UICONTROL Custom Path]** où les rapports sont enregistrés.
+   - Saisissez l’**[!UICONTROL Custom Path]** emplacement d’enregistrement des rapports.
 
      Par défaut, la valeur est `/ppreports/outgoing`.
 
-1. Pour générer des rapports selon un planning, définissez les paramètres **[!UICONTROL Scheduled Fetching]** :
+1. Pour générer des rapports selon un planning, renseignez les paramètres **[!UICONTROL Scheduled Fetching]** :
 
-   - Définissez **[!UICONTROL Enable Automatic Fetching]** sur `Yes`.
+   - Définir **[!UICONTROL Enable Automatic Fetching]** sur `Yes`.
 
-   - Définissez **[!UICONTROL Schedule]** sur l’une des options suivantes :
+   - Définissez **[!UICONTROL Schedule]** sur l&#39;un des éléments suivants :
 
      - `Daily`
      - `Every 3 Days`
@@ -447,13 +447,13 @@ Définissez **[!UICONTROL Enable PayPal PayLater Experience]** sur l’une des o
 
 #### Paramètres de l’expérience front-end
 
-Utilisez le _[!UICONTROL Frontend Experience Settings]_&#x200B;pour choisir les logos PayPal qui apparaîtront sur votre site et personnaliser l&#39;apparence de vos pages marchandes PayPal.
+Utilisez _[!UICONTROL Frontend Experience Settings]_&#x200B;pour choisir les logos PayPal qui apparaîtront sur votre site et personnaliser l&#39;apparence de vos pages marchandes PayPal.
 
-1. Développez ![Sélecteur d’extension](../assets/icon-display-expand.png) la section **[!UICONTROL Frontend Experience Settings]** .
+1. Développez le sélecteur d’extension ![](../assets/icon-display-expand.png) dans la section **[!UICONTROL Frontend Experience Settings]**.
 
-   ![Paramètres d’expérience front-end](../configuration-reference/sales/assets/payment-methods-paypal-payments-advanced-frontend-experience-settings1.png){width="600" zoomable="yes"}
+   ![Paramètres De L’Expérience Frontend](../configuration-reference/sales/assets/payment-methods-paypal-payments-advanced-frontend-experience-settings1.png){width="600" zoomable="yes"}
 
-1. Sélectionnez les **[!UICONTROL PayPal Product Logo]** qui doivent apparaître dans le bloc PayPal de votre boutique.
+1. Select les **[!UICONTROL PayPal Product Logo]** que vous souhaitez voir apparaître dans le bloc PayPal de votre boutique.
 
    Les logos PayPal sont disponibles en quatre styles et deux tailles :
 
@@ -471,7 +471,7 @@ Utilisez le _[!UICONTROL Frontend Experience Settings]_&#x200B;pour choisir les 
      - `primary` - Utilise le style de page que vous avez identifié comme style _principal_ dans le profil de votre compte.
      - `your_custom_value` - Utilise un style de page de paiement personnalisé, spécifié dans le profil de votre compte.
 
-   - Par **[!UICONTROL Header Image URL]**, saisissez l’URL de l’image que vous souhaitez afficher dans le coin supérieur gauche de la page de paiement. La taille de fichier maximale est de 750 pixels de large sur 90 pixels de haut.
+   - Pour **[!UICONTROL Header Image URL]**, saisissez l&#39;URL de l&#39;image que vous souhaitez afficher dans le coin supérieur gauche de la page de paiement. La taille de fichier maximale est de 750 pixels de large sur 90 pixels de haut.
 
      >[!NOTE]
      >
@@ -479,43 +479,43 @@ Utilisez le _[!UICONTROL Frontend Experience Settings]_&#x200B;pour choisir les 
 
    - Pour définir la couleur de vos pages, saisissez le code hexadécimal à six caractères, sans le symbole `#`, pour chacun des éléments suivants :
 
-     - **[!UICONTROL Header Background Color]** - Couleur d’arrière-plan de l’en-tête de la page de passage en caisse.
-     - **[!UICONTROL Header Border Color]** : couleur de la bordure de deux pixels autour de l’en-tête.
+     - **[!UICONTROL Header Background Color]** - Couleur d’arrière-plan de l’en-tête de la page de paiement.
+     - **[!UICONTROL Header Border Color]** - Couleur de la bordure de deux pixels autour de l’en-tête.
      - **[!UICONTROL Page Background Color]** - Couleur d’arrière-plan de la page de passage en caisse et autour de l’en-tête et du formulaire de paiement.
 
 ### Étape 6 : Définissez les paramètres de base de PayPal Express Checkout
 
-1. Développez ![Sélecteur d’extension](../assets/icon-display-expand.png) la section **[!UICONTROL Basic Settings - PayPal Express Checkout]** .
+1. Développez le sélecteur d’extension ![](../assets/icon-display-expand.png) dans la section **[!UICONTROL Basic Settings - PayPal Express Checkout]**.
 
-   ![Paramètres de base de la commande express](../configuration-reference/sales/assets/payment-methods-paypal-payments-pro-express-checkout-basic-settings.png){width="600" zoomable="yes"}
+   ![Paramètres De Base Du Paiement Express](../configuration-reference/sales/assets/payment-methods-paypal-payments-pro-express-checkout-basic-settings.png){width="600" zoomable="yes"}
 
-1. Par **[!UICONTROL Title]**, saisissez un titre qui identifie ce mode de paiement lors du passage en caisse.
+1. Pour **[!UICONTROL Title]**, saisissez un titre qui identifie ce mode de paiement lors du passage en caisse.
 
-   Il est recommandé de définir le titre sur _PayPal_ pour chaque vue de magasin.
+   Il est recommandé de définir le titre sur _PayPal_ pour chaque affichage du magasin.
 
-1. Si vous proposez plusieurs modes de paiement, saisissez un nombre pour **[!UICONTROL Sort Order]** afin de déterminer l&#39;ordre dans lequel le paiement PayPal Express apparaît lorsqu&#39;il est répertorié avec les autres modes de paiement.
+1. Si vous proposez plusieurs modes de paiement, saisissez un nombre pour **[!UICONTROL Sort Order]** afin de déterminer l&#39;ordre dans lequel PayPal Express Checkout apparaît lorsqu&#39;il est répertorié avec les autres modes de paiement.
 
-   Ce nombre est relatif aux autres modes de paiement. (`0` = premier, `1` = deuxième, `2` = troisième, etc.)
+   Ce nombre est relatif aux autres modes de paiement. (`0` = premier, `1` = seconde, `2` = troisième, etc.)
 
-1. Définissez **[!UICONTROL Payment Action]** sur l’une des options suivantes :
+1. Définissez **[!UICONTROL Payment Action]** sur l&#39;un des éléments suivants :
 
-   - `Authorization` - Valide l&#39;achat et met un blocage sur les fonds. Le montant n&#39;est pas retiré tant qu&#39;il n&#39;est pas _saisi_ par le commerçant.
+   - `Authorization` - Approuve l&#39;achat et met un blocage sur les fonds. Le montant n&#39;est pas retiré tant qu&#39;il n&#39;est pas _capturé_ par le commerçant.
    - `Sale` - Le montant de l&#39;achat est autorisé et immédiatement retiré du compte du client.
 
 1. Pour afficher le bouton _[!UICONTROL Check out with PayPal]_&#x200B;sur la page produit, définissez **[!UICONTROL Display on Product Details Page]**&#x200B;sur `Yes`.
 
 ### Étape 7 : Définissez les paramètres avancés de PayPal Express Checkout
 
-1. Développez ![Sélecteur d’extension](../assets/icon-display-expand.png) la section **[!UICONTROL Advanced Settings]** .
+1. Développez le sélecteur d’extension ![](../assets/icon-display-expand.png) dans la section **[!UICONTROL Advanced Settings]**.
 
-   ![Paramètre avancé de passage en caisse express](../configuration-reference/sales/assets/payment-methods-paypal-payments-pro-express-checkout-advanced-settings.png){width="600" zoomable="yes"}
+   ![Paramètre Avancé De Paiement Express](../configuration-reference/sales/assets/payment-methods-paypal-payments-pro-express-checkout-advanced-settings.png){width="600" zoomable="yes"}
 
-1. Définissez **[!UICONTROL Display on Shopping Cart]** sur `Yes`.
+1. Définir **[!UICONTROL Display on Shopping Cart]** sur `Yes`.
 
-1. Définissez **[!UICONTROL Payment Applicable From]** sur l’une des options suivantes :
+1. Définissez **[!UICONTROL Payment Applicable From]** sur l&#39;un des éléments suivants :
 
-   - `All Allowed Countries` - Les clients de tous les [pays](../getting-started/store-details.md#country-options) spécifiés dans la configuration de votre boutique peuvent utiliser ce mode de paiement.
-   - `Specific Countries` - Après avoir choisi cette option, la liste des _[!UICONTROL Payment from Specific Countries]_&#x200B;s’affiche. Pour sélectionner plusieurs pays, maintenez la touche Ctrl (PC) ou Commande (Mac) enfoncée et cliquez sur chaque élément.
+   - `All Allowed Countries` - Les clients de l’ensemble des [pays](../getting-started/store-details.md#country-options) spécifiés dans la configuration de votre boutique peuvent utiliser ce mode de paiement.
+   - `Specific Countries` - Après avoir choisi cette option, la liste _[!UICONTROL Payment from Specific Countries]_&#x200B;s’affiche. Pour sélectionner plusieurs pays, maintenez la touche Ctrl (PC) ou Commande (Mac) enfoncée et cliquez sur chaque élément.
 
 1. Pour écrire des communications avec le système de paiement dans le fichier journal, définissez **[!UICONTROL Debug Mode]** sur `Yes`.
 
@@ -523,10 +523,10 @@ Utilisez le _[!UICONTROL Frontend Experience Settings]_&#x200B;pour choisir les 
    >
    >Conformément aux normes PCI Data Security, les informations de carte de crédit ne sont pas enregistrées dans le fichier journal.
 
-1. Pour activer la vérification de l’authenticité de l’hôte, définissez **[!UICONTROL Enable SSL Verification]** sur `Yes`.
+1. Pour activer la vérification de l&#39;authenticité de l&#39;hôte, définissez **[!UICONTROL Enable SSL Verification]** sur `Yes`.
 
 1. Pour afficher un résumé complet de la commande client par ligne à partir du site PayPal, définissez **[!UICONTROL Transfer Cart Line Items]** sur `Yes`.
 
-1. Pour permettre au client de terminer la transaction à partir du site PayPal sans retourner dans votre magasin pour la révision de commande, définissez **[!UICONTROL Skip Order Review Step]** sur `Yes`.
+1. Pour permettre au client de terminer la transaction à partir du site PayPal sans retourner à votre magasin pour la révision de commande, définissez **[!UICONTROL Skip Order Review Step]** sur `Yes`.
 
-1. Cliquez ensuite sur **[!UICONTROL Save Config]**.
+1. Une fois terminé, cliquez sur **[!UICONTROL Save Config]**.
