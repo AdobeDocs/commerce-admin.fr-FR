@@ -45,19 +45,19 @@ ht-degree: 0%
 
 Adobe Commerce B2B vous permet de gérer des catalogues _partagés_ avec des prix personnalisés pour différentes sociétés. Outre le catalogue de produits standard _principal_, il permet aux clients d’accéder à deux types de catalogues partagés avec des structures de tarification différentes.
 
-Si la fonction de catalogue partagé [](enable-basic-features.md) est activée dans la configuration, le catalogue principal d’origine reste visible par l’administrateur, mais seul le catalogue public partagé par défaut (général) est visible depuis le storefront. En outre, vous pouvez créer des catalogues personnalisés visibles uniquement pour les membres de comptes [société](account-companies.md) spécifiques.
+Si la fonction de catalogue partagé [&#128279;](enable-basic-features.md) est activée dans la configuration, le catalogue principal d’origine reste visible par l’administrateur, mais seul le catalogue public partagé par défaut (général) est visible depuis le storefront. En outre, vous pouvez créer des catalogues personnalisés visibles uniquement pour les membres de comptes [société](account-companies.md) spécifiques.
 
 Pour le catalogue public partagé `Default (General)`, vous devez affecter des produits pour afficher le catalogue sur le storefront. Par défaut, il est vide et ne contient aucun produit.
 
 >[!NOTE]
 >
->**[Version B2B 1.3.0](release-notes.md#b2b-v130) et versions ultérieures** — Lorsque vous créez un catalogue partagé, chaque autorisation de [catégorie](../catalog/category-permissions.md) pour le catalogue est définie sur _[!UICONTROL Allow for the Display Product Prices]_et_[!UICONTROL Add to Cart]_ pour les groupes de clients auxquels cet accès est affecté dans les paramètres d’autorisation du catalogue. Auparavant, ces paramètres étaient automatiquement définis sur `Deny` même lorsque les autorisations de catalogue étaient définies sur `Allow`.
+>**[Version B2B 1.3.0](release-notes.md#b2b-v130) et versions ultérieures** — Lorsque vous créez un catalogue partagé, chaque autorisation de [catégorie](../catalog/category-permissions.md) pour le catalogue est définie sur _[!UICONTROL Allow for the Display Product Prices]_&#x200B;et&#x200B;_[!UICONTROL Add to Cart]_ pour les groupes de clients auxquels cet accès est affecté dans les paramètres d’autorisation du catalogue. Auparavant, ces paramètres étaient automatiquement définis sur `Deny` même lorsque les autorisations de catalogue étaient définies sur `Allow`.
 
 >[!IMPORTANT]
 >
 >Tous les paramètres d’autorisation de groupe [existants](../configuration-reference/catalog/catalog.md#category-permissions) sont ignorés par les catégories **_all_** du catalogue lorsque la fonctionnalité **_[!UICONTROL Shared Catalog]_** est activée. [!UICONTROL Shared Catalog] contrôle entièrement toutes les autorisations de catégorie du catalogue lorsqu&#39;il est activé.
 
-La page _[!UICONTROL Shared Catalogs]_permet d’accéder aux outils utilisés pour gérer vos catalogues partagés. La page est similaire à l’[espace de travail d’administration](../getting-started/admin-workspace.md) standard, avec des filtres et des commandes d’action. La grille répertorie tous les catalogues partagés, y compris le catalogue public partagé par défaut et tous les catalogues personnalisés que vous avez configurés.
+La page _[!UICONTROL Shared Catalogs]_&#x200B;permet d’accéder aux outils utilisés pour gérer vos catalogues partagés. La page est similaire à l’[espace de travail d’administration](../getting-started/admin-workspace.md) standard, avec des filtres et des commandes d’action. La grille répertorie tous les catalogues partagés, y compris le catalogue public partagé par défaut et tous les catalogues personnalisés que vous avez configurés.
 
 ![Catalogues Partagés](./assets/shared-catalogs-grid.png){width="700" zoomable="yes"}
 
@@ -67,7 +67,7 @@ Dans la barre latérale _Admin_, accédez à **[!UICONTROL Catalog]** > **[!UICO
 
 ## Contrôles des actions
 
-Les commandes [actions](../getting-started/admin-actions-control.md) dans le coin supérieur gauche peuvent être utilisées avec la commande Actions en masse pour supprimer les catalogues partagés sélectionnés qui ne sont plus nécessaires. Dans la grille, la colonne _[!UICONTROL Actions]_contient la sélection complète d’outils pour gérer vos catalogues partagés.
+Les commandes [actions](../getting-started/admin-actions-control.md) dans le coin supérieur gauche peuvent être utilisées avec la commande Actions en masse pour supprimer les catalogues partagés sélectionnés qui ne sont plus nécessaires. Dans la grille, la colonne _[!UICONTROL Actions]_&#x200B;contient la sélection complète d’outils pour gérer vos catalogues partagés.
 
 ![Actions De Catalogue Partagées](./assets/shared-catalog-grid-action-column-controls.png){width="350"}
 
