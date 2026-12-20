@@ -34,9 +34,9 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: acc7571574eb9c7e96911266897350a77913488e
+source-git-commit: 99c63c81b0c8211bb765e4da970f71fc31df7713
 workflow-type: tm+mt
-source-wordcount: '1203'
+source-wordcount: '1263'
 ht-degree: 0%
 ---
 # Analyse de sécurité
@@ -50,9 +50,9 @@ Surveillez vos sites Adobe Commerce et Magento Open Source pour détecter les ri
 - Accédez aux rapports de sécurité historiques qui suivent et surveillent la progression de vos sites.
 - Accédez au rapport d’analyse qui indique les vérifications réussies et ayant échoué, avec les actions recommandées.
 
-L’outil de scan de sécurité est disponible gratuitement depuis le tableau de bord de votre compte [Commerce/Magento](../getting-started/commerce-account-create.md). Pour obtenir des informations techniques, consultez [Configuration de l’outil d’analyse de sécurité](https://experienceleague.adobe.com/fr/docs/commerce-on-cloud/user-guide/launch/overview#set-up-the-security-scan-tool) dans le _Guide de Commerce sur les infrastructures cloud_.
+L’outil d’analyse de sécurité est disponible gratuitement depuis le tableau de bord de votre compte [Commerce/Magento](../getting-started/commerce-account-create.md). Pour obtenir des informations techniques, consultez [Configuration de l’outil d’analyse de sécurité](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/launch/overview#set-up-the-security-scan-tool) dans le _Guide de Commerce sur les infrastructures cloud_.
 
-![Outil d’analyse de sécurité](./assets/magento-security-scan.png){width="600" zoomable="yes"}
+![Outil D&#39;Analyse De Sécurité](./assets/magento-security-scan.png){width="600" zoomable="yes"}
 
 ## Workflow
 
@@ -63,7 +63,7 @@ Pour installer et configurer l’outil d’analyse de sécurité pour votre site
 
 ### Étape 1 : Configurer votre site pour l&#39;analyse de sécurité
 
-1. Sur la page d’accueil de Commerce, connectez-vous à votre compte [Commerce/Magento](../getting-started/commerce-account-create.md).
+1. Connectez-vous à votre [compte Commerce/Magento](../getting-started/commerce-account-create.md) à partir de la page d’accueil de Commerce.
 
 2. Examinez et acceptez les conditions d’utilisation de l’outil Analyse de sécurité.
 
@@ -76,7 +76,7 @@ Pour installer et configurer l’outil d’analyse de sécurité pour votre site
 
    Si vous disposez de plusieurs sites avec des domaines différents, configurez une analyse distincte pour chaque domaine.
 
-   ![Sites surveillés](./assets/monitored-website.png){width="600" zoomable="yes"}
+   ![Sites Surveillés](./assets/monitored-website.png){width="600" zoomable="yes"}
 
 4. Vérifiez votre propriété du domaine du site en générant et en ajoutant un code de confirmation à l&#39;outil Analyse de sécurité.
 
@@ -86,7 +86,7 @@ Pour installer et configurer l’outil d’analyse de sécurité pour votre site
 
 >[!TAB Commerce storefront]
 
-1. Saisissez les **[!UICONTROL Site URL]** et les **[!UICONTROL Site Name]**.
+1. Saisissez **[!UICONTROL Site URL]** et **[!UICONTROL Site Name]**.
 1. Cliquez sur **[!UICONTROL Generate Confirmation Code]**.
 1. Cliquez sur **Copier** pour copier votre code de confirmation dans le presse-papiers.
 
@@ -96,22 +96,22 @@ Pour installer et configurer l’outil d’analyse de sécurité pour votre site
 
    1. Dans la barre latérale _Admin_, accédez à **[!UICONTROL Content]** > _[!UICONTROL Design]_>**[!UICONTROL Configuration]**.
    1. Recherchez votre site dans la liste, puis cliquez sur **[!UICONTROL Edit]**.
-   1. Développez ![Sélecteur d’extension](../assets/icon-display-expand.png) la section **[!UICONTROL HTML Head]** .
+   1. Développez le sélecteur d’extension ![](../assets/icon-display-expand.png) dans la section **[!UICONTROL HTML Head]**.
    1. Faites défiler jusqu’à **[!UICONTROL Scripts and Style Sheets]** et cliquez dans la zone de texte à la fin de tout code existant. Collez le code de confirmation dans la zone de texte.
 
-      ![&#x200B; Scripts et feuilles de style &#x200B;](./assets/scan-paste-code.png){width="600" zoomable="yes"}
+      ![Scripts et feuilles de style](./assets/scan-paste-code.png){width="600" zoomable="yes"}
 
-   1. Cliquez ensuite sur **[!UICONTROL Save Configuration]**.
+   1. Une fois terminé, cliquez sur **[!UICONTROL Save Configuration]**.
 
-1. Revenez à la page _[!UICONTROL Security Scan]_&#x200B;de votre compte Commerce, puis cliquez sur **[!UICONTROL Verify Confirmation Code]**&#x200B;pour établir la propriété du domaine.
+1. Revenez à la page _[!UICONTROL Security Scan]_de votre compte Commerce, puis cliquez sur **[!UICONTROL Verify Confirmation Code]**pour établir la propriété du domaine.
 
 >[!TAB PWA storefront]
 
-1. Saisissez les **[!UICONTROL Site URL]** et les **[!UICONTROL Site Name]**.
+1. Saisissez **[!UICONTROL Site URL]** et **[!UICONTROL Site Name]**.
 
-1. Par **[!UICONTROL Confirmation Code]**, choisissez l’option `META Tag` , puis cliquez sur **[!UICONTROL Generate Code]**.
+1. Pour **[!UICONTROL Confirmation Code]**, choisissez l’option `META Tag`, puis cliquez sur **[!UICONTROL Generate Code]**.
 
-1. Cliquez sur **[!UICONTROL Copy]** pour copier le code de confirmation généré META Tag dans le presse-papiers.
+1. Cliquez sur **[!UICONTROL Copy]** pour copier la balise META du code de confirmation généré dans le presse-papiers.
 
    ![Générer le code de confirmation](./assets/scan-site2.png){width="400" zoomable="yes"}
 
@@ -120,7 +120,7 @@ Pour installer et configurer l’outil d’analyse de sécurité pour votre site
    1. Dans le répertoire du projet PWA Studio, accédez à `packages > venia-concept > template.html`.
    1. Ajoutez le code de confirmation copié (la balise META générée) à l’en-tête HTML et enregistrez les modifications.
 
-      ![Copier le code de confirmation](./assets/code-pwa.png){width="600" zoomable="yes"}
+      ![Copier Le Code De Confirmation](./assets/code-pwa.png){width="600" zoomable="yes"}
 
    1. Revenez à l’interface de ligne de commande PWA Studio et utilisez yarn pour installer les dépendances de projet et exécuter la commande de création de projet.
 
@@ -129,7 +129,7 @@ Pour installer et configurer l’outil d’analyse de sécurité pour votre site
       yarn build
       ```
 
-   1. *Dans votre projet cloud* créez un dossier `pwa` et copiez le contenu dans le dossier `dist` de votre projet de storefront.
+   1. *Dans votre projet cloud*, créez un dossier `pwa` et copiez le contenu dans le dossier `dist` de votre projet storefront.
 
       ```sh
       mkdir pwa && cp -r <path to your storefront project>/dist/* pwa
@@ -145,13 +145,13 @@ Pour installer et configurer l’outil d’analyse de sécurité pour votre site
 
       Une fois le processus de création terminé, les modifications seront déployées sur votre storefront PWA.
 
-1. Revenez à la page _[!UICONTROL Security Scan]_&#x200B;de votre compte Commerce, puis cliquez sur **[!UICONTROL Verify Confirmation Code]**&#x200B;pour établir la propriété du domaine.
+1. Revenez à la page _[!UICONTROL Security Scan]_de votre compte Commerce, puis cliquez sur **[!UICONTROL Verify Confirmation Code]**pour établir la propriété du domaine.
 
 >[!TAB AEM Storefront]
 
-1. Saisissez les **[!UICONTROL Site URL]** et les **[!UICONTROL Site Name]**.
+1. Saisissez **[!UICONTROL Site URL]** et **[!UICONTROL Site Name]**.
 
-1. Par **[!UICONTROL Confirmation Code]**, choisissez l’option `HTML Content` ou `META Tag` , puis cliquez sur **[!UICONTROL Generate Code]**.
+1. Pour **[!UICONTROL Confirmation Code]**, choisissez l’option `HTML Content` ou `META Tag`, puis cliquez sur **[!UICONTROL Generate Code]**.
 
 1. Cliquez sur **[!UICONTROL Copy]** pour copier le code de confirmation généré dans le presse-papiers.
 
@@ -159,14 +159,14 @@ Pour installer et configurer l’outil d’analyse de sécurité pour votre site
 
 1. Accédez au répertoire du projet storefront d’AEM et procédez comme suit :
 
-   1. Dans le répertoire du projet de storefront d’AEM, accédez à `head.html`.
-   1. Ajoutez le code de confirmation copié (le contenu HTML généré ou la balise META) dans `head.html` fichier et enregistrez les modifications.
+   1. Dans le répertoire du projet storefront AEM, accédez à `head.html`.
+   1. Ajoutez le code de confirmation copié (le contenu HTML généré ou la balise META) au fichier `head.html` et enregistrez les modifications.
 
    >[!NOTE]
    >
    >La vérification de la propriété du site ne fonctionne que si la confirmation est ajoutée directement au fichier `head.html` dans le répertoire du projet du storefront d’AEM. Il ne peut pas être ajouté à l’aide d’outils de modification de pages web tels que la création de documents ou l’éditeur universel.
 
-   ![Copier le code de confirmation](./assets/code-aem.png){width="600" zoomable="yes"}
+   ![Copier Le Code De Confirmation](./assets/code-aem.png){width="600" zoomable="yes"}
 
 1. Utilisez l’outil de ligne de commande Git pour évaluer, valider et transmettre ces modifications au référentiel de votre projet.
 
@@ -178,35 +178,39 @@ Pour installer et configurer l’outil d’analyse de sécurité pour votre site
 
    Une fois le processus de création terminé, les modifications seront déployées sur votre vitrine AEM.
 
-1. Revenez à la page _[!UICONTROL Security Scan]_&#x200B;de votre compte Commerce, puis cliquez sur **[!UICONTROL Verify Confirmation Code]**&#x200B;pour établir la propriété du domaine.
+1. Revenez à la page _[!UICONTROL Security Scan]_de votre compte Commerce, puis cliquez sur **[!UICONTROL Verify Confirmation Code]**pour établir la propriété du domaine.
 
 >[!ENDTABS]
 
 ### Étape 2 : Configurer les analyses de sécurité automatiques
 
-1. Une fois la propriété du site vérifiée, configurez les options de **[!UICONTROL Set Automatic Security Scan]** pour l’un des types suivants :
+1. Une fois la propriété du site vérifiée, configurez les options **[!UICONTROL Set Automatic Security Scan]** pour l’un des types suivants :
 
-   **Scan Weekly (recommandé)** :
+   **Analyser une fois par semaine (recommandé)** :
 
-   Choisissez les **[!UICONTROL Week Day]**, **[!UICONTROL Time]** et **[!UICONTROL Time Zone]** que l&#39;analyse doit avoir lieu chaque semaine.
+   Sélectionnez les **[!UICONTROL Week Day]**, **[!UICONTROL Time]** et **[!UICONTROL Time Zone]** que l’analyse doit effectuer chaque semaine.
 
    Par défaut, l’analyse est planifiée pour commencer chaque semaine à minuit, le samedi UTC, et se poursuivre jusqu’au début du dimanche.
 
-   ![Scan Weekly](./assets/scan-weekly.png){width="500" zoomable="yes"}
+   ![Analyse Hebdomadaire](./assets/scan-weekly.png){width="500" zoomable="yes"}
 
-   **Scan Daily** :
+   **Analyser quotidiennement** :
 
-   Choisissez le **[!UICONTROL Time]** et **[!UICONTROL Time Zone]** que l&#39;analyse doit avoir lieu tous les jours.
+   Sélectionnez les **[!UICONTROL Time]** et **[!UICONTROL Time Zone]** que l’analyse doit effectuer chaque jour.
 
    Par défaut, l’analyse est planifiée pour commencer chaque jour à minuit (UTC).
 
-   ![Scan Daily](./assets/scan-daily.png){width="500" zoomable="yes"}
+   ![Analyser quotidiennement](./assets/scan-daily.png){width="500" zoomable="yes"}
 
-1. Saisissez l&#39;**[!UICONTROL Email Address]** où vous souhaitez recevoir des notifications d&#39;analyses terminées et de mises à jour de sécurité.
+1. Saisissez **[!UICONTROL Email Address]** où vous souhaitez recevoir des notifications sur les analyses terminées et les mises à jour de sécurité.
 
-   ![Adresse électronique](./assets/scan-notification-email.png){width="400" zoomable="yes"}
+>
+>
+>Seul le compte qui a configuré l&#39;analyse d&#39;un site peut afficher ses rapports dans le tableau de bord [Analyse de sécurité](https://account.magento.com/scanner/websites/grid/). D’autres utilisateurs peuvent configurer leurs propres analyses pour afficher des rapports en ligne. Pour partager des rapports d’analyse par e-mail, spécifiez les destinataires dans le champ **[!UICONTROL Receive report notifications and security updates at]** lors de la configuration de l’analyse automatique.
 
-1. Cliquez ensuite sur **[!UICONTROL Submit]**.
+    ![Adresse e-mail](./assets/scan-notification-email.png){width=« 400 » zoomable=« yes »}
+
+1. Une fois terminé, cliquez sur **[!UICONTROL Submit]**.
 
    Une fois la propriété du domaine vérifiée, le site apparaît dans la liste Sites web surveillés de votre compte Commerce.
 
@@ -237,17 +241,17 @@ Les scénarios courants dans lesquels vous pouvez marquer un échec d’analyse 
 
 Pour gérer les échecs d’analyse que vous avez identifiés comme des faux positifs, procédez comme suit :
 
-1. Dans la page _[!UICONTROL Monitored Websites]_, cliquez sur **[!UICONTROL View Report]**&#x200B;pour le site à gérer.
+1. Sur la page _[!UICONTROL Monitored Websites]_, cliquez sur **[!UICONTROL View Report]**pour le site que vous souhaitez gérer.
 
 1. Dans la vue Rapport, recherchez l&#39;analyse qui a échoué et que vous voulez marquer comme faux positif.
 
-1. Cliquez sur **[!UICONTROL Ignore]** pour identifier l’échec d’analyse spécifique.
+1. Cliquez sur **[!UICONTROL Ignore]** pour l’échec d’analyse spécifique.
 
-   ![Ignorer les échecs d’analyse](assets/security-scan-ignore-failure.png){width="600" zoomable="yes"}
+   ![Ignorer les échecs d&#39;analyse](assets/security-scan-ignore-failure.png){width="600" zoomable="yes"}
 
 1. Cliquez sur **[!UICONTROL Apply Changes]** pour enregistrer votre sélection.
 
-L’échec d’analyse ignoré passe à la section _[!UICONTROL Ignored Results]_&#x200B;et est exclu de votre score de risque.
+L’échec d’analyse ignoré passe à la section _[!UICONTROL Ignored Results]_et est exclu de votre score de risque.
 
 ### Arrêter d&#39;ignorer les échecs d&#39;analyse
 
@@ -257,14 +261,14 @@ Si vous devez restaurer un échec d&#39;analyse précédemment ignoré dans votr
 
 1. Cliquez sur **[!UICONTROL Stop Ignoring]** pour l’échec d’analyse que vous souhaitez restaurer.
 
-   ![Ne pas ignorer les échecs d’analyse](assets/security-scan-stop-ignoring-failure.png){width="600" zoomable="yes"}
+   ![Ignorer les échecs d&#39;analyse](assets/security-scan-stop-ignoring-failure.png){width="600" zoomable="yes"}
 
 1. Cliquez sur **[!UICONTROL Apply Changes]** pour enregistrer votre sélection.
 
-L’échec de l’analyse revient à la section _[!UICONTROL Failed Scans]_&#x200B;et est inclus dans votre score de risque.
+L’échec de l’analyse revient à la section _[!UICONTROL Failed Scans]_et est inclus dans votre score de risque.
 
 ### Afficher les échecs d&#39;analyse ignorés
 
 Les résultats ignorés apparaissent dans une section distincte du rapport et la note de risque est automatiquement mise à jour pour refléter uniquement les échecs d&#39;analyse actifs. Vous pouvez gérer plusieurs échecs d’analyse à la fois en sélectionnant plusieurs éléments avant d’appliquer des modifications.
 
-![Afficher les échecs d’analyse ignorés](assets/security-scan-view-ignored-failures.png){width="600" zoomable="yes"}
+![Afficher les échecs d&#39;analyse ignorés](assets/security-scan-view-ignored-failures.png){width="600" zoomable="yes"}
