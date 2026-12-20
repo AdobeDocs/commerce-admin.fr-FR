@@ -31,9 +31,9 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: acc7571574eb9c7e96911266897350a77913488e
+source-git-commit: 25248751a94355dc814e4e554641f8157fcaa6b4
 workflow-type: tm+mt
-source-wordcount: '658'
+source-wordcount: '656'
 ht-degree: 0%
 ---
 # Règles d&#39;approbation des commandes fournisseur
@@ -49,7 +49,7 @@ Selon le rôle et les autorisations de l’entreprise, les utilisateurs et utili
 
 >[!IMPORTANT]
 >
->La configuration des règles d&#39;approbation nécessite une [structure de société](account-company-structure.md) définie pour spécifier l&#39;approbation par le responsable du client acheteur.
+>La configuration des règles d&#39;approbation nécessite une [structure d&#39;entreprise](account-company-structure.md) définie pour spécifier l&#39;approbation par le responsable du client acheteur.
 
 ## Modes de paiement
 
@@ -61,9 +61,9 @@ Les flux d&#39;approbation des commandes fournisseur prennent en charge les mode
 
 ## Paramétrage des règles d&#39;approbation
 
-Avec les [autorisations requises pour leur rôle](account-company-roles-permissions.md), les clients B2B peuvent configurer des règles d’approbation pour appliquer les politiques d’entreprise en cliquant sur **[!UICONTROL Approval Rules]** dans le panneau de gauche pour leur compte client.
+Avec les autorisations [requises pour leur rôle](account-company-roles-permissions.md), les clients B2B peuvent configurer des règles d’approbation pour appliquer les politiques d’entreprise en cliquant sur **[!UICONTROL Approval Rules]** dans le panneau de gauche pour leur compte client.
 
-![Règles d&#39;approbation d&#39;entreprise](./assets/approval-rules.png){width="700" zoomable="yes"}
+![Règles D&#39;Approbation D&#39;Entreprise](./assets/approval-rules.png){width="700" zoomable="yes"}
 
 Pour créer une règle de validation, un client effectue les étapes suivantes :
 
@@ -73,26 +73,26 @@ Pour créer une règle de validation, un client effectue les étapes suivantes :
 
    La règle est activée par défaut, mais un client peut la créer à l’aide d’un paramètre désactivé, puis l’activer ultérieurement lorsqu’il est prêt à l’appliquer.
 
-1. Par **[!UICONTROL Rule name]**, saisit un nom court mais descriptif pour la règle, tel que `Orders less than $100`.
+1. Pour **[!UICONTROL Rule name]**, saisit un nom court mais descriptif pour la règle, tel que `Orders less than $100`.
 
    Les noms des règles doivent être uniques.
 
-1. Par **[!UICONTROL Description]**, entre une explication plus longue de la règle.
+1. Pour **[!UICONTROL Description]**, entre une explication plus longue de la règle.
 
-1. Par **[!UICONTROL Applies to]**, sélectionne un ou plusieurs rôles de société utilisés pour appliquer la règle.
+1. Pour **[!UICONTROL Applies to]**, choisit un ou plusieurs rôles de société utilisés pour appliquer la règle.
 
-1. Choisit la **[!UICONTROL Rule Type]** et définit la règle.
+1. Choisit **[!UICONTROL Rule Type]** et définit la règle.
 
    Les sections suivantes fournissent une explication détaillée et un exemple pour chaque type de règle.
 
-   ![Création d&#39;une nouvelle règle de validation](./assets/approval-rules-create.png){width="700" zoomable="yes"}
+   ![Création d&#39;une règle d&#39;approbation](./assets/approval-rules-create.png){width="700" zoomable="yes"}
 
-1. Par **[!UICONTROL Requires approval from]**, sélectionne un ou plusieurs approbateurs requis en fonction du type d&#39;approbation.
+1. Pour **[!UICONTROL Requires approval from]**, choisit un ou plusieurs approbateurs requis en fonction du type d&#39;approbation.
 
    >[!NOTE]
    >
    >* Lors de l’affectation d’un rôle en tant qu’approbateur, assurez-vous qu’au moins un utilisateur possède ce rôle.
-   >* Si plusieurs utilisateurs ont le même rôle d&#39;approbateur, le créateur de la commande fournisseur ne peut pas l&#39;approuver. Dans ce cas, une approbation manuelle est requise de la part de tout autre utilisateur disposant de ce rôle d’approbateur. Cependant, si `Auto-approve POs created within this role` option est définie dans les [Autorisations de rôle](account-company-roles-permissions.md), la commande fournisseur est automatiquement approuvée.
+   >* Si plusieurs utilisateurs ont le même rôle d&#39;approbateur, le créateur de la commande fournisseur ne peut pas l&#39;approuver. Dans ce cas, une approbation manuelle est requise de la part de tout autre utilisateur disposant de ce rôle d’approbateur. Cependant, si l&#39;option `Auto-approve POs created within this role` est définie dans les [autorisations de rôle](account-company-roles-permissions.md), le bon de commande est automatiquement approuvé.
    >* Si un seul utilisateur possède le rôle d&#39;approbateur et que cet utilisateur est le créateur, la commande fournisseur est toujours approuvée automatiquement. Le paramètre d&#39;autorisation `Auto-approve POs created within this role` est ignoré.
 
 1. Cliquez sur **[!UICONTROL Save]**.
@@ -101,7 +101,7 @@ Pour créer une règle de validation, un client effectue les étapes suivantes :
 
 Ce type de règle est utilisé pour demander l&#39;approbation d&#39;une commande fournisseur en fonction du total de la commande, taxes comprises.
 
-1. Choisit une option de **[!UICONTROL Order Total amount]** :
+1. Choisit une option **[!UICONTROL Order Total amount]** :
 
    * `is more than`
    * `is less than`
@@ -110,7 +110,7 @@ Ce type de règle est utilisé pour demander l&#39;approbation d&#39;une command
 
 1. Sélectionne le type de devise et saisit le montant.
 
-![Règle d&#39;approbation du total de la commande](./assets/approval-rules-order-total.png){width="600" zoomable="yes"}
+![Règle D&#39;Approbation Du Total De La Commande](./assets/approval-rules-order-total.png){width="600" zoomable="yes"}
 
 ### [!UICONTROL Shipping Cost]
 
@@ -125,7 +125,7 @@ Ce type de règle est utilisé pour exiger l&#39;approbation d&#39;une commande 
 
 1. Définit le montant d’expédition souhaité.
 
-![Règle d&#39;approbation des frais d&#39;expédition](./assets/approval-rules-shipping-cost.png){width="600" zoomable="yes"}
+![Règle D&#39;Approbation Des Frais D&#39;Expédition](./assets/approval-rules-shipping-cost.png){width="600" zoomable="yes"}
 
 ### [!UICONTROL Number of SKUs]
 
@@ -145,7 +145,7 @@ Cet exemple spécifie cinq éléments, mais deux SKU distincts.
 
 1. Définit la quantité de SKU.
 
-![Règle d’approbation du nombre de SKU](./assets/approval-rules-number-skus.png){width="600" zoomable="yes"}
+![Règle d&#39;approbation du nombre de SKU](./assets/approval-rules-number-skus.png){width="600" zoomable="yes"}
 
 ## Modifier les règles d&#39;approbation
 
@@ -157,7 +157,7 @@ Pour modifier une règle d’approbation existante, un client peut effectuer les
 
 1. Effectue un clic sur **[!UICONTROL Edit]**.
 
-1. Apporte toutes les modifications nécessaires et clique **[!UICONTROL Save]**.
+1. Apporte toutes les modifications nécessaires et clique sur **[!UICONTROL Save]**.
 
 ## Supprimer les règles d&#39;approbation
 
@@ -175,4 +175,4 @@ Pour supprimer une règle d’approbation existante, un client peut effectuer le
 
 Regardez cette vidéo pour en savoir plus sur les approbations de bon de commande :
 
->[!VIDEO](https://video.tv.adobe.com/v/3410765?captions=fre_fr&quality=12&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/344450?quality=12&learn=on)

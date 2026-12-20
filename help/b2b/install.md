@@ -1,10 +1,10 @@
 ---
-title: Installation de l’extension [!DNL Adobe Commerce B2B]
+title: Installer l’extension [!DNL Adobe Commerce B2B]
 description: Découvrez comment installer le métapaquet [!DNL Adobe Commerce B2B].
 feature: B2B, Install
 role: Admin, Developer
 exl-id: a6947212-1708-40ae-9e81-874467eba5e1
-badgePaas: label="PaaS uniquement" type="Informative" url="https://experienceleague.adobe.com/fr/docs/commerce/user-guides/product-solutions" tooltip="S’applique uniquement aux projets Adobe Commerce on Cloud (infrastructure PaaS gérée par Adobe) et aux projets On-premise."
+badgePaas: label="PaaS uniquement" type="Informative" url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="S’applique uniquement aux projets Adobe Commerce on Cloud (infrastructure PaaS gérée par Adobe) et aux projets On-premise."
 TQID: 'https://experienceleague.adobe.com/3Pm-OhN99lY-zrCWWbGn8O-et4mDpWk-nJJ2axnFzEo'
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
@@ -36,19 +36,19 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: acc7571574eb9c7e96911266897350a77913488e
+source-git-commit: 25248751a94355dc814e4e554641f8157fcaa6b4
 workflow-type: tm+mt
 source-wordcount: '1322'
 ht-degree: 0%
 ---
-# Installation de l’extension [!DNL Adobe Commerce B2B]
+# Installer l’extension [!DNL Adobe Commerce B2B]
 
-L’extension Adobe Commerce B2B, `magento/extension-b2b`, est disponible pour toutes les versions prises en charge d’Adobe Commerce. Il est installé après l’installation d’Adobe Commerce.
+L’extension Adobe Commerce B2B, `magento/extension-b2b` est disponible pour toutes les versions prises en charge d’Adobe Commerce. Il est installé après l’installation d’Adobe Commerce.
 
 
 ## Conditions requises
 
-- [&#128279;](https://business.adobe.com/fr/products/magento/magento-commerce.html), toutes les versions prises en charge
+- [Adobe Commerce](https://business.adobe.com/products/magento/magento-commerce.html), toutes les versions prises en charge
 - PHP 8.1, 8.2 et 8.3 (nécessite B2B 1.5.0)
 - [!DNL Composer]
 
@@ -65,22 +65,22 @@ L’extension Adobe Commerce B2B, `magento/extension-b2b`, est disponible pour t
 
 >[!BEGINSHADEBOX]
 
-**Conditions préalables**
+**Conditions Préalables**
 
-- Accédez à [repo.magento.com](https://repo.magento.com/) pour télécharger l’extension. Pour la génération des clés et l’obtention des droits nécessaires, voir [&#x200B; Obtenir vos clés d’authentification &#x200B;](https://experienceleague.adobe.com/fr/docs/commerce-operations/installation-guide/prerequisites/authentication-keys).
+- Accès à [repo.magento.com](https://repo.magento.com/) pour télécharger l&#39;extension. Pour générer des clés et obtenir les droits nécessaires, voir [Obtenir vos clés d&#39;authentification](https://experienceleague.adobe.com/en/docs/commerce-operations/installation-guide/prerequisites/authentication-keys).
 
-  Enregistrez les clés d’authentification pour l’installation en les définissant globalement dans votre répertoire [COMPOSER_HOME](https://getcomposer.org/doc/03-cli.md#composer-home). Vous pouvez également les enregistrer dans un fichier [auth.json](https://developer.adobe.com/commerce/contributor/guides/install/clone-repository#authentication-file) dans le répertoire racine de l’application Adobe Commerce.
+  Enregistrez les clés d&#39;authentification pour installation en les définissant globalement dans votre répertoire [COMPOSER_HOME](https://getcomposer.org/doc/03-cli.md#composer-home). Vous pouvez également les enregistrer dans un fichier [auth.json](https://developer.adobe.com/commerce/contributor/guides/install/clone-repository#authentication-file) dans le répertoire racine de l’application Adobe Commerce.
 
-- [Version prise en charge de l’extension B2B](https://experienceleague.adobe.com/fr/docs/commerce-operations/release/product-availability)-Déterminez la version la plus récente de l’extension B2B prise en charge sur la version Adobe Commerce déployée.
+- [Version prise en charge de l’extension B2B](https://experienceleague.adobe.com/en/docs/commerce-operations/release/product-availability)-Déterminez la version la plus récente de l’extension B2B prise en charge sur la version Adobe Commerce déployée.
 
 - Consultez les notes de mise à jour pour obtenir les informations les plus récentes sur la compatibilité des versions, les mises à jour ou les modifications pouvant affecter les exigences d’installation ou de mise à niveau.
 
   - [Notes De Mise À Jour B2B](release-notes.md)
-  - [Notes de mise à jour d’Adobe Commerce](https://experienceleague.adobe.com/fr/docs/commerce-operations/release/versions)
+  - [Notes de mise à jour d’Adobe Commerce](https://experienceleague.adobe.com/en/docs/commerce-operations/release/versions)
 
 >[!ENDSHADEBOX]
 
-Installez l’extension B2B (`magento/b2b-extension`) à l’aide du compositeur. L’extension est un métapaquet de compositeur qui inclut la collection de modules qui activent les fonctionnalités B2B pour une instance Adobe Commerce. Pour obtenir la liste des modules inclus, voir [Packages B2B](packages.md).
+Installez l’extension B2B (`magento/extension-b2b`) à l’aide du compositeur. L’extension est un métapaquet de compositeur qui inclut la collection de modules qui activent les fonctionnalités B2B pour une instance Adobe Commerce. Pour obtenir la liste des modules inclus, voir [Packages B2B](packages.md).
 
 >[!BEGINTABS]
 
@@ -90,7 +90,7 @@ Installez l’extension B2B (`magento/b2b-extension`) à l’aide du compositeur
 >
 >Lors de l’installation d’Adobe Commerce B2B sur une infrastructure cloud, Adobe vous recommande de déployer votre application Adobe Commerce dans un environnement d’intégration ou d’évaluation avant de commencer.
 
-Adobe recommande de travailler dans une branche de développement lors de l’ajout de l’extension B2B à votre projet. Si vous ne disposez pas d’une branche, voir [Créer une branche pour le développement](https://experienceleague.adobe.com/fr/docs/commerce-on-cloud/user-guide/develop/cli-branches). Lors de l’installation de l’extension B2B, le nom de l’extension `Magento_B2b` est automatiquement inséré dans le fichier `app/etc/config.php`. Il n’est pas nécessaire de modifier directement le fichier.
+Adobe recommande de travailler dans une branche de développement lors de l’ajout de l’extension B2B à votre projet. Si vous ne disposez pas d’une branche, voir [Créer une branche pour le développement](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/cli-branches). Lors de l’installation de l’extension B2B, le nom de l’extension `Magento_B2b` est automatiquement inséré dans le fichier `app/etc/config.php`. Il n’est pas nécessaire de modifier directement le fichier.
 
 **Pour installer l’extension B2B** :
 
@@ -126,7 +126,7 @@ Adobe recommande de travailler dans une branche de développement lors de l’aj
 
    >[!NOTE]
    >
-   >L’envoi de mises à jour à l’environnement cloud lance le processus de déploiement cloud de Commerce pour appliquer les modifications. Vérifiez le statut du déploiement dans le [journal de déploiement](https://experienceleague.adobe.com/fr/docs/commerce-on-cloud/user-guide/develop/deploy/process). Si vous rencontrez des erreurs de déploiement, reportez-vous à la section [Récupération après une défaillance de composant](https://experienceleague.adobe.com/fr/docs/commerce-on-cloud/user-guide/develop/deploy/recover-failed-deployment).
+   >L’envoi de mises à jour à l’environnement cloud lance le processus de déploiement cloud de Commerce pour appliquer les modifications. Vérifiez le statut du déploiement dans le [journal de déploiement](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/deploy/process). Si vous rencontrez des erreurs de déploiement, consultez [Récupérer après une défaillance de composant](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/deploy/recover-failed-deployment).
 
 1. Une fois la création et le déploiement terminés, utilisez SSH pour vous connecter à l’environnement distant et vérifier que l’extension B2B est installée et activée.
 
@@ -134,7 +134,7 @@ Adobe recommande de travailler dans une branche de développement lors de l’aj
    bin/magento module:status Magento_B2b
    ```
 
-   Un nom d’extension utilise le format suivant : `<VendorName>_<ComponentName>`.
+   Un nom d’extension utilise le format : `<VendorName>_<ComponentName>`.
 
    Exemple de réponse :
 
@@ -158,9 +158,9 @@ Adobe recommande de travailler dans une branche de développement lors de l’aj
 
    Vérifiez l’orthographe du package, votre contrainte de version, et assurez-vous que le package est disponible et correspond à vos exigences de stabilité minimale (stable).
 
-1. Si vous y êtes invité, saisissez vos [&#x200B; clés d’authentification &#x200B;](https://experienceleague.adobe.com/fr/docs/commerce-operations/installation-guide/prerequisites/authentication-keys).
+1. Si vous y êtes invité, saisissez vos [clés d&#39;authentification](https://experienceleague.adobe.com/en/docs/commerce-operations/installation-guide/prerequisites/authentication-keys).
 
-   Votre _clé publique_ est votre nom d’utilisateur ; votre _clé privée_ est votre mot de passe. Si vous avez stocké vos clés publiques et privées dans `auth.json`, vous n’êtes pas invité à vous authentifier.
+   Votre _clé publique_ est votre nom d&#39;utilisateur ; votre _clé privée_ est votre mot de passe. Si vous avez stocké vos clés publiques et privées dans `auth.json`, vous n’êtes pas invité à vous authentifier.
 
 1. Exécutez les commandes suivantes une fois que le compositeur a terminé la mise à jour des modules :
 
@@ -182,7 +182,7 @@ Adobe recommande de travailler dans une branche de développement lors de l’aj
 
    >[!NOTE]
    >
-   >En mode Production , il se peut que vous receviez un message à `Please rerun Magento compile command`. Saisissez les commandes pour terminer l’installation. Adobe Commerce ne vous invite pas à exécuter la commande compiler en mode Développeur.
+   >En mode Production, il se peut que vous receviez un message à `Please rerun Magento compile command`. Saisissez les commandes pour terminer l’installation. Adobe Commerce ne vous invite pas à exécuter la commande compiler en mode Développeur.
 
 >[!ENDTABS]
 
@@ -201,24 +201,24 @@ L’extension Adobe Commerce B2B utilise MySQL pour la gestion des files d’att
 | `purchaseorder.transactional.email` | Envoyez des e-mails de bon de commande. Obligatoire lorsque l’option [**[!UICONTROL Purchase Orders]**](purchase-order-flow.md) est activée dans les paramètres de configuration du système d’administration. |
 | `purchaseorder.validation` | Valide la commande fournisseur par rapport aux [règles d&#39;approbation](account-dashboard-approval-rules.md) pertinentes. Obligatoire lorsque l’option [**[!UICONTROL Purchase Orders]**](purchase-order-flow.md) est activée dans les paramètres de configuration du système d’administration. |
 | `quoteItemCleaner` | Supprime les devis non valides ou inactifs lorsqu&#39;un produit est supprimé du catalogue ou du panier. Obligatoire lorsque l’option [**[!UICONTROL Quotes]**](quotes.md) est activée dans les paramètres de configuration du système d’administration. |
-| `inventoryQtyCounter` | Corrige l’index de stock de manière asynchrone après la passation d’une commande ou la suppression d’un produit. Obligatoire lorsque l’option [**[!UICONTROL Use deferred stock update]**](../configuration-reference/catalog/inventory.md#product-stock-options) est activée pour Inventory management dans les paramètres de configuration d’administration. Voir [&#x200B; Bonnes pratiques en matière de performances &#x200B;](https://experienceleague.adobe.com/fr/docs/commerce-operations/performance-best-practices/configuration#deferred-stock-update). |
-| `async.operations.all` | Crée des messages pour chaque tâche individuelle d&#39;une [opération en bloc](https://developer.adobe.com/commerce/php/development/components/message-queues/bulk-operations) telle que l&#39;importation ou l&#39;exportation d&#39;articles, la modification des prix à grande échelle et l&#39;affectation de produits à un entrepôt. Obligatoire lorsque l’option [**Opérations en bloc d’administration**](../configuration-reference/catalog/inventory.md#admin-bulk-operations) pour [!DNL Inventory Management] est définie sur **Exécuter de manière asynchrone** dans les paramètres de configuration du système d’administration. |
+| `inventoryQtyCounter` | Corrige l’index de stock de manière asynchrone après la passation d’une commande ou la suppression d’un produit. Obligatoire lorsque l’option [**[!UICONTROL Use deferred stock update]**](../configuration-reference/catalog/inventory.md#product-stock-options) est activée pour Inventory management dans les paramètres de configuration d’administration. Voir [Bonnes Pratiques De Performance](https://experienceleague.adobe.com/en/docs/commerce-operations/performance-best-practices/configuration#deferred-stock-update). |
+| `async.operations.all` | Crée des messages pour chaque tâche individuelle d&#39;une [opération en bloc](https://developer.adobe.com/commerce/php/development/components/message-queues/bulk-operations), telle que l&#39;importation ou l&#39;exportation d&#39;articles, la modification des prix à grande échelle et l&#39;affectation de produits à un entrepôt. Obligatoire lorsque l’option [**Opérations en bloc d’administration**](../configuration-reference/catalog/inventory.md#admin-bulk-operations) pour [!DNL Inventory Management] est définie sur **Exécuter de manière asynchrone** dans les paramètres de configuration du système d’administration. |
 
 {style="table-layout:auto"}
 
 >[!NOTE]
 >
->Pour obtenir la liste de tous les consommateurs de messages d’Adobe Commerce, voir [Consommateurs de files d’attente de messages](https://experienceleague.adobe.com/fr/docs/commerce-operations/configuration-guide/message-queues/consumers) dans le _Guide de configuration_.
+>Pour obtenir une liste de tous les consommateurs de messages Adobe Commerce, consultez [Consommateurs de files d’attente de messages](https://experienceleague.adobe.com/en/docs/commerce-operations/configuration-guide/message-queues/consumers) dans le _Guide de configuration_.
 
 ### Configuration des consommateurs de messages
 
 Empêchez d’éventuels problèmes ou retards de traitement en ajoutant les paramètres suivants lorsque vous [démarrez les consommateurs de messages](#start-message-consumers) pour les fonctionnalités B2B.
 
-- `--max-messages <value>` : indique le nombre maximal de messages que chaque client doit traiter avant de s&#39;arrêter (par défaut = 10000). Bien qu’Adobe ne le recommande pas, vous pouvez utiliser la valeur 0 pour empêcher le client de s’arrêter. La bonne pratique pour une application PHP est de redémarrer les processus de longue durée pour éviter les fuites de mémoire.
+- `--max-messages <value>`— Indique le nombre maximal de messages que chaque client doit traiter avant de s&#39;arrêter (par défaut = 10000). Bien qu’Adobe ne le recommande pas, vous pouvez utiliser la valeur 0 pour empêcher le client de s’arrêter. La bonne pratique pour une application PHP est de redémarrer les processus de longue durée pour éviter les fuites de mémoire.
 
-- `--batch-size <value>` : permet de limiter les ressources système consommées par les consommateurs (CPU, mémoire). L’utilisation de lots plus petits réduit l’utilisation des ressources et, par conséquent, ralentit le traitement.  Si spécifié, les messages d&#39;une file d&#39;attente sont consommés par lots de `<value>` chacun. Cette option s’applique uniquement au client par lots. Si `--batch-size` n’est pas défini, le client par lots reçoit tous les messages disponibles dans une file d’attente.
+- `--batch-size <value>`— Permet de limiter les ressources système consommées par les consommateurs (CPU, mémoire). L’utilisation de lots plus petits réduit l’utilisation des ressources et, par conséquent, ralentit le traitement.  Si spécifié, les messages d&#39;une file d&#39;attente sont consommés par lots de `<value>` chacun. Cette option s’applique uniquement au client par lots. Si `--batch-size` n’est pas défini, le client par lots reçoit tous les messages disponibles dans une file d’attente.
 
-Pour plus d’informations sur les options de configuration supplémentaires, voir [Configuration spécifique](https://experienceleague.adobe.com//en/docs/commerce-operations/configuration-guide/message-queues/manage-message-queues?lang=fr#specific-configuration).
+Pour plus d&#39;informations sur les options de configuration supplémentaires, voir [Configuration-spécifique](https://experienceleague.adobe.com/en/docs/commerce-operations/configuration-guide/message-queues/manage-message-queues#specific-configuration).
 
 ### Démarrer les consommateurs de messages
 
@@ -230,7 +230,7 @@ Pour activer les opérations asynchrones pour les fonctionnalités B2B, vous dev
    bin/magento queue:consumers:list
    ```
 
-   La commande renvoie les consommateurs de messages disponibles, y compris tous les consommateurs [B2B](#message-consumers).
+   La commande renvoie les consommateurs de messages disponibles, y compris tous les [consommateurs de messages B2B](#message-consumers).
 
 1. Démarrez chaque client séparément :
 
@@ -248,18 +248,18 @@ Pour activer les opérations asynchrones pour les fonctionnalités B2B, vous dev
 >
 >Pour l’exécuter en arrière-plan, ajoutez `&` à la commande, revenez à une invite et continuez à exécuter les commandes. Par exemple : `bin/magento queue:consumers:start sharedCatalogUpdatePrice &`.
 
-Pour plus d’informations, voir [Gérer les files d’attente de messages](https://experienceleague.adobe.com/fr/docs/commerce-operations/configuration-guide/message-queues/manage-message-queues) dans le _Guide de configuration_.
+Pour plus d&#39;informations, consultez [Gérer les files d&#39;attente de messages](https://experienceleague.adobe.com/en/docs/commerce-operations/configuration-guide/message-queues/manage-message-queues) dans le _Guide de configuration_.
 
 ### Ajouter des consommateurs de messages à cron
 
-Vous pouvez automatiser le planning d’exécution des consommateurs de messages `SharedCatalogUpdateCategoryPermissions` et `SharedCatalogUpdatePrice` en ajoutant le planning au fichier de configuration cron [/app/code/Magento/MessageQueue/etc/crontab.xml](https://experienceleague.adobe.com/fr/docs/commerce-operations/configuration-guide/message-queues/manage-message-queues#process-management).
+Vous pouvez automatiser le planning d’exécution pour les consommateurs de messages `SharedCatalogUpdateCategoryPermissions` et `SharedCatalogUpdatePrice` en ajoutant le planning au fichier de configuration cron [/app/code/Magento/MessageQueue/etc/crontab.xml](https://experienceleague.adobe.com/en/docs/commerce-operations/configuration-guide/message-queues/manage-message-queues#process-management).
 
 ```
 * * * * * ps ax | grep [s]haredCatalogUpdateCategoryPermissions >>/dev/null 2>&1 || nohup php /var/www/html/magento2/bin/magento queue:consumers:start sharedCatalogUpdateCategoryPermissions &
 * * * * * ps ax | grep [s]haredCatalogUpdatePrice >>/dev/null 2>&1 || nohup php /var/www/html/magento2/bin/magento queue:consumers:start sharedCatalogUpdatePrice &
 ```
 
-Vous pouvez également configurer des plannings pour les consommateurs de messages à partir des [paramètres de configuration de la boutique](../systems/cron.md) dans Admin.
+Vous pouvez également configurer des plannings pour les consommateurs de messages à partir des [Paramètres de configuration de la boutique](../systems/cron.md) dans l’administrateur.
 
 ## Activer les fonctionnalités B2B dans l’administration
 
