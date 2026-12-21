@@ -143,9 +143,9 @@ Définissez également les mots-clés et attributs associés, tels que :
    - `Static Block Only`
    - `Static Block and Products`
 
-1. Si vous souhaitez que la page de catégorie inclue la section _`Filter by Attribute`_de la navigation superposée, définissez **[!UICONTROL Anchor]**sur `Yes`.
+1. Si vous souhaitez que la page de catégorie inclue la section _`Filter by Attribute`_de la navigation superposée, définissez **[!UICONTROL Anchor]**&#x200B;sur `Yes`.
 
-1. Pour les options **[!UICONTROL Available Product Listing Sort By]**, sélectionnez une ou plusieurs des valeurs disponibles pour que les clients puissent trier la liste. Ce paramètre ne s’applique pas au widget de page de liste de produits [!DNL Live Search] [](https://experienceleague.adobe.com/en/docs/commerce/live-search/live-search-storefront/plp-styling).
+1. Pour les options **[!UICONTROL Available Product Listing Sort By]**, sélectionnez une ou plusieurs des valeurs disponibles pour que les clients puissent trier la liste. Ce paramètre ne s’applique pas au widget de page de liste de produits [!DNL Live Search] [&#128279;](https://experienceleague.adobe.com/en/docs/commerce/live-search/live-search-storefront/plp-styling).
 
    Par défaut, toutes les valeurs disponibles sont incluses. Pour modifier les sélections, désélectionnez la case **[!UICONTROL Use All]**. Par exemple, les valeurs peuvent inclure :
 
@@ -153,7 +153,7 @@ Définissez également les mots-clés et attributs associés, tels que :
    - `Product Name`
    - `Price`
 
-1. Pour définir l&#39;ordre de tri par défaut pour la catégorie, choisissez la valeur **[!UICONTROL Default Product Listing Sort By]**. Ce paramètre ne s’applique pas au widget de page de liste de produits [!DNL Live Search] [](https://experienceleague.adobe.com/en/docs/commerce/live-search/live-search-storefront/plp-styling).
+1. Pour définir l&#39;ordre de tri par défaut pour la catégorie, choisissez la valeur **[!UICONTROL Default Product Listing Sort By]**. Ce paramètre ne s’applique pas au widget de page de liste de produits [!DNL Live Search] [&#128279;](https://experienceleague.adobe.com/en/docs/commerce/live-search/live-search-storefront/plp-styling).
 
 1. Pour modifier le paramètre de navigation par couches par défaut [étape de prix](navigation-layered.md#configure-price-navigation), procédez comme suit :
 

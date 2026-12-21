@@ -56,7 +56,7 @@ Vous pouvez définir un attribut de catégorie comme l’un des types suivants :
 
 ## Gérer les attributs de catégorie
 
-La page _[!UICONTROL Category Attributes]_affiche les attributs disponibles pour les catégories.
+La page _[!UICONTROL Category Attributes]_&#x200B;affiche les attributs disponibles pour les catégories.
 
 ![Grille des attributs de catégorie](./assets/category-attributes-grid.png){width="600" zoomable="yes"}
 
@@ -71,7 +71,7 @@ La grille contient les informations suivantes :
 
 {style="table-layout:auto"}
 
-Utilisez les [contrôles de filtre](../getting-started/admin-grid-controls.md) pour trouver un attribut de catégorie dans la grille. Utilisez le menu **[!UICONTROL Select]** de la colonne _[!UICONTROL Action]_pour gérer un attribut.
+Utilisez les [contrôles de filtre](../getting-started/admin-grid-controls.md) pour trouver un attribut de catégorie dans la grille. Utilisez le menu **[!UICONTROL Select]** de la colonne _[!UICONTROL Action]_&#x200B;pour gérer un attribut.
 
 ## Création d’un attribut de catégorie
 
