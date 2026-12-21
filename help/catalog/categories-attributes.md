@@ -43,7 +43,7 @@ ht-degree: 1%
 
 >[!NOTE]
 >
->Cette fonctionnalité est disponible pour **Adobe Commerce sur le cloud ou sur site** intégré à Adobe Commerce Optimizer via [[!DNL Adobe Commerce Optimizer Connector]](https://experienceleague.adobe.com/en/docs/commerce/aco-optimizer-connector/overview).
+>Cette fonctionnalité est disponible pour **Adobe Commerce sur le cloud ou sur site** intégré à Adobe Commerce Optimizer via [[!DNL Adobe Commerce Optimizer Connector]](https://experienceleague.adobe.com/fr/docs/commerce/aco-optimizer-connector/overview).
 
 Les attributs de catégorie sont des champs supplémentaires utilisés pour décrire les catégories de votre catalogue. Par exemple, vous pouvez ajouter des champs pour un sous-titre de catégorie ou un résumé. La configuration du magasin définit les attributs disponibles lorsque vous configurez une catégorie.
 
