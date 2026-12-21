@@ -3,7 +3,7 @@ title: Gestion des comptes d’entreprise
 description: Découvrez comment gérer les comptes de société de votre boutique Adobe Commerce à l’aide de la page Entreprises et des outils disponibles dans la grille.
 exl-id: 9e125fc2-d20e-463e-a391-582fa0bcb68d
 feature: B2B, Companies, Configuration
-last-update: 2026-10-01
+last-update: 2026-12-19
 TQID: 'https://experienceleague.adobe.com/a4IAHlQLzc9pX6V2z8V9nLUaWToWizjdOomV7TfS7to'
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
@@ -45,24 +45,24 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 25248751a94355dc814e4e554641f8157fcaa6b4
+source-git-commit: ad142d8727c7a0f9e1aad823bb595fb857580278
 workflow-type: tm+mt
 source-wordcount: '2804'
 ht-degree: 0%
 ---
 # Gestion des comptes d’entreprise
 
-La page _[!UICONTROL Companies]_&#x200B;répertorie tous les comptes d’entreprise actuels, quel que soit leur statut. Toutes les demandes d’approbation en attente apparaissent en haut de la liste.
+La page _[!UICONTROL Companies]_répertorie tous les comptes d’entreprise actuels, quel que soit leur statut. Toutes les demandes d’approbation en attente apparaissent en haut de la liste.
 
 ![Grille Des Sociétés](./assets/companies-grid-view.png){width="700" zoomable="yes"}
 
 Utilisez le contrôle *[!UICONTROL Columns]* pour personnaliser les colonnes affichées dans la grille. Personnalisez les sociétés affichées dans la vue à l’aide des fonctionnalités de recherche et de filtrage.
 
-- Recherchez des sociétés dans la grille **Sociétés** à l’aide de _[!UICONTROL Search]_. La recherche indexe les colonnes **Nom de la société**&#x200B;et **Parent**.
+- Recherchez des sociétés dans la grille **Sociétés** à l’aide de _[!UICONTROL Search]_. La recherche indexe les colonnes **Nom de la société**et **Parent**.
 
 - Personnalisez l&#39;affichage pour inclure des enregistrements qui répondent à des critères spécifiques à l&#39;aide de [!UICONTROL Filter]. Par exemple, si le site B2B est configuré pour gérer à la fois les comptes d’entreprise uniques et les [hiérarchies d’entreprise](manage-companies.md), vous pouvez filtrer par `[!UICONTROL Company Type - Company]` pour afficher uniquement les entreprises uniques, ou par `[!UICONTROL Company Type - Parent]` pour afficher uniquement la société parent pour chaque hiérarchie.
 
-Appliquez une action à plusieurs enregistrements d&#39;entreprise en utilisant le contrôle _[!UICONTROL Actions]_&#x200B;au-dessus de la grille. Par exemple, plutôt que d’approuver chaque demande individuelle d’entreprise, vous pouvez sélectionner plusieurs demandes pour activer les comptes en une seule action. Les actions disponibles dépendent des [autorisations](../systems/permissions.md) pour le rôle affecté à votre compte utilisateur administrateur.
+Appliquez une action à plusieurs enregistrements d&#39;entreprise en utilisant le contrôle _[!UICONTROL Actions]_au-dessus de la grille. Par exemple, plutôt que d’approuver chaque demande individuelle d’entreprise, vous pouvez sélectionner plusieurs demandes pour activer les comptes en une seule action. Les actions disponibles dépendent des [autorisations](../systems/permissions.md) pour le rôle affecté à votre compte utilisateur administrateur.
 
 ## Ressources de rôle d’entreprise
 
@@ -248,7 +248,7 @@ Le profil d’entreprise peut être conservé à partir du storefront par l’ad
 
 Pour en savoir plus sur la gestion des comptes d’entreprise, regardez cette vidéo :
 
->[!VIDEO](https://video.tv.adobe.com/v/3410771?captions=fre_fr&quality=12&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/344447?quality=12&learn=on)
 
 ## Gestion d&#39;entreprise
 
@@ -260,7 +260,7 @@ Voir [Gérer la hiérarchie de l’entreprise](manage-company-hierarchy.md) pour
 
 ## Gestion de la configuration de la vue de catalogue
 
-Une fois l’extension [!DNL Adobe Commerce Optimizer Connector for B2B] installée, la section _[!UICONTROL Catalog Views]_&#x200B;d’un compte d’entreprise répertorie les [!DNL Adobe Commerce Optimizer] vues de catalogue projetées à partir du catalogue partagé affecté à l’entreprise et vous permet de gérer les clés d’accès restreint qui les sécurisent.
+Une fois l’extension [!DNL Adobe Commerce Optimizer Connector for B2B] installée, la section _[!UICONTROL Catalog Views]_d’un compte d’entreprise répertorie les [!DNL Adobe Commerce Optimizer] vues de catalogue projetées à partir du catalogue partagé affecté à l’entreprise et vous permet de gérer les clés d’accès restreint qui les sécurisent.
 
 1. Dans la barre latérale _Admin_, accédez à **[!UICONTROL Customers]** > **[!UICONTROL Companies]**.
 
