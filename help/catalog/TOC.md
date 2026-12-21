@@ -4,9 +4,9 @@ user-guide-description: Informations complètes sur les fonctionnalités de gest
 breadcrumb-title: Gestion des catalogues
 role: Admin, Leader, User
 feature: Catalog Management
-source-git-commit: 0e60b2175ace55a37507a68444b5afca807cb631
+source-git-commit: 184109937d7d58d15dcd6658dce6f6a298e335d9
 workflow-type: tm+mt
-source-wordcount: '250'
+source-wordcount: '252'
 ht-degree: 1%
 ---
 
@@ -31,6 +31,7 @@ ht-degree: 1%
     + [Gestion des termes de recherche](search-terms.md)
 + Catégories {#categories}
   + [Présentation des catégories](categories.md)
+  + [Attributs de catégorie](categories-attributes.md)
   + [Catégorie et hiérarchie racine](category-root.md)
   + [Catégories masquées](category-hidden.md)
   + Créer et mettre à jour des catégories {#create}

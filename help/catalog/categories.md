@@ -30,16 +30,14 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a3817847081e56272e3677dede02d992e760a2d4
+source-git-commit: 141c7ead6ed329ad6754227ab978abd9d6e44328
 workflow-type: tm+mt
-source-wordcount: 215
-ht-degree: 3%
-
+source-wordcount: '255'
+ht-degree: 2%
 ---
-
 # Présentation des catégories
 
-Avant d’ajouter des produits à votre catalogue, vous devez établir la structure des catégories de base de votre catalogue. Les produits peuvent être affectés à aucune ou plusieurs catégories. En règle générale, les catégories sont créées à l’avance, avant l’ajout des produits au catalogue. Cependant, vous pouvez également ajouter des catégories _à la volée_ lors de la création d’un produit. La structure des catégories du catalogue est reflétée par le menu principal (ou [navigation supérieure](navigation-top.md)) du magasin.
+Avant d’ajouter des produits à votre catalogue, vous devez établir la structure des catégories de base de votre catalogue. Les produits peuvent être affectés à aucune ou plusieurs catégories. En règle générale, les catégories sont créées à l’avance, avant l’ajout des produits au catalogue. Cependant, vous pouvez également ajouter des catégories _à la volée_ lors de la création d’un produit. La structure des catégories du catalogue est reflétée par le menu principal — ou [navigation supérieure](navigation-top.md) — du magasin.
 
 ![Arborescence des catégories](./assets/category-selected.png){width="700" zoomable="yes"}
 
@@ -56,6 +54,8 @@ Avant d’ajouter des produits à votre catalogue, vous devez établir la struct
 >[!NOTE]
 >
 >Les administrateurs restreints n’ont pas accès aux catégories racines et ne peuvent pas créer de sous-catégories, sauf s’ils ont accès à tous les sites web.
+
+Les attributs de catégorie fournissent des champs supplémentaires que vous pouvez utiliser pour décrire les catégories de votre catalogue. Les attributs disponibles lorsque vous configurez une catégorie sont créés et gérés dans le cadre de la configuration des vues du magasin. Pour en savoir plus, voir [Attributs de catégorie](categories-attributes.md).
 
 ## Résolution des problèmes liés aux ressources
 
