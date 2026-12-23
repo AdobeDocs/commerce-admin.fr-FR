@@ -1,6 +1,6 @@
 ---
 title: '[!UICONTROL Customers] > [!UICONTROL Wish List]'
-description: Vérifiez les paramètres de configuration sur la page [!UICONTROL Wish List] de [!UICONTROL Customers] &gt ; de l’administrateur Commerce.
+description: Vérifiez les paramètres de configuration sur la page [!UICONTROL Customers] > [!UICONTROL Wish List] de l’administrateur Commerce.
 exl-id: 33ff428c-03e3-4698-a01e-f007b4e1688e
 feature: Configuration, Customers, Storefront
 TQID: 'https://experienceleague.adobe.com/Qtxe8KavYOeudVvJe1ojXj6ZStlNVeAtAUtZOkRox8E'
@@ -29,9 +29,9 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: acc7571574eb9c7e96911266897350a77913488e
+source-git-commit: 6a973605e6ddafea6237509e28d0b42b699d3355
 workflow-type: tm+mt
-source-wordcount: '249'
+source-wordcount: '288'
 ht-degree: 3%
 ---
 # [!UICONTROL Customers] > [!UICONTROL Wish List]
@@ -44,7 +44,7 @@ ht-degree: 3%
 
 ## [!UICONTROL General Options]
 
-![Options générales](./assets/wishlist-general-options.png)<!-- zoom -->
+![Options Générales](./assets/wishlist-general-options.png)<!-- zoom -->
 
 <!--[General Options](https://experienceleague.adobe.com/fr/docs/commerce-admin/stores-sales/shopper-tools/wish-lists/wishlist-configuration) -->
 
@@ -52,14 +52,15 @@ ht-degree: 3%
 |--- |--- |--- |
 | [!UICONTROL Enabled] | Affichage de la boutique | Active le module de liste de souhaits pour votre boutique. Options : `Yes` / `No` |
 | [!UICONTROL Show in Sidebar] | Affichage de la boutique | Indique la visibilité des listes de souhaits dans la barre latérale. <br/>Options : `Yes` / `No` |
-| [!UICONTROL Enable Multiple Wish Lists] | Affichage de la boutique | ![](../../assets/adobe-logo.svg) (Adobe Commerce uniquement) Lorsqu’il est défini sur `Yes`, permet aux clients de créer et de gérer plusieurs listes de souhaits. Options : `Yes` / `No` |
-| [!UICONTROL Number of Multiple Wish Lists] | Affichage de la boutique | ![](../../assets/adobe-logo.svg) (Adobe Commerce uniquement) Si plusieurs listes de souhaits sont activées, détermine le nombre maximal de listes de souhaits que les clients peuvent avoir associées à leur compte. |
+| [!UICONTROL Allow Out-of-Stock Products in Wish Lists] | Site internet | ![Adobe Commerce](../../assets/adobe-logo.svg) (Adobe Commerce as a Cloud Service uniquement) Détermine si les acheteurs peuvent ajouter des produits en rupture de stock aux listes de souhaits. Ce paramètre affecte uniquement le comportement de la liste de souhaits. Cela ne modifie pas la visibilité du catalogue ni la disponibilité des produits. Options : `Yes` / `No` |
+| [!UICONTROL Enable Multiple Wish Lists] | Affichage de la boutique | ![Adobe Commerce](../../assets/adobe-logo.svg) (Adobe Commerce uniquement) Lorsqu’il est défini sur `Yes`, permet aux clients de créer et de gérer plusieurs listes de souhaits. Options : `Yes` / `No` |
+| [!UICONTROL Number of Multiple Wish Lists] | Affichage de la boutique | ![Adobe Commerce](../../assets/adobe-logo.svg) (Adobe Commerce uniquement) Si plusieurs listes de souhaits sont activées, détermine le nombre maximal de listes de souhaits que les clients peuvent avoir associées à leur compte. |
 
 {style="table-layout:auto"}
 
 ## [!UICONTROL Share Options]
 
-![Options de partage](./assets/wishlist-share-options.png)<!-- zoom -->
+![Options De Partage](./assets/wishlist-share-options.png)<!-- zoom -->
 
 <!-- [Share Options](https://experienceleague.adobe.com/fr/docs/commerce-admin/stores-sales/shopper-tools/wish-lists/wishlist-configuration) -->
 
